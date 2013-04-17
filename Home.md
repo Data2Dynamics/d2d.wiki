@@ -17,14 +17,14 @@ For access your public key-chain file is required. A public key-chain can be gen
 
 The initial steps to fetch the D2D software repository are
 
-# Install from [[http://http://www.sourcetreeapp.com | SourceTree]]
-# Set user name and email
-# Do not connect to "online service", select "skip setup"
-# Click in "add repository" button in the upper left conner of the window
-# Source Path / URL: @@[@ssh://hg@bitbucket.org/d2d-development/d2d-software@]@@
-# Enter password (optional)
-# Destination Path: select our local path for the D2D software repository
-# SourceTree will fetch the most recent version of the software from the server
+1. Install from [SourceTree](http://http://www.sourcetreeapp.com)
+2. Set user name and email
+3. Do not connect to "online service", select "skip setup"
+4. Click in "add repository" button in the upper left conner of the window
+5. Source Path / URL: @@[@ssh://hg@bitbucket.org/d2d-development/d2d-software@]@@
+6. Enter password (optional)
+7. Destination Path: select our local path for the D2D software repository
+8. SourceTree will fetch the most recent version of the software from the server
 
 Add the fetched repository to your MATLAB search path. Now you can use the software, see below for user guide.
 
