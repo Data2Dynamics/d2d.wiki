@@ -1,42 +1,9 @@
-# Welcome
+# Data 2 Dynamics Software
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+The Data 2 Dynamics software package is a collection of highly efficient numerical methods for quantitative dynamic modeling and a comprehensive model and data description language. The software facilitates the construction of dynamical models for biochemical reaction networks. The key feature is reliable and efficient model calibration and parameter estimation using numerical optimization methods and the assessment of measurement and model prediction uncertainties. To this end various approaches are provided.
 
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
-
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ hg clone https://bitbucket.org/d2d-development/d2d-software/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+* For the assessment of measurement noise of experimental data can either be explicitly provided or simultaneously estimated with the model dynamics. For the latter approach a parameterized noise model is used. 
+* For model calibration both stochastic and deterministic numerical optimization algorithms can be used.
+* For uncertainty analysis of model parameter and predictions, the profile likelihood approach and Markov chain Monte Carlo sampling approaches are available.
+* For efficient numerical solution of the dynamics parallelized numerical solvers are available.
+* The software is open source and free for academic usage. At the moment, we provide a limited version for evaluation purposes, the full version with more general functionality is available upon request.
