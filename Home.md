@@ -6,7 +6,7 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 * For model calibration both stochastic and deterministic numerical optimization algorithms can be used.
 * For uncertainty analysis of model parameter and predictions, the profile likelihood approach and Markov chain Monte Carlo sampling approaches are available.
 * For efficient numerical solution of the dynamics parallelized numerical solvers are available.
-* The software is open source and free for academic usage. At the moment, we provide a limited version for evaluation purposes, the full version with more general functionality is available upon request.
+* The software is open source and free for academic usage.
 
 ## Download
 The source tree of our community software is stored on a [Mercurial](http://mercurial.selenic.com) server of the BitBucket platform: ssh://hg@bitbucket.org/d2d-development/d2d-software and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. SourceTree software has to be registered at [http://www.sourcetreeapp.com/register](http://www.sourcetreeapp.com/register/), it only takes a few seconds and it’s free.
