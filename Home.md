@@ -17,7 +17,7 @@ For access your public key-chain file is required. A public key-chain can be gen
 
 The initial steps to fetch the D2D software repository are
 
-1. Install [SourceTree](http://http://www.sourcetreeapp.com)
+1. Install [SourceTree](http://www.sourcetreeapp.com)
 2. Set user name and email
 3. Do not connect to "online service", select "skip setup" (???)
 4. Click in "add repository" button in the upper left conner of the window
