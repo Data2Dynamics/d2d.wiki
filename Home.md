@@ -31,3 +31,11 @@ Add the repository folder arFramework3 to your MATLAB search path. Now you can u
 To **upload** changes, open SourceTree, select the respective changes that have been automatically detected, click "commit" and "push". Please also give a informative description what you changed. 
 
 To **download** the most recent updates of the software from the D2D server, select the respective updates that have been automatically detected and click "pull".
+
+##Troubleshooting w/ installation on Mac
+
+Installation of Matlab and the D2D software on new Mac versions might lead to technical problems. Below, you can find a series of hints that proved helpful:
+
+1. Installation of Xcode with "command line tools" component is required.
+2. (This step might be optional) Link the gcc command in /usr/bin/gcc to /usr/bin/gcc-4.2 using "sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2"
+3. Edit ~/.matlab/yourmatlabversion/mexopt.sh . The default setting for SDKROOT is wrong for recent versions of MacOS and has to be replaced with: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk 
