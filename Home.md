@@ -32,7 +32,7 @@ To **upload** changes, open SourceTree, select the respective changes that have 
 
 To **download** the most recent updates of the software from the D2D server, select the respective updates that have been automatically detected and click "pull".
 
-##Troubleshooting w/ installation on Mac
+##Troubleshooting with installation on Mac
 
 Installation of Matlab and the D2D software on new Mac versions might lead to technical problems. Below, you can find a series of hints that proved helpful:
 
