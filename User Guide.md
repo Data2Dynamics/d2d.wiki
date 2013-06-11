@@ -89,11 +89,21 @@ npSTAT5         C   nM      conc.       nuc 1
 * The 5th argument specify the compartment where the state lives in (here either "cyt" or "nuc"). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes).
 
-
 ##Defining the INPUTS
+In this section input function, usually depending on the independent variable, can be specified. The input function can be used in the mathematical expression later, such as the reaction rate equations or the observables.
+```
+#!matlab
+INPUTS
+Epo             C   units/cell   conc.   "mathematical expression"
+SAv             C   units/cell   conc.   "mathematical expression"
+```
+* The 1st argument specifies the unique identifiers (here "Epo" and "SAv") that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit types (here "C" = concentration), the unit itself (here "units/cell"), and a plain text used for plots (here "conc."). 
+* The 5th argument specify the mathematical expression of the input function. 
 
-###Step functions and user defined functions
-In the INPUT section of the model (or data) definition file one can use, instead of *pure* mathematical expression like k1*exp(-k2*t) also step functions. There are two options for step function:
-
-* "step1(t, level1, switch_time, level2)"
-* "step2(t, level1, switch_time1, level2, switch_time2, level3)"
+The mathematical expression can be any formula involving the independent variable and parameters, such as and 
+* "k1*exp(-k2*t)" or 
+* just a constant "k1". 
+Also, step functions and user defined functions can be used:
+* "step1(t, level1, switch_time, level2)" giving a simple step function at the value "switch_time" of the independent variable (usually time).
+* "step2(t, level1, switch_time1, level2, switch_time2, level3)" giving a double step function at the values "switch_time1/2" of the independent variable (usually time).
