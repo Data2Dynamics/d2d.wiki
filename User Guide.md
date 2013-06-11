@@ -30,7 +30,7 @@ INVARIANTS
 CONDITIONS
 ...
 ```
-Each section will be explained in the following.
+Each section will be explained in the following. Lines in the model definition file can be commented out using "//".
 
 ##DESCRIPTION section
 
