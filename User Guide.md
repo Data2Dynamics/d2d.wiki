@@ -106,6 +106,7 @@ The `"mathematical expression"` can be any formula involving the independent var
 * `"k1*exp(-k2*t)"`
 * or just a constant `"k1"`. 
 
+###Step functions and user defined functions
 Also, step functions and user defined functions can be used:
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
@@ -132,4 +133,3 @@ pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression"
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
 
 ##CONDITIONS section
-
