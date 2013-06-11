@@ -159,8 +159,8 @@ In this section conditions in term of the model parameters can be specified. All
 CONDITIONS
 kD               "koff/kon"
 init_Epo_EpoR    "0"
-STAT5ActJAK2     "STAT5ActJAK2 / init_EpoRJAK2"
+STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 ...
 ```
 * The 1st argument specifies a target parameter that occurred in the model definition above.
-* The 2nd argument specifies a mathematical expression that will replace the target parameter in the model.
+* The 2nd argument specifies a mathematical expression that will replace the target parameter in the model. This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters. 
