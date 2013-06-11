@@ -112,3 +112,16 @@ Also, step functions and user defined functions can be used:
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (usually time).
 
 Further input function can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
+
+##Defining the dynamics
+This section describes the ODE system that determines the time evolution of the states. One can either specify `REACTIONS` or `ODES` directly.
+
+###Using REACTIONS
+
+```
+#!matlab
+REACTIONS
+STAT5           ->  pSTAT5      CUSTOM "mathematical expression"
+STAT5           ->  pSTAT5      CUSTOM "mathematical expression"
+pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression"
+```
