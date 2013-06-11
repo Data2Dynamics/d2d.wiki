@@ -8,7 +8,7 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 * For efficient numerical solution of the dynamics parallelized numerical solvers are available.
 * The software is open source and free for academic usage.
 
-[User Guide](UserGuide)
+[##User Guide##](UserGuide)
 
 ## Download
 The source tree of our community software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software.
