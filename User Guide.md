@@ -67,6 +67,7 @@ cyt             V   pl      vol.        0.4
 nuc             V   pl      vol.        0.275
 ```
 The concentration dynamics of the model, in particular the transport reactions, are solved with respect to the size of the compartments.
+
 * The 1st argument specifies the mathematical symbol (here "cyt" and "nuc") that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unite type (here "V" = volume), the unit itself (here "pl"), and a plain text used for plots (here "vol."). 
 * The 5th argument specify the numerical size of the compartment
