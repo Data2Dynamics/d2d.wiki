@@ -65,6 +65,7 @@ Can be used to define compartments in a model, for instance cytosol and nuclear 
 COMPARTMENTS
 cyt             V   "pl"      "vol."        0.4
 nuc             V   "pl"      "vol."        0.275
+...
 ```
 The concentration dynamics of the model, in particular the transport reactions, are solved with respect to the size of the compartments.
 
@@ -75,7 +76,7 @@ The concentration dynamics of the model, in particular the transport reactions, 
 If no compartments are required, the section should be left empty.
 
 ##Defining the dynamic STATES of the model
-This section describes the model quantities that evolve dynamically as specified by the reactions / ODE system defined later.
+This section describes the dynamic variables / states that evolve over time as will be specified in the REACTIONS / ODES section later.
 ```
 #!matlab
 
@@ -83,6 +84,7 @@ STATES
 STAT5           C   "nM"      "conc."       cyt 1
 pSTAT5          C   "nM"      "conc."       cyt 1
 npSTAT5         C   "nM"      "conc."       nuc 1
+...
 ```
 * The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. 
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
@@ -96,6 +98,7 @@ In this section input function, usually depending on the independent variable, c
 INPUTS
 Epo             C   "units/cell"   "conc."   "mathematical expression"
 SAv             C   "units/cell"   "conc."   "mathematical expression"
+...
 ```
 * The 1st argument specifies the unique identifiers (here `Epo` and `SAv`) that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
@@ -125,9 +128,20 @@ REACTIONS
 Epo + EpoR      ->  Epo_EpoR    CUSTOM "mathematical expression"
 STAT5           ->  pSTAT5      CUSTOM "mathematical expression"
 pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression"
+...
 ```
 
 ###Using ODES
+In contrast to the REACTIONS notation, the ordinary differential equations can be specified directly:
+```
+#!matlab
+ODES
+"mathematical expression1"
+"mathematical expression2"
+"mathematical expression3"
+...
+```
+Take care that there are as any ODEs as dynamic variables in the model.
 
 ##INVARIANTS section
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
