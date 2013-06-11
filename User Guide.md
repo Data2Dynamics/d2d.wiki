@@ -2,7 +2,7 @@
 
 # Model Definition File #
 
-A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
+A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder: `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
 ```
 #!matlab
 
