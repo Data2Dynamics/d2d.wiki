@@ -103,7 +103,7 @@ SAv             C   units/cell   conc.   "mathematical expression"
 
 The mathematical expression can be any formula involving the independent variable and parameters, such as
 
-* "k1*exp(-k2*t)"
+* `k1*exp(-k2*t)`
 * or just a constant "k1". 
 
 Also, step functions and user defined functions can be used:
