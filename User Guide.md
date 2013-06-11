@@ -1,8 +1,6 @@
 # Model Definition File #
 
 A model definition file is a plain text file with the ending .def located in the subfolder /Models of the current MATLAB working directory, see example applications in the /examples subfolder of the main code folder. The model definition files are structured in various section:
-
-
 ```
 #!matlab
 
@@ -14,6 +12,20 @@ INPUTS
 REACTIONS (or ODES)
 INVARIANTS
 CONDITIONS
+```
+Each section will be explained in the following.
+
+##DESCRIPTION section
+
+Can be used to store meta information about the model as quoted line of text, e.g.
+```
+#!matlab
+
+DESCRIPTION
+"Model of Epo receptor internalization"
+"Assembled by RG Timmer & RG Klingmüller"
+"Date: 2010"
+"Version: 1.0"
 ```
 
 ##Defining the INPUTS
