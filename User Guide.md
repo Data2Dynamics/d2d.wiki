@@ -88,7 +88,7 @@ pSTAT5          C   "nM"      "conc."       cyt 1
 npSTAT5         C   "nM"      "conc."       nuc 1
 ...
 ```
-* The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. 
+* The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. Initial conditions for each dynamic variable will be generated as free parameters using the prefix `init_`.
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes).
@@ -153,3 +153,14 @@ Take care that there are as any ODEs as dynamic variables in the model.
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
 
 ## 1.8 CONDITIONS section
+In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
+```
+#!matlab
+CONDITIONS
+kD               "koff/kon"
+init_Epo_EpoR    "0"
+STAT5ActJAK2     "STAT5ActJAK2 / init_EpoRJAK2"
+...
+```
+* The 1st argument specifies a target parameter that occurred in the model definition above.
+* The 2nd argument specifies a mathematical expression that will replace the target parameter in the model.
