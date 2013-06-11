@@ -57,6 +57,20 @@ t               T   min     time	0	100
 * The 2nd-4th argument specify the unite type (here "T" = time), the unit itself (here "min"), and a plain text used for plots (here "time"). 
 * The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
 
+## Defining COMPARTMENTS
+Can be used to define compartments in a model, for instance cytosol and nuclear compartment in the cell
+```
+#!matlab
+
+COMPARTMENTS
+cyt             V   pl      vol.        0.4
+nuc             V   pl      vol.        0.275
+```
+The concentration dynamics of the model, in particular the transport reactions, are solved with respect to the size of the compartments.
+* The 1st argument specifies the mathematical symbol (here "cyt" and "nuc") that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unite type (here "V" = volume), the unit itself (here "pl"), and a plain text used for plots (here "vol."). 
+* The 5th argument specify the numerical size of the compartment
+
 ##Defining the INPUTS
 
 ###Step functions and user defined functions
