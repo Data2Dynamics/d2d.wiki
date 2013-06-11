@@ -133,8 +133,8 @@ pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression" "reaction name"
 ...
 ```
 * The 1st argument describes the reaction in a simple notation (here `Epo + EpoR -> Epo_EpoR` is a complex formation, `STAT5 -> pSTAT5` a protein modification, and `pSTAT5 -> npSTAT5 ` a transport reaction between compartments). 
-* The 2nd argument is a keyword that specifies the reaction type. 
-* In case of a `CUSTOM` reaction, the 3rd argument specifies the `"mathematical expression"` of the reaction rate equation. **This is the recommended usage.** In case of a `MASSACTION` reaction, the `"mathematical expression"` in the 3rd argument specifies the parameter that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters with suffix `_1` for the forward and `_2` for the back reaction.
+* The 2nd argument is a keyword that specifies the reaction type, `CUSTOM` or `MASSACTION`. **`CUSTOM` is the recommended usage.**
+* In case of a `CUSTOM` reaction, the 3rd argument specifies the `"mathematical expression"` of the reaction rate equation. In case of a `MASSACTION` reaction, the `"mathematical expression"` in the 3rd argument specifies the parameter that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters with suffix `_1` for the forward and `_2` for the back reaction.
 * The 4th argument specifies a label for the reaction used for plotting.
 
 ### 1.6.2 Using ODES
