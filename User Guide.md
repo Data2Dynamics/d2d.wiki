@@ -5,19 +5,34 @@ A model definition file is a plain text file with the ending .def located in the
 #!matlab
 
 DESCRIPTION
+...
+
 PREDICTOR
+...
+
 COMPARTMENTS
+...
+
 STATES
+...
+
 INPUTS
+...
+
 REACTIONS (or ODES)
+...
+
 INVARIANTS
+...
+
 CONDITIONS
+...
 ```
 Each section will be explained in the following.
 
 ##DESCRIPTION section
 
-Can be used to store meta information about the model as quoted line of text, e.g.
+Can be used to store meta information about the model as quoted lines of text, e.g.
 ```
 #!matlab
 
@@ -27,6 +42,16 @@ DESCRIPTION
 "Date: 2010"
 "Version: 1.0"
 ```
+
+##PREDICTOR section
+Is used to define the independent variable / the predictor. For dynamics model, this is usually time, e.g.
+```
+#!matlab
+
+PREDICTOR
+t               T   min     time	0	100
+```
+The 1st argument specified the mathematical symbol (here "t") that can be used in the mathematical expressions later on. The 2nd-4th argument specify the unite type (here "T" = time), the unit itself (here "min"), and a plain text used for plots (here "time"). The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
 
 ##Defining the INPUTS
 
