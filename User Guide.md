@@ -53,7 +53,9 @@ Is used to define the independent variable / the predictor. For dynamics model, 
 PREDICTOR
 t               T   min     time	0	100
 ```
-The 1st argument specified the mathematical symbol (here "t") that can be used in the mathematical expressions later on. The 2nd-4th argument specify the unite type (here "T" = time), the unit itself (here "min"), and a plain text used for plots (here "time"). The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
+* The 1st argument specifies the mathematical symbol (here "t") that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unite type (here "T" = time), the unit itself (here "min"), and a plain text used for plots (here "time"). 
+* The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
 
 ##Defining the INPUTS
 
