@@ -1,6 +1,6 @@
 [TOC]
 
-# Model Definition File #
+# 1. Model Definition File #
 
 A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder: `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
 ```
@@ -32,7 +32,7 @@ CONDITIONS
 ```
 Each section will be explained in the following. Lines in the model definition file can be commented out using `//`.
 
-##DESCRIPTION section
+## 1.1 DESCRIPTION section
 
 Can be used to store meta information about the model as quoted lines of text, e.g.
 ```
@@ -45,7 +45,7 @@ DESCRIPTION
 "Version: 1.0"
 ```
 
-##PREDICTOR section
+## 1.2 PREDICTOR section
 Is used to define the independent variable / the predictor. For dynamics model, this is usually time, e.g.
 ```
 #!matlab
@@ -57,7 +57,7 @@ t               T   "min"     "time"	0	100
 * The 2nd-4th argument specify the unit type (here `T` = time), the unit itself (here `"min"`), and a label used for plots (here `"time"`). 
 * The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
 
-## Defining COMPARTMENTS
+## 1.3 Defining COMPARTMENTS
 Can be used to define compartments in a model, for instance cytosol and nuclear compartment in the cell
 ```
 #!matlab
@@ -75,7 +75,7 @@ The concentration dynamics of the model, in particular the transport reactions, 
 
 If no compartments are required, the section should be left empty.
 
-##Defining the dynamic STATES of the model
+## 1.4 Defining the dynamic STATES of the model
 This section describes the dynamic variables / states that evolve over time as will be specified in the REACTIONS / ODES section later.
 ```
 #!matlab
@@ -91,7 +91,7 @@ npSTAT5         C   "nM"      "conc."       nuc 1
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes).
 
-##Defining the INPUTS
+## 1.5 Defining the INPUTS
 In this section input function, usually depending on the independent variable, can be specified. The input function can be used in the mathematical expression later, such as the reaction rate equations or the observables. Please note that the input do not belong to a specific compartment. The user has to ensure plausibility of the usage of the input function himself.
 ```
 #!matlab
@@ -109,7 +109,7 @@ The `"mathematical expression"` can be any formula involving the independent var
 * `"k1*exp(-k2*t)"`
 * or just a constant `"k1"`. 
 
-###Step functions and user defined functions
+### 1.5.1. Step functions and user defined functions
 Also, step functions and user defined functions can be used:
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
@@ -117,10 +117,10 @@ Also, step functions and user defined functions can be used:
 
 Further input function can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
 
-##Defining the dynamics
+## 1.6 Defining the dynamics
 This section describes the ODE system that determines the time evolution of the states. One can either specify `REACTIONS` or `ODES` directly.
 
-###Using REACTIONS
+### 1.6.1 Using REACTIONS
 
 ```
 #!matlab
@@ -131,7 +131,7 @@ pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression"
 ...
 ```
 
-###Using ODES
+### 1.6.2 Using ODES
 In contrast to the REACTIONS notation, the ordinary differential equations can be specified directly:
 ```
 #!matlab
@@ -143,7 +143,7 @@ ODES
 ```
 Take care that there are as any ODEs as dynamic variables in the model.
 
-##INVARIANTS section
+## 1.7 INVARIANTS section
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
 
-##CONDITIONS section
+## 1.8 CONDITIONS section
