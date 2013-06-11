@@ -2,7 +2,7 @@
 
 # Model Definition File #
 
-A model definition file is a plain text file with the ending .def located in the subfolder /Models of the current MATLAB working directory, see example applications in the /examples subfolder of the main code folder. The model definition files are structured in various section:
+A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
 ```
 #!matlab
 
@@ -111,4 +111,4 @@ Also, step functions and user defined functions can be used:
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (usually time).
 
-Further input function can be defined in the c-files arInputFunctionsC.c arInputFunctionsC.h.
+Further input function can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
