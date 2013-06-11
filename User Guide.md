@@ -30,7 +30,7 @@ INVARIANTS
 CONDITIONS
 ...
 ```
-Each section will be explained in the following. Lines in the model definition file can be commented out using "//".
+Each section will be explained in the following. Lines in the model definition file can be commented out using `//`.
 
 ##DESCRIPTION section
 
@@ -51,10 +51,10 @@ Is used to define the independent variable / the predictor. For dynamics model, 
 #!matlab
 
 PREDICTOR
-t               T   min     time	0	100
+t               T   "min"     "time"	0	100
 ```
-* The 1st argument specifies the unique identifier (here "t") that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit type (here "T" = time), the unit itself (here "min"), and a label used for plots (here "time"). 
+* The 1st argument specifies the unique identifier (here `t`) that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit type (here `T` = time), the unit itself (here `"min"`), and a label used for plots (here `"time"`). 
 * The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
 
 ## Defining COMPARTMENTS
@@ -63,13 +63,13 @@ Can be used to define compartments in a model, for instance cytosol and nuclear 
 #!matlab
 
 COMPARTMENTS
-cyt             V   pl      vol.        0.4
-nuc             V   pl      vol.        0.275
+cyt             V   "pl"      "vol."        0.4
+nuc             V   "pl"      "vol."        0.275
 ```
 The concentration dynamics of the model, in particular the transport reactions, are solved with respect to the size of the compartments.
 
-* The 1st argument specifies the unique identifiers (here "cyt" and "nuc") that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit types (here "V" = volume), the units itself (here "pl"), and labels used for plots (here "vol."). 
+* The 1st argument specifies the unique identifiers (here `cyt` and `nuc`) that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit types (here `V` = volume), the units itself (here `"pl"`), and labels used for plots (here `"vol."`). 
 * The 5th argument specify the numerical size of the compartments
 
 If no compartments are required, the section should be left empty.
@@ -80,13 +80,13 @@ This section describes the model quantities that evolve dynamically as specified
 #!matlab
 
 STATES
-STAT5           C   nM      conc.       cyt 1
-pSTAT5          C   nM      conc.       cyt 1
-npSTAT5         C   nM      conc.       nuc 1
+STAT5           C   "nM"      "conc."       cyt 1
+pSTAT5          C   "nM"      "conc."       cyt 1
+npSTAT5         C   "nM"      "conc."       nuc 1
 ```
-* The 1st argument specifies the unique identifiers (here "STAT5", "pSTAT5" and "npSTAT5") that can be used in the mathematical expressions (reactions / ODE system) later. 
-* The 2nd-4th argument specify the unit types (here "C" = concentration), the unit itself (here "nM"), and a plain text used for plots (here "conc."). 
-* The 5th argument specify the compartment where the state lives in (here either "cyt" or "nuc"). This can be left empty if no compartments were specified above.
+* The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. 
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
+* The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes).
 
 ##Defining the INPUTS
@@ -94,19 +94,20 @@ In this section input function, usually depending on the independent variable, c
 ```
 #!matlab
 INPUTS
-Epo             C   units/cell   conc.   "mathematical expression"
-SAv             C   units/cell   conc.   "mathematical expression"
+Epo             C   "units/cell"   "conc."   "mathematical expression"
+SAv             C   "units/cell"   "conc."   "mathematical expression"
 ```
-* The 1st argument specifies the unique identifiers (here "Epo" and "SAv") that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit types (here "C" = concentration), the unit itself (here "units/cell"), and a plain text used for plots (here "conc."). 
+* The 1st argument specifies the unique identifiers (here `Epo` and `SAv`) that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
 * The 5th argument specify the mathematical expression of the input function. 
+Please note that the input do not belong to a specific compartment. The user has to ensure plausibility of the usage of the input function himself.
 
-The mathematical expression can be any formula involving the independent variable and parameters, such as
+The `"mathematical expression"` can be any formula involving the independent variable and parameters, such as
 
-* `k1*exp(-k2*t)`
-* or just a constant "k1". 
+* `"k1*exp(-k2*t)"`
+* or just a constant `"k1"`. 
 
 Also, step functions and user defined functions can be used:
 
-* "step1(t, level1, switch_time, level2)" giving a simple step function at the value "switch_time" of the independent variable (usually time).
-* "step2(t, level1, switch_time1, level2, switch_time2, level3)" giving a double step function at the values "switch_time1/2" of the independent variable (usually time).
+* `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
+* `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (usually time).
