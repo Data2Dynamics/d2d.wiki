@@ -121,7 +121,15 @@ This section describes the ODE system that determines the time evolution of the 
 ```
 #!matlab
 REACTIONS
-STAT5           ->  pSTAT5      CUSTOM "mathematical expression"
+Epo + EpoR      ->  Epo_EpoR    CUSTOM "mathematical expression"
 STAT5           ->  pSTAT5      CUSTOM "mathematical expression"
 pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression"
 ```
+
+###Using ODES
+
+##INVARIANTS section
+This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
+
+##CONDITIONS section
+
