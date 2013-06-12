@@ -178,16 +178,13 @@ DESCRIPTION
 PREDICTOR
 ...
 
-COMPARTMENTS
-...
-
-STATES
-...
-
 INPUTS
 ...
 
-REACTIONS (or ODES)
+OBSERVABLES
+...
+
+ERRORS
 ...
 
 INVARIANTS
@@ -196,4 +193,5 @@ INVARIANTS
 CONDITIONS
 ...
 ```
-Each section will be explained in the following. Lines in the model definition file can be commented out using `//`.
+
+Sections DESCRIPTION, PREDICTOR and INVARIANTS are same as in the model definition file. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
