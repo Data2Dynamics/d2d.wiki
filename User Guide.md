@@ -264,7 +264,7 @@ arLink;
 ```
 After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
 
-* `arPrint` displays the list of all model parameters, their current values, upper and lower bound, ... in the MATLAB command window. ![Alt text](/figures/arPrint_small.png "Optional title")
+* `arPrint` displays the list of all model parameters, their current values, upper and lower bound, ... in the MATLAB command window. ![Alt text](figures/arPrint_small.png "Optional title")
 * `arPlot` ppens plots of the model trajectories and of the experimental data for the current parameter values.
 * `arFit` runs the currently selected numerical optimization algorithm to calibrate the model to the experimental data. Maximum likelihood estimation is used here. If the the option flag in the global variable `ar.config.showFitting = true` the process of the model calibration is shown during the estimation (see `arPlot`).
 * `arTuner` opens a small graphical user interface that allows to manually adjust parameter values and updates the corresponding plots (see `arPlot`).
