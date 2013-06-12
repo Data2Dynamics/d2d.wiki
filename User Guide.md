@@ -108,7 +108,7 @@ SAv             C   "units/cell"   "conc."   "k3"
 ```
 * The 1st argument specifies the unique identifiers (here `Epo` and `SAv`) that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
-* The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value. 
+* The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value). 
 
 ### 1.5.1. Step functions and user defined functions
 Also, step functions and user defined functions can be used as mathematical expression of the input function:
@@ -126,14 +126,14 @@ The ODE system can be specified as biochemical reaction network.
 ```
 #!matlab
 REACTIONS
-Epo + EpoR      ->  Epo_EpoR    CUSTOM "mathematical expression" "reaction name"
-STAT5           ->  pSTAT5      CUSTOM "mathematical expression" "reaction name"
-pSTAT5          ->  npSTAT5     CUSTOM "mathematical expression" "reaction name"
+Epo + EpoR      ->  Epo_EpoR    CUSTOM "k1 * Epo * EpoR" "reaction name 1"
+STAT5           ->  pSTAT5      CUSTOM "k2 * STAT5" "reaction name 2"
+pSTAT5          ->  npSTAT5     CUSTOM "k3 * pSTAT5" "reaction name 3"
 ...
 ```
 * The 1st argument describes the reaction in a simple notation (here `Epo + EpoR -> Epo_EpoR` is a complex formation, `STAT5 -> pSTAT5` a protein modification, and `pSTAT5 -> npSTAT5 ` a transport reaction between compartments). 
 * The 2nd argument is a keyword that specifies the reaction type, `CUSTOM` or `MASSACTION`. **`CUSTOM` is the recommended usage.**
-* In case of a `CUSTOM` reaction, the 3rd argument specifies the `"mathematical expression"` of the reaction rate equation. In case of a `MASSACTION` reaction, the `"mathematical expression"` in the 3rd argument specifies the parameter that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters with suffix `_1` for the forward and `_2` for the back reaction.
+* In case of a `CUSTOM` reaction, the 3rd argument specifies the mathematical expression of the reaction rate equation (here ``, `` and ``). In case of a `MASSACTION` reaction, the `"mathematical expression"` in the 3rd argument specifies the parameter that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters with suffix `_1` for the forward and `_2` for the back reaction.
 * The 4th argument specifies a label for the reaction used for plotting.
 
 ### 1.6.2 Using ODES
