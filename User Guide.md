@@ -264,7 +264,24 @@ arLink;
 ```
 After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
 
-* `arPrint` displays the list of all model parameters, their current values, upper and lower bound, ... in the MATLAB command window. ![Alt text](figures/arPrint_small.png "Optional title")
+* `arPrint` displays the list of all model parameters, their current values, upper and lower bound, ... in the MATLAB command window.
+```
+#!matlab
+
+Parameters: # = free, C = constant, D = dynamic, E = error model
+
+          name                             lb       value       ub          10^value        fitted   prior
+#   1|D |                 gp130_act_jak1 |       -5      +0.23         +3 | 1       +1.7 |       1 | uniform(-5,3) 
+#   2|D |                init_JAK1_gp130 |       -5      -0.55         +3 | 1      +0.28 |       1 | uniform(-5,3) 
+#   3|D |                     init_SOCS3 |       -5      -0.44         +3 | 1      +0.37 |       1 | uniform(-5,3) 
+#   4|D |                  init_SOCS3RNA |       -5       -3.3         +3 | 1   +0.00054 |       1 | uniform(-5,3) 
+#   5|D |                     init_STAT3 |       -5       +1.3         +3 | 1        +20 |       1 | uniform(-5,3) 
+#   6|D |                init_nSOCS3RNA1 |       -5       -1.5         +3 | 1     +0.035 |       1 | uniform(-5,3) 
+#   7|D |                init_nSOCS3RNA2 |       -5       -1.5         +3 | 1     +0.035 |       1 | uniform(-5,3) 
+#   8|D |                init_nSOCS3RNA3 |       -5       -1.5         +3 | 1     +0.035 |       1 | uniform(-5,3) 
+#   9|D |                init_nSOCS3RNA4 |       -5       -1.5         +3 | 1     +0.035 |       1 | uniform(-5,3) 
+#  10|D |                init_nSOCS3RNA5 |       -5       -1.5         +3 | 1     +0.035 |       1 | uniform(-5,3) 
+```
 * `arPlot` ppens plots of the model trajectories and of the experimental data for the current parameter values.
 * `arFit` runs the currently selected numerical optimization algorithm to calibrate the model to the experimental data. Maximum likelihood estimation is used here. If the the option flag in the global variable `ar.config.showFitting = true` the process of the model calibration is shown during the estimation (see `arPlot`).
 * `arTuner` opens a small graphical user interface that allows to manually adjust parameter values and updates the corresponding plots (see `arPlot`).
