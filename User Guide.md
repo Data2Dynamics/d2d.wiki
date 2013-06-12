@@ -230,13 +230,16 @@ pSTAT5_au		"sd_STAT5_au"
 ...
 ```
 * The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
-* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
+* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
 
 ## 2.2 Defining the CONDITIONS for the specific experiment
-Like in the model definition file experiment specific conditions can be specified.
+Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
 CONDITIONS
 init_Epo_EpoR    "10"
 ...
 ```
+Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
+
+# 3. First Steps #
