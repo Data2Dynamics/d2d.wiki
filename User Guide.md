@@ -243,3 +243,21 @@ init_Epo_EpoR    "10"
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
 
 # 3. First Steps #
+Once models and data have been implemented in the current working directory (in subfolders `/models` and `/data`) models and data can be loaded, compiled and linked. A typical MATLAB script would look like this
+```
+#!matlab
+arInit;
+
+arLoadModel('model1', 1);
+arLoadModel('model2', 2);
+
+arLoadData('data1_for_model1', 1);
+arLoadData('data2_for_model1', 1);
+arLoadData('data3_for_model2', 2);
+arLoadData('data4_for_model2', 2);
+
+arParseModel;
+arWriteCFiles;
+arLink;
+```
+
