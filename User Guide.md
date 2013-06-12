@@ -1,3 +1,5 @@
+The first section describe how a model can be set up, the second how experimental data can be linked to the model, and the third section the functionality that loads, links, plots and fits model and data. 
+
 **Table of Contents**
 
 [TOC]
@@ -163,4 +165,35 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 ...
 ```
 * The 1st argument specifies a target parameter that occurred in the model definition above.
-* The 2nd argument specifies a mathematical expression that will replace the target parameter in the model. This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters. 
+* The 2nd argument specifies a mathematical expression that will replace the target parameter in the model. This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters.
+
+# 2. Data Definition File #
+Similar to the model definition file experimental have data definition files that contain experiment specific information. A data definition file is a plain text file with the ending `.def` located in the subfolder `/Data` of the current MATLAB working directory. Each data set, stored in the subfolder `/Data` as `.xls` or `.csv` file, must have its own data definition file with the same name but the suffix `.def`. The data definition files are structured in various section:
+```
+#!matlab
+
+DESCRIPTION
+...
+
+PREDICTOR
+...
+
+COMPARTMENTS
+...
+
+STATES
+...
+
+INPUTS
+...
+
+REACTIONS (or ODES)
+...
+
+INVARIANTS
+...
+
+CONDITIONS
+...
+```
+Each section will be explained in the following. Lines in the model definition file can be commented out using `//`.
