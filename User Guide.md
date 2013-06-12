@@ -102,21 +102,16 @@ In this section input function, usually depending on the independent variable, c
 ```
 #!matlab
 INPUTS
-Epo             C   "units/cell"   "conc."   "mathematical expression"
-SAv             C   "units/cell"   "conc."   "mathematical expression"
+Epo             C   "units/cell"   "conc."   "k1*exp(-k2*t)"
+SAv             C   "units/cell"   "conc."   "k3"
 ...
 ```
 * The 1st argument specifies the unique identifiers (here `Epo` and `SAv`) that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
-* The 5th argument specify the `"mathematical expression"` of the input function. 
-
-The `"mathematical expression"` can be any formula involving the independent variable and parameters, such as
-
-* `"k1*exp(-k2*t)"`
-* or just a constant `"k1"`. 
+* The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value. 
 
 ### 1.5.1. Step functions and user defined functions
-Also, step functions and user defined functions can be used:
+Also, step functions and user defined functions can be used as mathematical expression of the input function:
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (usually time).
