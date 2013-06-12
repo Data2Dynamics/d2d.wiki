@@ -8,7 +8,7 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 * For efficient numerical solution of the dynamics parallelized numerical solvers are available.
 * The software is open source and free for academic usage.
 
-##[Download, Installation and Troubleshooting](Installation)##
+##[Installation](Installation)##
  
 ##[User Guide](User Guide)##
 
