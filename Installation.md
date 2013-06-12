@@ -1,3 +1,5 @@
+Download the software and add the folder to your MATLAB search path. Now you can use the software, see [User Guide](User Guide).
+
 [TOC]
 
 ## Download
@@ -17,8 +19,6 @@ The initial steps to fetch the D2D software repository are
 6. Enter password (???, optional)
 7. Destination Path: select our local path for the D2D software repository
 8. SourceTree will fetch the most recent version of the software from the server
-
-Add the repository folder arFramework3 to your MATLAB search path. Now you can use the software, see below for user guide.
 
 To **upload** changes, open SourceTree, select the respective changes that have been automatically detected, click "commit" and "push". Please also give a informative description what you changed. 
 
