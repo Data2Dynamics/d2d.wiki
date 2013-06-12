@@ -1,4 +1,4 @@
-The first section describe how a model can be set up, the second how experimental data can be linked to the model, and the third section the functionality that loads, links, plots and fits model and data. 
+Section 1 describes how a model can be set up, Section 2 how experimental data can be linked to the model, and Section 3 the functionality that loads, links, plots and fits model and data. 
 
 **Table of Contents**
 
