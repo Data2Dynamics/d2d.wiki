@@ -264,7 +264,7 @@ arLink;
 ```
 After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
 
-* `arPrint` displays the list of all model parameters, their current values, upper and lower bound, ... in the MATLAB command window.
+* `arPrint` displays the list of all model parameters, their current values, upper bound (ub) and lower bound (lb), ... in the MATLAB command window.
 ```
 #!matlab
 
@@ -276,7 +276,7 @@ Parameters: # = free, C = constant, D = dynamic, E = error model
 #   3|D |         init_SOCS3 | -5      -0.44       +3 | 1      +0.37 |       1 | uniform(-5,3) 
 ...
 ```
-* `arPlot` ppens plots of the model trajectories and of the experimental data for the current parameter values.
+* `arPlot` opens plots of the model trajectories and of the experimental data for the current parameter values.
 
 ![Alt text](figures/arPlot2_small.png "Output of `arPlot`")
 
