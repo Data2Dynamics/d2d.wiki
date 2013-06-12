@@ -194,7 +194,7 @@ CONDITIONS
 ...
 ```
 
-Sections DESCRIPTION, PREDICTOR and INVARIANTS are same as in the model definition file. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
+Sections DESCRIPTION, PREDICTOR and INVARIANTS are same as in the model definition file, see 1.1, 1.2 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
 
 ## 2.1 Defining the INPUTS
 Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
