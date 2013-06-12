@@ -13,12 +13,10 @@ The initial steps to fetch the D2D software repository are
 
 1. Install [SourceTree](http://www.sourcetreeapp.com)
 2. Set user name and email
-3. Do not connect to "online service", select "skip setup" (???)
-4. Click in "add repository" button in the upper left conner of the window
-5. Source URL: [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software)
-6. Enter password (???, optional)
-7. Destination Path: select our local path for the D2D software repository
-8. SourceTree will fetch the most recent version of the software from the server
+3. Click in "add repository" button in the upper left conner of the window
+4. Source URL: [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software)
+5. Destination Path: select our local path for the D2D software repository
+6. SourceTree will fetch the most recent version of the software from the server
 
 To **upload** changes, open SourceTree, select the respective changes that have been automatically detected, click "commit" and "push". Please also give a informative description what you changed. 
 
