@@ -219,3 +219,24 @@ pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * 
 * The 5st argument corresponds to a flag (0=no, 1=yes) that indicates if the maximal value in the data sheet of the respective observable should be rescaled to one. 
 * The 6st argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
 * The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
+
+## 2.2 Defining the ERRORS (the magnitude of the measurement noise)
+In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
+```
+#!matlab
+ERRORS
+tSTAT5_au		"sd_STAT5_au"
+pSTAT5_au		"sd_STAT5_au"
+...
+```
+* The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
+* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
+
+## 2.2 Defining the CONDITIONS for the specific experiment
+Like in the model definition file experiment specific conditions can be specified.
+```
+#!matlab
+CONDITIONS
+init_Epo_EpoR    "10"
+...
+```
