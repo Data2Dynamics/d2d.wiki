@@ -126,15 +126,15 @@ The ODE system can be specified as biochemical reaction network.
 ```
 #!matlab
 REACTIONS
-Epo + EpoR      ->  Epo_EpoR    CUSTOM "k1 * Epo * EpoR" "reaction name 1"
-STAT5           ->  pSTAT5      CUSTOM "k2 * STAT5"      "reaction name 2"
-pSTAT5          ->  npSTAT5     CUSTOM "k3 * pSTAT5"     "reaction name 3"
+Epo + EpoR      ->  Epo_EpoR    CUSTOM "k1 * Epo * EpoR"    "label1"
+STAT5           ->  pSTAT5      CUSTOM "k2 * STAT5"         "label2"
+pSTAT5          ->  npSTAT5     CUSTOM "k3 * pSTAT5"        "label3"
 ...
 ```
 * The 1st argument describes the reaction in a simple notation (here `Epo + EpoR -> Epo_EpoR` is a complex formation, `STAT5 -> pSTAT5` a protein modification, and `pSTAT5 -> npSTAT5 ` a transport reaction between compartments). 
 * The 2nd argument is a keyword that specifies the reaction type, `CUSTOM` or `MASSACTION`. **`CUSTOM` is the recommended usage.**
-* In case of a `CUSTOM` reaction, the 3rd argument specifies the mathematical expression of the reaction rate equation (here `"k1 * Epo * EpoR"`, `"k2 * STAT5"` and `"k3 * pSTAT5"`). In case of a `MASSACTION` reaction, the mathematical expression in the 3rd argument will be just one parameter name that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters of the specified name with suffix `_1` for the forward and `_2` for the back reaction.
-* The 4th argument specifies a label for the reaction used for plotting.
+* In case of a `CUSTOM` reaction, the 3rd argument specifies the mathematical expression of the reaction rate equation (here `"k1 * Epo * EpoR"`, `"k2 * STAT5"` and `"k3 * pSTAT5"`). In case of a `MASSACTION` reaction, the mathematical expression in the 3rd argument will be just one parameter `name` that will be the rate constant corresponding to this reaction. In case of a `MASSACTION` reaction, one can use `<->` in the 1st argument to specify a reversible reaction. In this case, there will be two parameters with suffix `name_1` for the forward and `name_2` for the back reaction.
+* The 4th argument (optional) specifies a label for the reaction used for plotting.
 
 ### 1.6.2 Using ODES
 In contrast to the REACTIONS notation, the ordinary differential equations can be specified directly:
