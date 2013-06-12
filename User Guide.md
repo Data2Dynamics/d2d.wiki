@@ -1,5 +1,7 @@
 Section 1 describes how a model can be set up, Section 2 how experimental data can be linked to the model, and Section 3 the basic functionality of the software that loads, links, plots and fits model and data. 
 
+Please note that the software make heavy use of identifiers for all model and data quantities, for instance for dynamic variables, inputs, parameters, observables, ... It is very important to keep these identifiers consistent throughout one project.
+
 **Table of Contents**
 
 [TOC]
@@ -208,6 +210,17 @@ SAv             "mathematical expression"
 * The 1st argument corresponds to an unique identifiers as given in the model definition file (here `Epo` and `SAv`).
 * The 2nd argument specify the `"mathematical expression"` of the input function, see 1.5 for more detailed explanation.
 
-
-
-
+## 2.2 Defining the OBSERVABLES
+Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
+```
+#!matlab
+OBSERVABLES
+tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)"
+pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5"
+...
+```
+* The 1st argument specifies the unique identifiers (here `tSTAT5_au` and `pSTAT5_au`). Please note that this identifier should be the same as the corresponding column header in the data sheet. Also, Observable identifiers are not allowed to be the same as dynamic variable identifiers.
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"au"`), and a plain text used for plots (here `"conc."`). 
+* The 5st argument corresponds to a flag (0=no, 1=yes) that indicates if the maximal value in the data sheet of the respective observable should be rescaled to one. 
+* The 6st argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
+* The 7th argument specify the `"mathematical expression"` of the observable function, it will be places inside the log-10 of argument in case of argument 6 applies.
