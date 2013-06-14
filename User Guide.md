@@ -195,7 +195,19 @@ CONDITIONS
 
 Sections DESCRIPTION, PREDICTOR and INVARIANTS are same as in the model definition file, see 1.1, 1.2 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
 
-## 2.1 Defining the INPUTS
+## 2.1 PREDICTOR section
+Is used to define the independent variable / the predictor. For dynamics model, this is usually time, e.g.
+```
+#!matlab
+
+PREDICTOR
+t               T   "min"     "time"	0	100
+```
+* The 1st argument specifies the unique identifier (here `t`) that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit type (here `T` = time), the unit itself (here `"min"`), and a label used for plots (here `"time"`). 
+* The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
+
+## 2.2 Defining the INPUTS
 Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
 ```
 #!matlab
@@ -207,7 +219,7 @@ SAv             "1 + 0.1*t"
 * The 1st argument corresponds to an unique identifiers as given in the model definition file (here `Epo` and `SAv`).
 * The 2nd argument specify the mathematical expression of the input function (here `"10 + sin(k1*t)"` and `"1 + 0.1*t"`), see 1.5 for more detailed explanation.
 
-## 2.2 Defining the OBSERVABLES
+## 2.3 Defining the OBSERVABLES
 Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
 ```
 #!matlab
@@ -222,7 +234,7 @@ pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * 
 * The 6st argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
 * The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
 
-## 2.2 Defining the ERRORS (the magnitude of the measurement noise)
+## 2.4 Defining the ERRORS (the magnitude of the measurement noise)
 In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
 ```
 #!matlab
@@ -234,7 +246,7 @@ pSTAT5_au		"sd_STAT5_au"
 * The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
 * The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
 
-## 2.2 Defining the CONDITIONS for the specific experiment
+## 2.5 Defining the CONDITIONS for the specific experiment
 Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
