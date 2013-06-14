@@ -174,7 +174,7 @@ Similar to the model definition file experiments have data definition files that
 DESCRIPTION
 ...
 
-PREDICTOR
+PREDICTOR (PREDICTOR-DOSERESPONSE)
 ...
 
 INPUTS
@@ -193,19 +193,17 @@ CONDITIONS
 ...
 ```
 
-Sections DESCRIPTION, PREDICTOR and INVARIANTS are same as in the model definition file, see 1.1, 1.2 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
+Sections DESCRIPTION and INVARIANTS are same as in the model definition file, see 1.1 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
 
-## 2.1 PREDICTOR section
-Is used to define the independent variable / the predictor. For dynamics model, this is usually time, e.g.
+## 2.1 PREDICTOR and PREDICTOR-DOSERESPONSE sections
+Is used to define the independent variable / the predictor. For the data definition file there are two modes available, `PREDICTOR` and `PREDICTOR-DOSERESPONSE`. For using the `PREDICTOR` mode see description in Section 1.2, the independent variable is this case is usually time. In the `PREDICTOR-DOSERESPONSE` mode one can use an existing parameter as additional independent variable
 ```
 #!matlab
 
-PREDICTOR
+PREDICTOR-DOSERESPONSE parameter_name
 t               T   "min"     "time"	0	100
 ```
-* The 1st argument specifies the unique identifier (here `t`) that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit type (here `T` = time), the unit itself (here `"min"`), and a label used for plots (here `"time"`). 
-* The 5th and 6th argument specify the range of the independent variable (here 0-100 minutes).
+In this mode, there has to be a column named `parameter_name` in the data sheet, besides the first column that encodes the standard independent variable (here time `t`). Please note that formally this alternative mode does not change the results, however the plot of the model fit to the data will be modified. For instance if `parameter_name` corresponds to the concentration of a certain input, the result will the a dose response plot.
 
 ## 2.2 Defining the INPUTS
 Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
