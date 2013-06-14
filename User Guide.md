@@ -174,7 +174,7 @@ Similar to the model definition file experiments have data definition files that
 DESCRIPTION
 ...
 
-PREDICTOR (PREDICTOR-DOSERESPONSE)
+PREDICTOR (or PREDICTOR-DOSERESPONSE)
 ...
 
 INPUTS
@@ -193,7 +193,7 @@ CONDITIONS
 ...
 ```
 
-Sections DESCRIPTION and INVARIANTS are same as in the model definition file, see 1.1 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
+Sections `DESCRIPTION` and `INVARIANTS` are same as in the model definition file, see 1.1 and 1.7. The remaining sections will be explained in the following. As in the model definition file lines in the data definition file can be commented out using `//`.
 
 ## 2.1 PREDICTOR and PREDICTOR-DOSERESPONSE sections
 Is used to define the independent variable / the predictor. For the data definition file there are two modes available, `PREDICTOR` and `PREDICTOR-DOSERESPONSE`. For using the `PREDICTOR` mode see description in Section 1.2, the independent variable is this case is usually time. In the `PREDICTOR-DOSERESPONSE` mode one can use an existing parameter as additional independent variable
