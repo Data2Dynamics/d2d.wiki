@@ -14,7 +14,7 @@ The initial steps to fetch the D2D software repository are
 1. Install [SourceTree](http://www.sourcetreeapp.com)
 2. Set user name and email
 3. Click in "add repository" button in the upper left conner of the window
-4. Source URL: [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software)
+4. Source URL: [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) or [https://YOURBITBUCKETUSERNAME@bitbucket.org/d2d-development/d2d-software](https://YOURBITBUCKETUSERNAME@bitbucket.org/d2d-development/d2d-software) without the use of a public key-chain file
 5. Destination Path: select our local path for the D2D software repository
 6. SourceTree will fetch the most recent version of the software from the server
 
