@@ -28,4 +28,5 @@ Installation of Matlab and the D2D software on new Mac versions might lead to te
 
 1. Installation of Xcode with "command line tools" component is required.
 2. (This step might be optional) Link the gcc command in /usr/bin/gcc to /usr/bin/gcc-4.2 using "sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2"
-3. Edit ~/.matlab/yourmatlabversion/mexopt.sh . The default setting for SDKROOT is wrong for recent versions of MacOS and has to be replaced with: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk 
+3. (This step might be optional) For saving plots as PDF and generating reports, link the corresponding commands to /bin/, e.g.: "sudo ln -s /usr/local/bin/ps2pdf /bin/ps2pdf". Repeat this for all required files.
+4. Edit ~/.matlab/yourmatlabversion/mexopt.sh . The default setting for SDKROOT is wrong for recent versions of MacOS and has to be replaced with: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk 
