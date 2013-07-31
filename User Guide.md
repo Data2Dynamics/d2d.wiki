@@ -153,7 +153,10 @@ Take care that there are as many ODEs as dynamic variables in the model.
 ## 1.7 INVARIANTS section
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
 
-## 1.8 CONDITIONS section
+## 1.8 OBSERVABLES and ERRORS sections
+At this point of the model definition files one can specify the default model observables and their corresponding error model. While the sections in the model definition file are optional the corresponding sections in the data definition file are mandatory and override the default specifications. Detailed information about the structuring of the OBSERVABLES and ERRORS sections is therefore given later in 2.3 and 2.4.
+
+## 1.9 CONDITIONS section
 In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
 ```
 #!matlab
