@@ -9,7 +9,9 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 * The software is open source and free for academic usage.
 
 ##[Installation](Installation)##
- 
-##[User Guide](User Guide)##
+
+##[Setting up models](Setting up models)##
+
+##[First steps](First steps)##
 
 ##[How-tos](How-tos)##

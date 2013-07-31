@@ -154,7 +154,7 @@ Take care that there are as many ODEs as dynamic variables in the model.
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
 
 ## 1.8 OBSERVABLES and ERRORS sections
-At this point of the model definition files one can specify the default model observables and their corresponding error model. While the sections in the model definition file are optional the corresponding sections in the data definition file are mandatory and override the default specifications. Detailed information about the structuring of the OBSERVABLES and ERRORS sections is therefore given later in 2.3 and 2.4.
+At this point of the model definition files one can specify the default model observables and their corresponding error model. While the sections in the model definition file are optional the corresponding sections in the data definition file are mandatory and override the default specifications. Detailed information about the structuring of the `OBSERVABLES` and `ERRORS` sections is therefore given later in 2.3 and 2.4.
 
 ## 1.9 CONDITIONS section
 In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
@@ -168,6 +168,9 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 ```
 * The 1st argument specifies a target parameter that occurred in the model definition above.
 * The 2nd argument specifies a mathematical expression that will replace the target parameter in the model (here `"koff/kon"`, `"0"` and `"STAT5ActJAK2/init_EpoRJAK2"`). This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters.
+
+## 1.10 PARAMETERS section
+In this optional section the default settings for parameter can be specified. Please note that the intension of this section is to save final parameter values for documentation purpose. During work in progress parameter values should be manipulate "soft" in the MATLAB workspace variables.
 
 # 2. Data Definition File #
 Similar to the model definition file experiments have data definition files that contain experiment specific information. A data definition file is a plain text file with the ending `.def` located in the subfolder `/Data` of the current MATLAB working directory. Each data set, stored in the subfolder `/Data` as `.xls` or `.csv` file, must have its own data definition file with the same name but the suffix `.def`. The data definition files are structured in various section:
@@ -235,7 +238,7 @@ pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * 
 * The 6st argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
 * The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
 
-## 2.4 Defining the ERRORS (the magnitude of the measurement noise)
+## 2.4 Defining the magnitude of the measurement noise in the ERRORS section
 In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
 ```
 #!matlab
@@ -256,6 +259,9 @@ init_Epo_EpoR    "10"
 ...
 ```
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
+
+## 2.6 PARAMETERS section
+Like in the model definition file, see 1.10 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
 
 # 3. First Steps #
 Once models and data have been implemented in the current working directory (in subfolders `/models` and `/data`) models and data can be loaded, compiled and linked. A typical MATLAB script would look like this
