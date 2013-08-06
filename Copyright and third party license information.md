@@ -1,4 +1,5 @@
-Copyright © 2013 D2D development team (contact: Andreas Raue - mailto:andreas.raue@fdm.uni-freiburg.de). All rights reserved. 
+Copyright © 2013 D2D development team. All rights reserved. 
+Contact: Andreas Raue - andreas.raue@fdm.uni-freiburg.de
 
 The D2D software is based on software developed by Andreas Raue (http://www.fdmold.uni-freiburg.de/~araue/). Since March 2013 the development is continued by the D2D development team using the BitBucket platform. The software is open source and freely available for non-commercial usage. Third party software included in the D2D software and their respective license information is given below.
 
@@ -32,4 +33,3 @@ Additional BSD Notice:
 Source: http://www.ra.cs.uni-tuebingen.de/software/EvA2
 
 The EvA2 software is available under GNU LESSER GENERAL PUBLIC LICENSE [GNU LGPL](http://www.gnu.org/copyleft/lesser.html) and  incorporates the terms and conditions of version 3 of the GNU General Public License [GNU GPL](http://www.gnu.org/licenses/gpl-3.0.html).
-
