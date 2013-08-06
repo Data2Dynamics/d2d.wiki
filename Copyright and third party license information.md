@@ -1,4 +1,6 @@
-The D2D software is developed by the D2D-development team. 
+Copyright © 2013, D2D development team and Andreas Raue (andreas.raue@fdm.uni-freiburg.de). All rights reserved. 
+
+The D2D software is based on software developed by Andreas Raue (http://www.fdmold.uni-freiburg.de/~araue/). Since March 2013 the development is continued by the D2D development team using the BitBucket platform. The software is open source and freely available for non-commercial usage. Third party software included in the D2D software and their respective license information is given below.
 
 **License information for third party software included in the D2D software package:**
 
@@ -6,7 +8,7 @@ The D2D software is developed by the D2D-development team.
 
 ## SUNDIALS (SUite of Nonlinear and DIfferential/ALgebraic equation Solvers) ##
 
-Source: http://computation.llnl.gov/casc/sundials/download/license.html
+Source: http://computation.llnl.gov/casc/sundials
 
 Copyright © 2002, The Regents of the University of California.
 Produced at the Lawrence Livermore National Laboratory.
