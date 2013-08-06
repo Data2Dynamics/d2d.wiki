@@ -20,4 +20,4 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 
 Copyright © 2013 D2D development team. All rights reserved.
 
-Contact: Andreas Raue - andreas.raue@fdm.uni-freiburg.de
+Contact: Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
