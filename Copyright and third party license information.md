@@ -1,6 +1,10 @@
 The D2D software is developed by the D2D-development team. 
 
-## Sundials license information ##
+**License information for third party software included in the D2D software package**
+
+[TOC]
+
+## SUNDIALS (SUite of Nonlinear and DIfferential/ALgebraic equation Solvers) ##
 
 Source: http://computation.llnl.gov/casc/sundials/download/license.html
 
