@@ -16,4 +16,4 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 
 ##[How-tos](How-tos)##
 
-##[Copyright](Copyright)##
+##[Copyright and third party license information](Copyright and third party license information)##
