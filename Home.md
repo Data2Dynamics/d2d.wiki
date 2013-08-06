@@ -18,5 +18,6 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 
 ##[Copyright and third party license information](Copyright and third party license information)##
 
-Copyright © 2013 D2D development team. All rights reserved. 
+Copyright © 2013 D2D development team. All rights reserved.
+
 Contact: Andreas Raue - andreas.raue@fdm.uni-freiburg.de
