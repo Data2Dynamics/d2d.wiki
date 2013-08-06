@@ -39,10 +39,10 @@ The EvA2 software is available under GNU LESSER GENERAL PUBLIC LICENSE [GNU LGPL
 
 Source: http://strscne.de.unifi.it/
 
-Authors: 
-Stefania Bellavia   < stefania.bellavia@unifi.it> 
-Maria Macconi     < maria.macconi@unifi.it> 
-Benedetta Morini < benedetta.morini@unifi.it>
+Authors:
+* Stefania Bellavia   < stefania.bellavia@unifi.it> 
+* Maria Macconi     < maria.macconi@unifi.it> 
+* Benedetta Morini < benedetta.morini@unifi.it>
 
 STRSCNE code has non-commercial purposes.  We assume no responsibility for any errors that 
 may exist in the provided routines.  We welcome questions, comments, recommended changes and 
@@ -50,5 +50,5 @@ bug reports.
 
 If you use this code, the authors would appreciate your acknowledging having done so in the reports, publications, theses, etc., resulting from their use.
 
-S. Bellavia, M. Macconi, B. Morini, An affine scaling trust-region approach to bound-constrained nonlinear systems Applied Numer. Math., Vol. 44, pp. 257-180, 2003
-S. Bellavia,  M. Macconi,  B. Morini, STRSCNE: A Scaled Trust Region Solver for Constrained Nonlinear Equations, Computational Optimization and Applications, Vol. 98, pp. 31-50, 2004. 
+* S. Bellavia, M. Macconi, B. Morini, An affine scaling trust-region approach to bound-constrained nonlinear systems Applied Numer. Math., Vol. 44, pp. 257-180, 2003
+* S. Bellavia,  M. Macconi,  B. Morini, STRSCNE: A Scaled Trust Region Solver for Constrained Nonlinear Equations, Computational Optimization and Applications, Vol. 98, pp. 31-50, 2004. 
