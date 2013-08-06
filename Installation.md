@@ -4,6 +4,7 @@ Download the software and add the folder to your MATLAB search path.
 
 ## System requirements
 
+* Unix based operating system (for instance Linux or Mac)
 * MATLAB (R2011 or newer)
 * MATLAB Symbolic Toolbox
 * MATLAB Optimization Toolbox
