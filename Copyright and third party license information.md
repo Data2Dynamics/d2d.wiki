@@ -35,7 +35,7 @@ Source: http://www.ra.cs.uni-tuebingen.de/software/EvA2
 
 The EvA2 software is available under GNU LESSER GENERAL PUBLIC LICENSE [GNU LGPL](http://www.gnu.org/copyleft/lesser.html) and  incorporates the terms and conditions of version 3 of the GNU General Public License [GNU GPL](http://www.gnu.org/licenses/gpl-3.0.html).
 
-## STRSCNE A Scaled Trust-Region Solver for Constrained Nonlinear Equations ##
+## STRSCNE - A Scaled Trust-Region Solver for Constrained Nonlinear Equations ##
 
 Source: http://strscne.de.unifi.it/
 
