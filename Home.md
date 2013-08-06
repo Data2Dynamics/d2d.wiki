@@ -10,7 +10,7 @@ The Data 2 Dynamics software package is a collection of highly efficient numeric
 * For model calibration both stochastic and deterministic numerical optimization algorithms can be used.
 * For uncertainty analysis of model parameter and predictions, the profile likelihood approach and Markov chain Monte Carlo sampling approaches are available.
 * For efficient numerical solution of the dynamics parallelized numerical solvers are available.
-* The software is open source and free for academic usage.
+* The software is open source and free for non-commercial usage.
 
 ##[Installation](Installation)##
 
