@@ -1,6 +1,6 @@
 The D2D software is developed by the D2D-development team. 
 
-**License information for third party software included in the D2D software package**
+**License information for third party software included in the D2D software package:**
 
 [TOC]
 
