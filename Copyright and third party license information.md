@@ -40,9 +40,10 @@ The EvA2 software is available under GNU LESSER GENERAL PUBLIC LICENSE [GNU LGPL
 Source: http://strscne.de.unifi.it/
 
 Authors:
-* Stefania Bellavia   < stefania.bellavia@unifi.it> 
-* Maria Macconi     < maria.macconi@unifi.it> 
-* Benedetta Morini < benedetta.morini@unifi.it>
+
+* Stefania Bellavia <stefania.bellavia@unifi.it> 
+* Maria Macconi <maria.macconi@unifi.it> 
+* Benedetta Morini <benedetta.morini@unifi.it>
 
 STRSCNE code has non-commercial purposes.  We assume no responsibility for any errors that 
 may exist in the provided routines.  We welcome questions, comments, recommended changes and 
