@@ -16,3 +16,6 @@ REACTIONS
               ->  ProteinA        CUSTOM "BolusInjection"
 ```
 
+In the folder `/example` we provide some showcase applications `Bolus_Injection_Test` that can be used as a starting point for a new modeling project.
+
+![Alt text](figures/bolus_injection.png "Example model for bolus injection.")
