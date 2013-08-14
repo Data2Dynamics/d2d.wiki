@@ -16,5 +16,4 @@ The software implements the profile likelihood approach
 
 This general approach allows to infer both the structural and the practical [identifiability of parameters](http://en.wikipedia.org/wiki/Identifiability) in non-linear and possibly dynamic models by calculating the [profile likelihood](http://en.wikipedia.org/wiki/Likelihood_function#Profile_likelihood). Furthermore, it can be used to calculate likelihood-based [confidence intervals](http://en.wikipedia.org/wiki/Confidence_interval) and to [design optimal experiments](http://en.wikipedia.org/wiki/Optimal_design) that improve parameter identification and therefore also the predictability of a model.
 
-
-
+![Alt text](figures/ple.png "Profile likelihood approach.")
