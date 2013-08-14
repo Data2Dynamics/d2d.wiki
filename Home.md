@@ -10,7 +10,9 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 * For efficient numerical solution of the dynamics parallelized numerical solvers are available.
 * The software is open source and free for non-commercial usage.
 
-** Reference:** Raue et al., Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
+** Main reference:** Raue et al., Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
+
+The software and the theoretical concepts implemented therein were developed based on Systems Biology applications, some of them are provided as [Example applications](Example applications). Further information about [theoretical concepts](Theoretical concepts) and references are provided as well.
 
 ##[Installation and system requirements](Installation)##
 
@@ -18,7 +20,9 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 ##[First steps](First steps)##
 
-##[Example applications](Example applications)##
+##[Example applications and references](Example applications)##
+
+##[Theoretical concepts and references](Theoretical concepts)##
 
 ##Frequently asked questions##
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
