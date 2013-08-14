@@ -16,6 +16,8 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 ##[First steps](First steps)##
 
+##[Example applications](Example applications)##
+
 ##[How-tos](How-tos)##
 
 Copyright © 2013 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright and third party license information)
