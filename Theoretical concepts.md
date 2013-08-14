@@ -1,4 +1,4 @@
-The main functionality of the software was analyzed in 
+The main functionality of the software was presented and analyzed in 
 
 * Raue et al., Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
 
