@@ -30,3 +30,12 @@ The results obtained by the profile likelihood approach were compared to results
 
 * Raue et al., [Joining Forces of Bayesian and Frequentist Methodology: A Study for Inference in the Presence of Non-Identifiability.](http://dx.doi.org/10.1098/rsta.2011.0544) Phil. Trans. Roy. Soc. A 371, 20110544, 2013.
 * Hug et al., [High-Dimensional Bayesian Parameter Estimation: Case Study for a Model of JAK2/STAT5 Signaling.](http://dx.doi.org/10.1016/j.mbs.2013.04.002) Mathematical Biosciences, in press, 2013.
+
+The profile likelihood approach was extended to cover arbitrary model predictions in:
+
+* Kreutz et al., [Likelihood based observability analysis and confidence intervals for predictions of dynamic models.](http://www.biomedcentral.com/1752-0509/6/120/abstract) BMC Systems Biology 6, 120, 2012.
+
+A general overview about the profile likelihood methodology is given in:
+
+* Kreutz et al., [Profile Likelihood in Systems Biology.](http://onlinelibrary.wiley.com/doi/10.1111/febs.12276/full) FEBS Journal 280(11), 2564-2571, 2013.
+
