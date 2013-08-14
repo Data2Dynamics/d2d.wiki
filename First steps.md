@@ -30,12 +30,12 @@ Displays the list of all model parameters, their current values, upper bound (ub
 ```
 #!matlab
 
-Parameters: # = free, C = constant, D = dynamic, E = error model
+Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error model
 
-          name                 lb      value       ub       10^value    fitted   prior
-#   1|D |     gp130_act_jak1 | -5      +0.23       +3 | 1       +1.7 |       1 | uniform(-5,3) 
-#   2|D |    init_JAK1_gp130 | -5      -0.55       +3 | 1      +0.28 |       1 | uniform(-5,3) 
-#   3|D |         init_SOCS3 | -5      -0.44       +3 | 1      +0.37 |       1 | uniform(-5,3) 
+           name                       lb       value       ub          10^value        fitted   prior
+#   1|DI | CISEqc                   |       -3       +2.6         +4 | 1   +4.3e+02 |       1 | uniform(-3,4) 
+#   2|DI | CISEqcOE                 |       -3      -0.28         +3 | 1      +0.53 |       1 | uniform(-3,3) 
+#   3|D  | CISInh                   |       -3       +8.9        +12 | 1   +7.9e+08 |       1 | uniform(-3,12)
 ...
 ```
 ## 2. arPlot
