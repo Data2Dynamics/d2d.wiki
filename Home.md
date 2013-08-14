@@ -20,9 +20,9 @@ The software and the theoretical concepts implemented therein were developed bas
 
 ##[First steps](First steps)##
 
-##[Example applications and references](Example applications)##
+##[Example applications](Example applications)##
 
-##[Theoretical concepts and references](Theoretical concepts)##
+##[Theoretical concepts](Theoretical concepts)##
 
 ##Frequently asked questions##
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
