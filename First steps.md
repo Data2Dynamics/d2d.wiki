@@ -21,7 +21,7 @@ arLink;
 ```
 After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
 
-**Table of Contents**
+**Basic commands**
 
 [TOC]
 
