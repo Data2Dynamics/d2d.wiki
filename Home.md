@@ -2,7 +2,7 @@
 
 Contact: Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
-The Data 2 Dynamics software package is a collection of highly efficient numerical methods for quantitative dynamic modeling and a comprehensive model and data description language. The software facilitates the construction of dynamical models for biochemical reaction networks. The key feature is reliable and efficient model calibration and parameter estimation using numerical optimization methods and the assessment of measurement and model prediction uncertainties. To this end various approaches are provided.
+The Data 2 Dynamics software package is a collection of numerical methods for quantitative dynamic modeling and a comprehensive model and data description language. The software facilitates the construction of dynamical models for biochemical reaction networks. The key feature is reliable and efficient model calibration and parameter estimation using numerical optimization methods and the assessment of measurement and model prediction uncertainties. To this end various approaches are provided.
 
 * For the assessment of measurement noise of experimental data can either be explicitly provided or simultaneously estimated with the model dynamics. For the latter approach a parameterized noise model is used. 
 * For model calibration both stochastic and deterministic numerical optimization algorithms can be used.
