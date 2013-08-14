@@ -18,7 +18,7 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 ##[Example applications](Example applications)##
 
-##How-tos##
+##Frequently asked questions##
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
 * [How to implement a bolus injection ?](How to implement a bolus injection) 
 
