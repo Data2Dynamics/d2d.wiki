@@ -39,3 +39,4 @@ A general overview about the profile likelihood methodology is given in:
 
 * Kreutz et al., [Profile Likelihood in Systems Biology.](http://onlinelibrary.wiley.com/doi/10.1111/febs.12276/full) FEBS Journal 280(11), 2564-2571, 2013.
 
+See also [Profile Likelihood Approach](http://www.fdmold.uni-freiburg.de/~araue/pmwiki.php/Main/ProfileLikelihoodApproach#sMain.ProfileLikelihoodApproach_1) for questions concerning the profile likelihood approach.
