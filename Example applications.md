@@ -5,13 +5,27 @@ In the folder `/Examples` we provide some showcase applications, including model
 ## 1) Real data applications ##
 
 ### 1.1) Epo receptor model in BaF2 cells ###
-Becker et al. [Covering a broad dynamic range: information processing at the erythropoietin receptor.](http://www.sciencemag.org/cgi/content/abstract/science.1184913) Science 328(5984), pp. 1404-1408, 2010. Folder `/Examples/Becker_Science2010`. 85 data points, 16 free parameters, 2 experimental conditions.
+
+Folder `/Examples/Becker_Science2010`. 85 data points, 16 free parameters, 2 experimental conditions.
+
+**Reference**
+Becker et al. [Covering a broad dynamic range: information processing at the erythropoietin receptor.](http://www.sciencemag.org/cgi/content/abstract/science.1184913) Science 328(5984), pp. 1404-1408, 2010. 
 
 ### 1.2) IL-13 induced JAK2/STAT5 signaling model in CFU-E cells ###
-Raia et al. [Dynamic Mathematical Modeling of IL13-induced Signaling in Hodgkin and Primary Mediastinal B-cell Lymphoma Allows Prediction of Therapeutic Targets.](http://cancerres.aacrjournals.org/content/71/3/693) Cancer Research 71, pp. 693-704, 2011. Folder `/Examples/Raia_CancerResearch2011`. 205 data points, 39 free parameters, 4 experimental conditions.
+
+Folder `/Examples/Raia_CancerResearch2011`. 205 data points, 39 free parameters, 4 experimental conditions.
+
+**Reference**
+
+Raia et al. [Dynamic Mathematical Modeling of IL13-induced Signaling in Hodgkin and Primary Mediastinal B-cell Lymphoma Allows Prediction of Therapeutic Targets.](http://cancerres.aacrjournals.org/content/71/3/693) Cancer Research 71, pp. 693-704, 2011. 
 
 ### 1.3) Epo induced JAK2/STAT5 signaling model in MedB-1 cells ###
-Bachmann et al. [Division of Labor by Dual Feedback Regulators Controls JAK2/STAT5 Signaling over Broad Ligand Range.](http://www.nature.com/msb/journal/v7/n1/full/msb201150.html) Molecular Systems Biology 516, 7, 2011. Folder `/Examples/Bachmann_MSB2011`. 542 data points, 113 free parameters, 24 experimental conditions.
+
+Folder `/Examples/Bachmann_MSB2011`. 542 data points, 113 free parameters, 24 experimental conditions.
+
+**Reference**
+
+Bachmann et al. [Division of Labor by Dual Feedback Regulators Controls JAK2/STAT5 Signaling over Broad Ligand Range.](http://www.nature.com/msb/journal/v7/n1/full/msb201150.html) Molecular Systems Biology 516, 7, 2011. 
 
 ## 2) Simulated data applications ##
 
