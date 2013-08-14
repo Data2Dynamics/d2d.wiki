@@ -1,6 +1,6 @@
 Section 1 describes how a model can be set up and Section 2 how experimental data can be linked to the model.
 
-In the folder `/example` we provide some showcase applications (e.g. `Becker_2010` and `Bachmann_2011`) that can be used as a starting point for a new modeling project.
+In the folder `/Examples` we provide some showcase applications (e.g. `Becker_2010` and `Bachmann_2011`) that can be used as a starting point for a new modeling project.
 
 Please note that the software make heavy use of identifiers for all model and data quantities, for instance for dynamic variables, inputs, parameters, observables, ... It is very important to keep these identifiers consistent throughout one project.
 

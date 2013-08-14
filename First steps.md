@@ -1,6 +1,6 @@
 The basic functionality of the software that loads, links, plots and fits model and data will be explained.
 
-In the folder `/example` we provide some showcase applications (e.g. `Becker_2010` and `Bachmann_2011`) that can be used as a starting point for a new modeling project.
+In the folder `/Examples` we provide some showcase applications (e.g. `Becker_2010` and `Bachmann_2011`) that can be used as a starting point for a new modeling project.
 
 Once models and data have been implemented in the current working directory (in subfolders `/models` and `/data`) models and data can be loaded, compiled and linked. A typical MATLAB script would look like this
 ```

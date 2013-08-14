@@ -16,8 +16,6 @@ REACTIONS
               ->  ProteinA        CUSTOM "BolusInjection"
 ```
 
-In the folder `/example` we provide some showcase applications `Bolus_Injection_Test` that can be used as a starting point for a new modeling project:
+In the folder `/Examples` we provide some showcase applications `Bolus_Injection_Test` that can be used as a starting point for a new modeling project.
 
 ![Alt text](figures/bolus_injection.png "Example model for bolus injection.")
-
-In this example a bolus of 5 nM is injected at time point 40 minutes over a period of 1 minute, as the counter state `ProteinC` indicates.
