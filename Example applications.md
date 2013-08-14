@@ -3,6 +3,6 @@ In the folder `/Examples` we provide some showcase applications, including model
 ## Real data applications ##
 * Becker et al. [Covering a broad dynamic range: information processing at the erythropoietin receptor](http://www.sciencemag.org/cgi/content/abstract/science.1184913), Science 328(5984), pp. 1404-1408, 2010. Folder `/Examples/Becker_Science2010`. 85 data points, 16 free parameters, 2 experimental conditions.
 
-* Bachmann et al., Molecular Systems Biology 2011
+* Bachmann et al. [Division of Labor by Dual Feedback Regulators Controls JAK2/STAT5 Signaling over Broad Ligand Range](http://www.nature.com/msb/journal/v7/n1/full/msb201150.html) Molecular Systems Biology 516, 7, 2011. Folder `/Examples/Bachmann_MSB2011`. 542 data points, 113 free parameters, 24 experimental conditions.
 
 ## Simulated data applications ##
