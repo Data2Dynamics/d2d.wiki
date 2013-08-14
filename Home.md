@@ -12,7 +12,7 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 ** Main reference:** Raue et al., Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
 
-The software and the theoretical concepts implemented therein were developed based on Systems Biology applications, some of them are provided as [Example applications](Example applications). Further information about [theoretical concepts](Theoretical concepts) and references are provided as well.
+The software and the theoretical concepts implemented therein were developed based on Systems Biology applications, some of them are provided as [Example applications](example applications). Further information about [theoretical concepts](Theoretical concepts) and references are provided as well.
 
 ##[Installation and system requirements](Installation)##
 
