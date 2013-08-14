@@ -14,15 +14,15 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 The software and the theoretical concepts implemented therein were developed based on Systems Biology applications, some of them are provided as [example applications](Example applications). Further information about [theoretical concepts](Theoretical concepts) and references are provided as well.
 
-##[Installation and system requirements](Installation)##
+##[1. Installation and system requirements](Installation)##
 
-##[Setting up models](Setting up models)##
+##[2. Setting up models](Setting up models)##
 
-##[First steps](First steps)##
+##[3. First steps](First steps)##
 
-##[Example applications](Example applications)##
+##[4. Example applications](Example applications)##
 
-##[Theoretical concepts](Theoretical concepts)##
+##[5. Theoretical concepts](Theoretical concepts)##
 
 ##Frequently asked questions##
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
