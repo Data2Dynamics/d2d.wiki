@@ -12,8 +12,13 @@ The software was awarded twice as best performer in the [Dialogue for Reverse En
 
 The software implements the profile likelihood approach
 
-*  Raue et al., [Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood.](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btp358v1) Bioinformatics 25(15), 1923-1929, 2009.
+* Raue et al., [Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood.](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btp358v1) Bioinformatics 25(15), 1923-1929, 2009.
 
 This general approach allows to infer both the structural and the practical [identifiability of parameters](http://en.wikipedia.org/wiki/Identifiability) in non-linear and possibly dynamic models by calculating the [profile likelihood](http://en.wikipedia.org/wiki/Likelihood_function#Profile_likelihood). Furthermore, it can be used to calculate likelihood-based [confidence intervals](http://en.wikipedia.org/wiki/Confidence_interval) and to [design optimal experiments](http://en.wikipedia.org/wiki/Optimal_design) that improve parameter identification and therefore also the predictability of a model.
 
 ![Alt text](figures/ple.png "Profile likelihood approach.")
+
+An application to a model from cell biology (Becker et al., Science 2010, see in [example applications](Example applications)) that illustrates the iterative cycle between modeling and experimentation can be found in:
+
+* Raue et al., [Identifiability and Observability Analysis for Experimental Design in Non-Linear Dynamical Models.](http://link.aip.org/link/?CHA/20/045105) Chaos 20(4), 045105, 2010.
+
