@@ -5,5 +5,5 @@ Such event can be modeled by an additional input function:
 ```
 #!matlab
 INPUTS
-BolusInjection        C   "nM"   "conc."   "bolus_amount * (1/(sqrt(2*pi*)) )"
+BolusInjection        C   "nM"   "conc."   "bolus_amount * (1/(sqrt(2*pi*injection_duration^2)) * exp(-(t - injection_timepoint)/(2*injection_duration^2)))"
 ```
