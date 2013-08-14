@@ -43,6 +43,8 @@ Opens plots of the model trajectories and of the experimental data for the curre
 
 ![Alt text](figures/arPlot2_small.png "Output of `arPlot`")
 
+`arPlotter` opens a small graphical user interface that allows select with data sets and available quantities to display by `arPlot` command. 
+
 ## 3. arFit
 Runs the currently selected numerical optimization algorithm to calibrate the model to the experimental data. Maximum likelihood estimation is used here. If the the option flag in the global variable `ar.config.showFitting = true` the process of the model calibration is shown during the estimation (see `arPlot`).
 
