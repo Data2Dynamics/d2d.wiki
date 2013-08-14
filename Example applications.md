@@ -5,6 +5,8 @@ In the folder `/Examples` we provide some showcase applications, including model
 
 * Bachmann et al. [Division of Labor by Dual Feedback Regulators Controls JAK2/STAT5 Signaling over Broad Ligand Range.](http://www.nature.com/msb/journal/v7/n1/full/msb201150.html) Molecular Systems Biology 516, 7, 2011. Folder `/Examples/Bachmann_MSB2011`. 542 data points, 113 free parameters, 24 experimental conditions.
 
+* Raia et al. [Dynamic Mathematical Modeling of IL13-induced Signaling in Hodgkin and Primary Mediastinal B-cell Lymphoma Allows Prediction of Therapeutic Targets.](http://cancerres.aacrjournals.org/content/71/3/693) Cancer Research 71, pp. 693-704, 2011. Folder `/Examples/Raia_CancerResearch2011`. 205 data points, 39 free parameters
+
 ## Simulated data applications ##
 
 * Test model to demonstrate how to use bolus injections. Folder `/Examples/Bolus_Injection_Test`.
