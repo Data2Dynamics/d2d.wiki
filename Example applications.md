@@ -6,3 +6,5 @@ In the folder `/Examples` we provide some showcase applications, including model
 * Bachmann et al. [Division of Labor by Dual Feedback Regulators Controls JAK2/STAT5 Signaling over Broad Ligand Range.](http://www.nature.com/msb/journal/v7/n1/full/msb201150.html) Molecular Systems Biology 516, 7, 2011. Folder `/Examples/Bachmann_MSB2011`. 542 data points, 113 free parameters, 24 experimental conditions.
 
 ## Simulated data applications ##
+
+* Test model to demonstrate how to use bolus injections. Folder `/Examples/Bolus_Injection_Test`.
