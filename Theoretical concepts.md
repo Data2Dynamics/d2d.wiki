@@ -22,3 +22,11 @@ An application to a model from cell biology (Becker et al., Science 2010, see in
 
 * Raue et al., [Identifiability and Observability Analysis for Experimental Design in Non-Linear Dynamical Models.](http://link.aip.org/link/?CHA/20/045105) Chaos 20(4), 045105, 2010.
 
+A more general overview about identifiability and its consequences on model predictions in terms of [observability](http://en.wikipedia.org/wiki/Observability) can be found in:
+
+* Raue et al., [Addressing Parameter Identifiability by Model-Based Experimentation.](http://dx.doi.org/10.1049/iet-syb.2010.0061) IET Systems Biology 5(2), 120-130, 2011.
+
+The results obtained by the profile likelihood approach were compared to results of [Markov-chain Monte Carlo sampling](http://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo) in:
+
+* Raue et al., [Joining Forces of Bayesian and Frequentist Methodology: A Study for Inference in the Presence of Non-Identifiability.](http://dx.doi.org/10.1098/rsta.2011.0544) Phil. Trans. Roy. Soc. A 371, 20110544, 2013.
+* Hug et al., [High-Dimensional Bayesian Parameter Estimation: Case Study for a Model of JAK2/STAT5 Signaling.](http://dx.doi.org/10.1016/j.mbs.2013.04.002) Mathematical Biosciences, in press, 2013.
