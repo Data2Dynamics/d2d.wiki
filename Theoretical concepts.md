@@ -2,7 +2,7 @@ The main functionality of the software was presented and analyzed in
 
 * Raue A., et al. Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
 
-## Benchmarking the performance of the software ##
+## Performance benchmarks ##
 
 The software was awarded twice as best performer in the [Dialogue for Reverse Engineering Assessments and Methods (DREAM)](http://www.the-dream-project.org/). 2011 in the [DREAM6 Estimation of Model Parameters Challenge](http://www.the-dream-project.org/challenges/dream6-estimation-model-parameters-challenge) and 2012 in the [DREAM8 Network Topology and Parameter Inference Challenge](http://www.the-dream-project.org/challenges/network-topology-and-parameter-inference-challenge).
 
