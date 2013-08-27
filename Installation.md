@@ -1,6 +1,6 @@
-The source code of our community based software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. Of course, the software can also simply be downloaded.
+The source code of our community based software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. 
 
-Download the software and add the folder to your MATLAB search path.
+Of course, the software can also simply be downloaded from the [https://bitbucket.org/d2d-development/d2d-software/overview](overview) webpage. Download the software and add the folder to your MATLAB search path.
 
 **Further topics:**
 
