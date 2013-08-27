@@ -6,7 +6,7 @@ In the folder `/Examples` we provide some showcase applications, including model
 
 ## 1. Real data applications ##
 
-### 1.1. Epo receptor model in BaF2 cells - Becker et al., Science 2010 ###
+### 1.1. Epo receptor model in BaF3 cells - Becker et al., Science 2010 ###
 
 Folder `/Examples/Becker_Science2010`. 
 
