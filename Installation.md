@@ -1,6 +1,4 @@
-The source code of our community based software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. 
-
-Of course, the software can also simply be downloaded from the [overview](overview) webpage. Download the software and add the folder to your MATLAB search path.
+The software can be downloaded from the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `arFramework3` to your MATLAB search path.
 
 **Further topics:**
 
@@ -15,6 +13,8 @@ Of course, the software can also simply be downloaded from the [overview](overvi
 * MATLAB Statistics Toolbox
 
 ## Using the SourceTree software
+
+The source code of our community based software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. 
 
 The initial steps to fetch the D2D software repository are
 
