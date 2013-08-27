@@ -1,6 +1,6 @@
 The main functionality of the software was presented and analyzed in 
 
-* Raue A., et al. Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLoS ONE, in press, 2013.
+* Raue A., et al. [Lessons Learned from Quantitative Dynamical Modeling in Systems Biology](https://bytebucket.org/d2d-development/d2d-software/wiki/documents/QDM_PLoS_ONE_preprint.pdf). PLoS ONE, in press, 2013.
 
 **Further topics**
 
