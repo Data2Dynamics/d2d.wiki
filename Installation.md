@@ -1,4 +1,4 @@
-The software can be downloaded from the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `arFramework3` to your MATLAB search path.
+The software can be downloaded from the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
 
 **Further topics:**
 
