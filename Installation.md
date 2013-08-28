@@ -6,12 +6,12 @@ The software can be downloaded from the [overview](https://bitbucket.org/d2d-dev
 
 ## System requirements
 
-* MATLAB (R2011 or newer)
+* MATLAB (best R2010 or newer)
 * MATLAB Symbolic Toolbox
 * MATLAB Optimization Toolbox
 * (optional: MATLAB Statistics Toolbox)
 
-The ODE solver uses parallelization with the `pthread` package. This only work for Unix type operating system, for instance Linux or Mac OS X.
+The ODE solver uses parallelization with the `pthread` package. This only work for Unix type operating system, for instance Linux or Mac OS X. Take care to setup your MATLAB mex compiler correctly.
 
 ## Using the SourceTree software
 
