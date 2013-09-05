@@ -20,7 +20,7 @@ cov_1_2     C   "nmol/l^2"    "conc.^2"
 cov_2_2     C   "nmol/l^2"    "conc.^2"
 ...
 ```
-Please note that component `cov_1_2` and `cov_2_1` are identical and can be omitted.
+Please note that component `cov_1_2` and `cov_2_1` will be identical.
 ```
 #!matlab
 ODES
@@ -45,4 +45,5 @@ ERRORS
 obs_mu_1    "sqrt(cov_1_1 + sd_mu_1)"
 obs_mu_2    "sqrt(cov_2_2 + sd_mu_2)"
 ```
+The error model parameters `sd_mu_1` and `sd_mu_2` implement additional measurement noise. Please note that these `OBERSERVABLES` do not take into account correlation information about `mu_1` and `m_2` that might be available. If such information should be considered a more complicated likelihood function has to be implemented manually.
 
