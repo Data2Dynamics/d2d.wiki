@@ -98,7 +98,7 @@ npSTAT5         C   "nM"      "conc."       nuc 1 "nuclear phospho STAT5" 1
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes), default is yes.
-* The 7th argument a clear text label for plotting
+* The 7th argument a clear text label for plotting.
 * The 8th argument specifies if the state is strictly positive (0=no, 1=yes), default is yes.
 
 ## 1.5 Defining the INPUTS
