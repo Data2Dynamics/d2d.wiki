@@ -148,7 +148,7 @@ ODES
 "mathematical expression 3"
 ...
 ```
-Take care that there are as many ODEs as dynamic variables in the model.
+where these mathematical expressions define the right-hand sides of the ODEs. Take care that there are as many ODEs as dynamic variables in the model.
 
 ## 1.7 INVARIANTS section
 This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
