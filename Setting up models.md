@@ -89,15 +89,17 @@ This section describes the dynamic variables / states that evolve over time as w
 #!matlab
 
 STATES
-STAT5           C   "nM"      "conc."       cyt 1
-pSTAT5          C   "nM"      "conc."       cyt 1
-npSTAT5         C   "nM"      "conc."       nuc 1
+STAT5           C   "nM"      "conc."       cyt 1 "STAT5"                 1
+pSTAT5          C   "nM"      "conc."       cyt 1 "phospho STAT5"         1
+npSTAT5         C   "nM"      "conc."       nuc 1 "nuclear phospho STAT5" 1
 ...
 ```
 * The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. Initial conditions for each dynamic variable will be generated as free parameters using the prefix `init_`.
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
-* The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes).
+* The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes), default is yes.
+* The 7th argument a clear text label for plotting
+* The 8th argument specifies if the state is strictly positive (0=no, 1=yes), default is yes.
 
 ## 1.5 Defining the INPUTS
 In this section input function, usually depending on the independent variable, can be specified. The input function can be used in the mathematical expression later, such as the reaction rate equations or the observables. Please note that the input do not belong to a specific compartment. The user has to ensure plausibility of the usage of the input function himself.
@@ -262,4 +264,3 @@ Please note that these "data" conditions are applied to the model after the "mod
 
 ## 2.6 PARAMETERS section
 Like in the model definition file, see 1.10 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
-
