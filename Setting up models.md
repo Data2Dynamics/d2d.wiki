@@ -116,13 +116,21 @@ SAv             C   "units/cell"   "conc."   "k3"
 
 Sometimes the input function should account for a change in the value of a dynamic variable, see the [bolus injection example](https://bitbucket.org/d2d-development/d2d-software/wiki/How%20to%20implement%20a%20bolus%20injection).
 
-### 1.5.1. Step functions and user defined functions
+### 1.5.1 Step functions and user defined functions
 Also, step functions and user defined functions can be used as mathematical expression of the input function:
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (usually time).
 
 Further input function can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
+
+### 1.5.2 A general input function
+Often, an input consists of transient and sustained parts. Such behaviour can be implemented by the following expression:
+```
+#!matlab
+"gif_amp_trans*(1-exp(-t/gif_timescale_sust))*exp(-t/(gif_timescale_trans)) + gif_amp_sust*(1-exp(-t/gif_timescale_sust))"
+```
+The function has three parameters, two amplitudes (`gif_amp_trans` and `gif_amp_sust`) and two time scales (`gif_timescale_trans` and `gif_timescale_sust`), that encode the transient and sustained parts.
 
 ## 1.6 Defining the dynamics
 This section describes the ODE system that determines the time evolution of the states. One can either specify `REACTIONS` or `ODES` directly.
