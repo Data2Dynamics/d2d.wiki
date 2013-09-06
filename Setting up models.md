@@ -267,6 +267,8 @@ Sometimes, instead of using a parametrized function for the measurement noise, o
 
 To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiterrors = 1` indicates the standard mode where the error model is used and estimated together with the dynamics. `ar.config.fiterrors = 0` indicates that the error model is used but not estimated, i.e. its parameters are fixed.
 
+For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
+
 ## 2.5 Defining the CONDITIONS for the specific experiment
 Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
 ```
