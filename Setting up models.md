@@ -112,7 +112,9 @@ SAv             C   "units/cell"   "conc."   "k3"
 ```
 * The 1st argument specifies the unique identifiers (here `Epo` and `SAv`) that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
-* The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value). 
+* The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value).
+
+Sometimes the input function should account for a change in the value of a dynamic variable, see the [bolus injection example](https://bitbucket.org/d2d-development/d2d-software/wiki/How%20to%20implement%20a%20bolus%20injection).
 
 ### 1.5.1. Step functions and user defined functions
 Also, step functions and user defined functions can be used as mathematical expression of the input function:
