@@ -117,20 +117,22 @@ SAv             C   "units/cell"   "conc."   "k3"
 Sometimes the input function should account for a change in the value of a dynamic variable, see the [bolus injection example](https://bitbucket.org/d2d-development/d2d-software/wiki/How%20to%20implement%20a%20bolus%20injection).
 
 ### 1.5.1 Step functions, cubic splines and user defined functions
-Also, step functions, splines and user defined functions can be used as mathematical expression of the input function:
+Step functions, splines and user defined functions can be used as mathematical expression of the input function.
+
+**Step functions** can be defined by: 
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
-* `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable (here `t`).
+* `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable `t`.
 
-Cubic splines with 3, 4 or 5 knots can be defined by:
+**Cubic splines** with 3, 4 or 5 knots can be defined by:
 
 * `"spline3(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, q_initial_slope_constraint, initial_slope)"`
 * `"spline4(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, q_initial_slope_constraint, initial_slope)"`
 * `"spline5(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5, q_initial_slope_constraint, initial_slope)"`
 
-Here, `t` denotes the independent variable, `t_knot1-5` indicate the locations of the spline knots (these should be fixed to a numeric value), `p_knot1-5` denote the spline parameters (these can either be fixed or left as free parameters to be estimated) and `q_initial_slope_constraint` is a flag (`0` = no, `1` = yes) that indicates if the slope of the spline at the first knot is to be constained to the value given in `initial_slope` (both values should be fixed to a numeric value). If the spline should be constrained to positive values use the functions `spline_pos3`, `spline_pos4` and `spline_pos5` the same way as described above.
+Here, `t` denotes the independent variable, `t_knot1-5` indicate the locations of the spline knots (these should be fixed to a numeric value), `p_knot1-5` denote the spline parameters (these can either be fixed or left as free parameters to be estimated) and `q_initial_slope_constraint` is a flag (`0` = no, `1` = yes) that indicates if the slope of the spline at the first knot is to be constained to the value given in `initial_slope` (both values should be fixed to a numeric value). If the spline should be constrained to positive values use the functions `spline_pos3`, `spline_pos4` and `spline_pos5` the same way as described above. An example using splines is given in `Examples/Swameye_PNAS2003`.
 
-Further custom input function can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
+**Custom input function** can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
 
 ### 1.5.2 A general input function
 Often, an input consists of transient and sustained parts. Such behaviour can be implemented by the following expression:
