@@ -2,7 +2,7 @@
 
 [TOC]
 
-## Main functionality ## 
+## Main functionality ##
 
 The main features of the software, **comprehensive estimation of measurement noise and model dynamics**, **efficient simulation of dynamics and derivatives** and **reliable parameter estimation** was presented and analyzed in 
 
