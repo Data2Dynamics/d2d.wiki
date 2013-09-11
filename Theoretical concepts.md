@@ -10,7 +10,13 @@ The main functionality of the software was presented and analyzed in
 
 The software was awarded twice as best performer in the [Dialogue for Reverse Engineering Assessments and Methods (DREAM)](http://www.the-dream-project.org/). 2011 in the [DREAM6 Estimation of Model Parameters Challenge](http://www.the-dream-project.org/challenges/dream6-estimation-model-parameters-challenge) and 2012 in the [DREAM8 Network Topology and Parameter Inference Challenge](http://www.the-dream-project.org/challenges/network-topology-and-parameter-inference-challenge).
 
-* Steiert B., et al. [Experimental Design for Parameter Estimation of Gene Regulatory Networks.](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0040052) PLoS ONE 7(7), e40052, 2012.
+* Steiert B., et al. [Experimental Design for Parameter Estimation of Gene Regulatory Networks](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0040052). PLoS ONE 7(7), e40052, 2012.
+
+## Input estimation ##
+
+Model input often have to be estimated from experimental data as well. For a statistically sound description of the model the input signals should be comprehensively estimated with the model dynamics.
+
+* Schelker M., et al. [Comprehensive estimation of input signals and dynamical parameters in biochemical reaction networks](http://bioinformatics.oxfordjournals.org/content/28/18/i529.abstract). Bioinformatics 28(18), i522-i528, 2012.
 
 ## Uncertainty analysis and experimental design ##
 
