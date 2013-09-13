@@ -17,6 +17,7 @@ After calling the `Setup.m` script we see the following figure.
 In this model the input `pEpoR` is model as strictly posive splines with five knots:
 
 ```
+#!matlab
 pEpoR   C   "au"   "conc."   "spline_pos5(t, 0.0, sp1, 5.0, sp2, 10.0, sp3, 20.0, sp4, 60.0, sp5, 0, 0.0)"
 ```
 
@@ -26,6 +27,7 @@ The spline parameters `sp1-5` are estimated together with the model dynamics and
 
 In the `Setup.m` script we can switch the flag 
 ```
+#!matlab
 useErrorModel = true;
 if(~useErrorModel)
     % do not fit error model
