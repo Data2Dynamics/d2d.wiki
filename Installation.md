@@ -1,4 +1,6 @@
-The software can be downloaded from the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
+# Installation
+
+The software can be downloaded from the box on the right hand side of the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
 
 **Further topics:**
 
@@ -11,7 +13,9 @@ The software can be downloaded from the [overview](https://bitbucket.org/d2d-dev
 * MATLAB Optimization Toolbox
 * (optional: MATLAB Statistics Toolbox)
 
-The ODE solver uses parallelization with the `pthread` package. This only work for Unix type operating system, for instance Linux or Mac OS X. Take care to setup your MATLAB mex compiler correctly.
+Take care to setup your MATLAB mex compiler correctly.
+
+The parallelization uses the `pthread` package. This only work for Unix type operating system, for instance Linux or Mac OS X. On Windows systems parallelization is disabled. 
 
 ## Using the SourceTree software
 

@@ -1,6 +1,8 @@
-Section 1 describes how a model can be set up and Section 2 how experimental data can be linked to the model.
+# Setting up models
 
-In the folder `/Examples` we provide some showcase applications (e.g. `Becker_2010` and `Bachmann_2011`) that can be used as a starting point for a new modeling project.
+In the folder `/Examples` we provide some showcase applications that can be used as a starting point for new modeling projects.
+
+Section 1 describes how a model can be set up and Section 2 how experimental data can be linked to the model.
 
 Please note that the software make heavy use of identifiers for all model and data quantities, for instance for dynamic variables, inputs, parameters, observables, ... It is very important to keep these identifiers consistent throughout one project.
 
@@ -246,7 +248,7 @@ SAv             "1 + 0.1*t"
 * The 2nd argument specify the mathematical expression of the input function (here `"10 + sin(k1*t)"` and `"1 + 0.1*t"`), see 1.5 for more detailed explanation.
 
 ## 2.3 Defining the OBSERVABLES
-Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
+Each experiment can have a different observation functions. Therefore, in the data definition file the observables can be redefined for this specific experiment. However, for obsevable that are use similarly in various data sets, we recomment to define these in the model definition file, see Section 1.8.
 ```
 #!matlab
 OBSERVABLES
