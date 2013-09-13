@@ -36,7 +36,6 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [Installation and system requirements](Installation)
 * [Setting up models](Setting up models)
 * [First steps](First steps)
-* [Example applications](Example applications)
 
 ## Frequently asked questions
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
