@@ -2,7 +2,7 @@
 
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
-** Cite:** Raue A., et al. [Lessons Learned from Quantitative Dynamical Modeling in Systems Biology.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0074335) PLOS ONE, in press, 2013.
+** Cite:** Raue A., et al. [Lessons Learned from Quantitative Dynamical Modeling in Systems Biology.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0074335) PLOS ONE, 8(9), e74335, 2013.
 
 **Download:** From the box on the right hand side of the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage.
 
