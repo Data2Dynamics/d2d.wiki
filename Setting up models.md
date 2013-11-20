@@ -281,7 +281,10 @@ To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiter
 
 For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
 
-## 2.5 Defining the CONDITIONS for the specific experiment
+## 2.5 INVARIANTS section
+This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
+
+## 2.6 Defining the CONDITIONS for the specific experiment
 Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
@@ -291,5 +294,5 @@ init_Epo_EpoR    "10"
 ```
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
 
-## 2.6 PARAMETERS section
+## 2.7 PARAMETERS section
 Like in the model definition file, see 1.10 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
