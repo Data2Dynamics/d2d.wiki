@@ -31,6 +31,15 @@ Additional BSD Notice:
 2. Neither the United States Government nor the University of California nor any of their employees, makes any warranty, express or implied, or assumes any liability or responsibility for the accuracy, completeness, or usefulness of any information, apparatus, product, or process disclosed, or represents that its use would not infringe privately-owned rights.
 3. Also, reference herein to any specific commercial products, process, or services by trade name, trademark, manufacturer or otherwise does not necessarily constitute or imply its endorsement, recommendation, or favoring by the United States Government or the University of California. The views and opinions of authors expressed herein do not necessarily state or reflect those of the United States Government or the University of California, and shall not be used for advertising or product endorsement purposes.
 
+## pthreads-win32 - a POSIX threads library for Microsoft Windows
+
+**Source:** http://sources.redhat.com/pthreads-win32
+
+Copyright © 2001,2006 Ross P. Johnson. All rights reserved.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed. Pthreads-win32 is covered by the GNU LESSER GENERAL PUBLIC LICENSE [GNU LGPL](http://www.gnu.org/copyleft/lesser.html).
+
+
 ## EvA2 evolutionary algorithms workbench
 
 **Source:** http://www.ra.cs.uni-tuebingen.de/software/EvA2
