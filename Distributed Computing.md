@@ -10,7 +10,10 @@ In addition to [multi-threading](Parallelization), some functions take advantage
 
 Before the following functions can be used on a cluster, the function `arCompileCluster.m` has to be called to generate corresponding mex-files on each cluster worker.
 
-* `arChi2s.m` or `arChi2LHS.m` uses a PARFOR loop to accelerate the objective function evaluation for the different parameters sets. Before this function can also be used on a cluster the function `arCompileCluster.m` has to be called to generate corresponding mex-files on each cluster worker.
+* `arChi2s.m` or `arChi2LHS.m` uses a PARFOR loop to accelerate the objective function evaluation for the different parameters sets. 
+
+* Similarly, `arFits.m` or `arFitLHS.m` uses a PARFOR loop to accelerate the multiple parameter estimation runs for different initial parameters sets. 
+
 
 ### Performance Comparison
 
