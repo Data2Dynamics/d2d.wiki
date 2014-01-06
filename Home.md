@@ -6,7 +6,7 @@
 
 **Download:** From the box on the right hand side of the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage.
 
-**Live Demo:** See how easy model calibration can be using D2D Software in this [YouTube Video](http://www.youtube.com/watch?v=_aAtSo_xe7I). The video is recorded in real time on a duak core laptop with the [Bachmann et al. 2011](Bachmann_MSB2011) example using the first data set.
+**Live Demo:** See how easy model calibration can be using D2D Software in this [YouTube Video](http://www.youtube.com/watch?v=_aAtSo_xe7I). The video is recorded in real time on a dual core laptop with the [Bachmann et al. 2011](Bachmann_MSB2011) example using the first data set.
 
 ## Features
 
