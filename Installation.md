@@ -41,5 +41,6 @@ Installation of Matlab and the D2D software on new Mac versions might lead to te
 1. Installation of Xcode with "command line tools" component is required.
 2. (This step might be optional) Link the gcc command in `/usr/bin/gcc` to `/usr/bin/gcc-4.2` using `sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2`
 3. (This step might be optional) For saving plots as PDF and generating reports, link the corresponding commands to `/bin/`, e.g.: `sudo ln -s /usr/local/bin/ps2pdf /bin/ps2pdf`. Repeat this for all required files.
-4. Edit `~/.matlab/yourmatlabversion/mexopt.sh`. The default setting for `SDKROOT` is wrong for recent versions of MacOS and has to be replaced with: `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk`
-5. **For R2013a:**  Download the patch according to your OSX version from http://www.mathworks.de/support/solutions/en/data/1-FR6LXJ/ at the bottom of the page and follow the instructions to install the patch
+4. **For MacOS 10.7:** Edit `~/.matlab/yourmatlabversion/mexopt.sh`. The default setting for `SDKROOT` is wrong for recent versions of MacOS and has to be replaced with: `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.7.sdk`
+5. **For MacOS 10.8 / 10.9:** Make mexopt.sh writeable using `sudo chmod 755 /Applications/MATLAB_R2013b.app/bin/mexopt.sh`. Use find / Cmd+F and replace all '10.7' with '10.8' or '10.9', respectively.
+6. **For R2013a:**  Download the patch according to your OSX version from http://www.mathworks.de/support/solutions/en/data/1-FR6LXJ/ at the bottom of the page and follow the instructions to install the patch
