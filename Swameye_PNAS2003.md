@@ -1,6 +1,6 @@
 # JAK/STAT signaling model
 
-**Reference:** Swameye et al. [Identification of nucleocytoplasmic cycling as a remote sensor in cellular signaling by databased modeling.](www.pnas.org/content/100/3/1028.long) PNAS 100(3), 1028-1033, 2003. 
+**Reference:** Swameye et al. [Identification of nucleocytoplasmic cycling as a remote sensor in cellular signaling by databased modeling.](http://www.pnas.org/content/100/3/1028.long) PNAS 100(3), 1028-1033, 2003. 
 
 **Folder:** `/Examples/Swameye_PNAS2003`.
 
