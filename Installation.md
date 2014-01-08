@@ -11,11 +11,16 @@ The software can be downloaded from the box on the right hand side of the [overv
 * MATLAB (best R2010 or newer)
 * MATLAB Symbolic Toolbox
 * MATLAB Optimization Toolbox
-* (optional: MATLAB Statistics Toolbox)
+* Optional: MATLAB Statistics Toolbox 
+* Optional: MATLAB Distributed Computing Toolbox
 
 Take care to setup your MATLAB mex compiler correctly.
 
-The parallelization uses the `pthread` package. This only work for Unix type operating system, for instance Linux or Mac OS X. On Windows systems parallelization is disabled. 
+The parallelization uses the `pthread` package. 
+
+* For Unix type operating system, for instance Linux or Mac OS X, the pthread package is usally installed an can be used mmediately.
+
+* On Windows systems the pthread-w32 package can be installed. Two addition `.dll` files need to be placed in the `C:\Windows\` folder: `pthreadGC2.dll` and `pthreadVC2.dll`. The files can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
 
 ## Using the SourceTree software
 

@@ -8,7 +8,7 @@ The Data 2 Dynamics software package applies parallelization based on multi-thre
 
 * For Unix type operating system, for instance Linux or Mac OS X, the `pthread` package is usally installed an can be used mmediately.
  
-* On Windows systems the `pthread-w32` package can be installed. Two addition `.dll` files need to be placed in the `C:\Windows\` folder: `pthreadGC2.dll` and `pthreadVC2.dll`. The files can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
+* On Windows systems the pthread-w32 package can be installed. Two addition `.dll` files need to be placed in the `C:\Windows\` folder: `pthreadGC2.dll` and `pthreadVC2.dll`. The files can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
 
 We use the example application  [Epo induced JAK2/STAT5 signaling model in CFU-E cells](Bachmann_MSB2011) that contains 24 different experimental conditions as demonstation and 500 randonly drawn, via Latin Hypercube Sampling, sets of parameters. The 24 different experimental conditions correspond to 24 different variants of the original ODE system that have to be numerically simulated for one evaluation of the complete model, using a maximum of 24 independent threads.
 

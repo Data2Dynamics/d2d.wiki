@@ -34,7 +34,7 @@ INPUTS
 REACTIONS (or ODES)
 ...
 
-INVARIANTS
+DERIVED
 ...
 
 OBSERVABLES
@@ -180,13 +180,55 @@ ODES
 ```
 where these mathematical expressions define the right-hand sides of the ODEs. Take care that there are as many ODEs as dynamic variables in the model.
 
-## 1.7 INVARIANTS section
-This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
+## 1.7 Defining DERIVED variables
+In this section variable that are derived from the dynamic and input variables can be defined.
 
-## 1.8 OBSERVABLES and ERRORS sections
-At this point of the model definition files one can specify the default model observables and their corresponding error model. While the sections in the model definition file are optional the corresponding sections in the data definition file are mandatory and override the default specifications. Detailed information about the structuring of the `OBSERVABLES` and `ERRORS` sections is therefore given later in 2.3 and 2.4.
+```
+#!matlab
+DERIVED
+Epo_ext         C   "pM"   "conc."   "Epo + dEpo_e"
+Epo_int         C   "pM"   "conc."   "Epo_EpoR_i + dEpo_i"
+...
+```
+* The 1st argument specifies the unique identifiers (here `Epo_ext` and `Epo_int`) that can be used in the mathematical expressions later. 
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
+* The 5th argument specify the mathematical expression of the input function (here `"Epo + dEpo_e"` and `"Epo_EpoR_i + dEpo_i"`).
 
-## 1.9 CONDITIONS section
+## 1.8 Defining the OBSERVABLES
+At this point of the model definition files one can specify the default model observables and their corresponding error model (Section 1.9). While the section in the model definition file are optional the corresponding sections in the data definition file (see Section 2.3) are mandatory and override the default specifications given here. 
+```
+#!matlab
+OBSERVABLES
+tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)"
+pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5"
+...
+```
+* The 1st argument specifies the unique identifiers (here `tSTAT5_au` and `pSTAT5_au`). Please note that this identifier should be the same as the corresponding column header in the data sheet. Also, Observable identifiers are not allowed to be the same as dynamic variable identifiers.
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"au"`), and a plain text used for plots (here `"conc."`). 
+* The 5th argument corresponds to a flag (0=no, 1=yes) that indicates if the maximal value in the data sheet of the respective observable should be rescaled to one. 
+* The 6th argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
+* The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
+
+## 1.9 Defining the magnitude of the measurement noise in the ERRORS section
+In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
+```
+#!matlab
+ERRORS
+tSTAT5_au		"sd_STAT5_au"
+pSTAT5_au		"sd_STAT5_au"
+...
+```
+* The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
+* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
+
+### 1.9.1 Defining the measurement noise in the data sheet
+Sometimes, instead of using a parametrized function for the measurement noise, one like to directly specify the amount of noise calculated from replicates in the data sheet. Put these value in the data sheet with column header same as the observable name but with the addition `_std` (here e.g. `tSTAT5_au_std` and `pSTAT5_au_std`). Please note that these values will be interpreted as standard deviation of the data not as variance! An example for this usage can be found in the example application `/Example/Swameye_PNAS2003`.
+
+To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiterrors = 1` indicates the standard mode where the error model is used and estimated together with the dynamics. `ar.config.fiterrors = 0` indicates that the error model is used but not estimated, i.e. its parameters are fixed.
+
+For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
+
+## 1.10 CONDITIONS section
 In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
 ```
 #!matlab
@@ -199,7 +241,7 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 * The 1st argument specifies a target parameter that occurred in the model definition above.
 * The 2nd argument specifies a mathematical expression that will replace the target parameter in the model (here `"koff/kon"`, `"0"` and `"STAT5ActJAK2/init_EpoRJAK2"`). This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters.
 
-## 1.10 PARAMETERS section
+## 1.11 PARAMETERS section
 In this optional section the default settings for parameter can be specified. Please note that the intension of this section is to save final parameter values for documentation purpose. During work in progress parameter values should be manipulate "soft" in the MATLAB workspace variables.
 
 # 2. Data Definition File #
@@ -220,9 +262,6 @@ OBSERVABLES
 ...
 
 ERRORS
-...
-
-INVARIANTS
 ...
 
 CONDITIONS
@@ -253,44 +292,10 @@ SAv             "1 + 0.1*t"
 * The 1st argument corresponds to an unique identifiers as given in the model definition file (here `Epo` and `SAv`).
 * The 2nd argument specify the mathematical expression of the input function (here `"10 + sin(k1*t)"` and `"1 + 0.1*t"`), see 1.5 for more detailed explanation.
 
-## 2.3 Defining the OBSERVABLES
-Each experiment can have a different observation functions. Therefore, in the data definition file the observables can be redefined for this specific experiment. However, for obsevable that are use similarly in various data sets, we recomment to define these in the model definition file, see Section 1.8.
-```
-#!matlab
-OBSERVABLES
-tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)"
-pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5"
-...
-```
-* The 1st argument specifies the unique identifiers (here `tSTAT5_au` and `pSTAT5_au`). Please note that this identifier should be the same as the corresponding column header in the data sheet. Also, Observable identifiers are not allowed to be the same as dynamic variable identifiers.
-* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"au"`), and a plain text used for plots (here `"conc."`). 
-* The 5th argument corresponds to a flag (0=no, 1=yes) that indicates if the maximal value in the data sheet of the respective observable should be rescaled to one. 
-* The 6th argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
-* The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
+## 2.3 OBSERVABLES and ERRORS sections
+At this point of the model definition files one can specify observables and their corresponding error model that override the default specifications from the model definition file (see Sections 1.8 and 1.9). 
 
-## 2.4 Defining the magnitude of the measurement noise in the ERRORS section
-In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
-```
-#!matlab
-ERRORS
-tSTAT5_au		"sd_STAT5_au"
-pSTAT5_au		"sd_STAT5_au"
-...
-```
-* The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
-* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
-
-### 2.4.1 Defining the measurement noise in the data sheet
-Sometimes, instead of using a parametrized function for the measurement noise, one like to directly specify the amount of noise calculated from replicates in the data sheet. Put these value in the data sheet with column header same as the observable name but with the addition `_std` (here e.g. `tSTAT5_au_std` and `pSTAT5_au_std`). Please note that these values will be interpreted as standard deviation of the data not as variance! An example for this usage can be found in the example application `/Example/Swameye_PNAS2003`.
-
-To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiterrors = 1` indicates the standard mode where the error model is used and estimated together with the dynamics. `ar.config.fiterrors = 0` indicates that the error model is used but not estimated, i.e. its parameters are fixed.
-
-For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
-
-## 2.5 INVARIANTS section
-This section is currently not used and should be left empty. The idea is to formalize conserved quantities here that should be automatically incorporated in the ODE system.
-
-## 2.6 Defining the CONDITIONS for the specific experiment
+## 2.4 Defining the CONDITIONS for the specific experiment
 Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
@@ -300,5 +305,5 @@ init_Epo_EpoR    "10"
 ```
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
 
-## 2.7 PARAMETERS section
+## 2.5 PARAMETERS section
 Like in the model definition file, see 1.10 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.

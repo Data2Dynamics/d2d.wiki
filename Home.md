@@ -20,7 +20,7 @@ The Data 2 Dynamics software package is a collection of numerical methods for qu
 
 * For uncertainty analysis of model parameter and predictions, the profile likelihood approach and Markov chain Monte Carlo sampling approaches are available ([read more](Uncertainty analysis)).
 
-* For efficient numerical solution of the dynamics and derivate calculations parallelized numerical solvers are implemented ([read more](Parallelization)). In addition some functions take advantage of PARFOR loops that are provided by the MATLAB distributed computing toolbox ([read more](Distributed Computing)).
+* For efficient numerical solution of the dynamics and derivate calculations parallelized numerical solvers are implemented ([read more](Parallelization)). In addition some functions take advantage of PARFOR loops that are provided by the MATLAB Distributed Computing Toolbox ([read more](Distributed Computing)).
 
 * The software is open source and free for non-commercial usage.
 

@@ -1,6 +1,6 @@
 # Distrubuted Computing
 
-In addition to [multi-threading](Parallelization), some functions take advantage of PARFOR loops that are provided by the MATLAB distributed computing toolbox. The MATLAB distributed computing toolbox can either be used to open a pool of MATLAB workers on a local machine (with multiple cores) or on a cluster over the network. For instance MATLAB pool with 4 workers can be opened locally by `matlabpool local 4`. Contact your MATLAB cluster administrator for further information and the discription of parallel function in the following.
+In addition to [multi-threading](Parallelization), some functions take advantage of PARFOR loops that are provided by the MATLAB Distributed Computing Toolbox. The MATLAB distributed computing toolbox can either be used to open a pool of MATLAB workers on a local machine (with multiple cores) or on a cluster over the network. For instance MATLAB pool with 4 workers can be opened locally by `matlabpool local 4`. Contact your MATLAB cluster administrator for further information and the discription of parallel function in the following.
 
 ### Functions for local workers
 
