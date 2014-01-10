@@ -1,4 +1,4 @@
-Similar to the []bolus injection example](How to implement a bolus injection), sometimes a washing event should be modeled.
+Similar to the [bolus injection example](How to implement a bolus injection), sometimes a washing event should be modeled.
 
 Such event can be modeled by an additional input function:
 ```
