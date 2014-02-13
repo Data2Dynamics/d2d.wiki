@@ -1,12 +1,14 @@
 Often, the dynamics of the model should be in a steady state at the beginning of a simulation. This reflects the biological situation of cells being in a quite or resting state.
 
-A steady state constraint can be use by assigning:
+A steady state constraint can be use by assigning typing in the MATLAB command window
 
 ```
 #!matlab
 ar.model(jm).condition(jc).qSteadyState(:) = 1;
 ```
-for each model with index ```jm``` and experimental condition with index ```jc```. The violation of the constraints are then displayed in the output of the ```arChi2``` function, and are used in the optimization of the model.
+for each model with index ```jm``` and experimental condition with index ```jc```. It is important to figure out for which experimental condition ```jc``` the steady state constraints should be activated. Here the function ```arShowDataConditionStructure``` can help. It is also important to make sure the the specified condition can really lead to a steady state. 
+
+The violation of the constraints are then displayed in the output of the ```arChi2``` function, and are used in the optimization of the model.
 
 The constraints are implemented as *soft* constraints. The *strength* of the constraint to be fulfilled is controlled by the field:
 ```
@@ -28,5 +30,4 @@ ar.model(1).condition(1).stdSteadyState(:) = 1e-1 / 200;
 % equally weight constraints versus experimental data
 ar.model(1).condition(1).stdSteadyState = ar.model(1).condition(1).stdSteadyState * (ar.nconstr/ar.ndata);
 ```
-
 
