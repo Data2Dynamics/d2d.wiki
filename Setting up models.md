@@ -191,7 +191,7 @@ Epo_int         C   "pM"   "conc."   "Epo_EpoR_i + dEpo_i"
 ...
 ```
 * The 1st argument specifies the unique identifiers (here `Epo_ext` and `Epo_int`) that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"units/cell"`), and a plain text used for plots (here `"conc."`). 
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"pM"`), and a plain text used for plots (here `"conc."`). 
 * The 5th argument specify the mathematical expression of the input function (here `"Epo + dEpo_e"` and `"Epo_EpoR_i + dEpo_i"`).
 
 ## 1.8 Defining the OBSERVABLES
