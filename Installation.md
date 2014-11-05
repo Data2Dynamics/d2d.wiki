@@ -14,7 +14,7 @@ The software can be downloaded from the box on the right hand side of the [overv
 * Optional: MATLAB Statistics Toolbox 
 * Optional: MATLAB Distributed Computing Toolbox
 
-Take care to setup your MATLAB mex compiler correctly. Under Linux you might need to install g++-multilib via Synaptics.
+Take care to setup your MATLAB mex compiler correctly. Under Linux you might need to install g++-multilib via Synaptic. If you are tired of the warning about an unsupported gcc version you can suppress them as shown here: http://www.mathworks.com/matlabcentral/answers/92145-how-do-i-disable-the-unsupported-compiler-warning-message-generated-by-the-mex-command-in-matlab-7-1 Note that in newer MATLAB versions the warning code is located in mexsh opposed to mexopts.sh.
 
 The parallelization uses the `pthread` package. 
 
