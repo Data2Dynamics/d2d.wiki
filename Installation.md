@@ -14,7 +14,7 @@ The software can be downloaded from the box on the right hand side of the [overv
 * Optional: MATLAB Statistics Toolbox 
 * Optional: MATLAB Distributed Computing Toolbox
 
-Take care to setup your MATLAB mex compiler correctly.
+Take care to setup your MATLAB mex compiler correctly. Under Linux you might need to install g++-multilib via Synaptics.
 
 The parallelization uses the `pthread` package. 
 
