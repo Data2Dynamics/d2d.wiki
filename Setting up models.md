@@ -296,7 +296,7 @@ SAv             "1 + 0.1*t"
 At this point of the model definition files one can specify observables and their corresponding error model that override the default specifications from the model definition file (see Sections 1.8 and 1.9). 
 
 ## 2.4 Defining the CONDITIONS for the specific experiment
-Like in the model definition file, see 1.8 for detailed explanation, experiment specific conditions can be specified.
+Like in the model definition file, see 1.10 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
 CONDITIONS
@@ -306,4 +306,4 @@ init_Epo_EpoR    "10"
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
 
 ## 2.5 PARAMETERS section
-Like in the model definition file, see 1.10 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
+Like in the model definition file, see 1.11 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
