@@ -4,7 +4,7 @@ Copyright © 2013 D2D development team. All rights reserved.
 
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
-The Data 2 Dynamics (D2D) software is based on software developed by Andreas Raue (http://www.fdmold.uni-freiburg.de/~araue/). Since March 2013 the development is continued by the D2D development team using the BitBucket platform. Decisions concerning copyright remain at Andreas Raue. The software is open source and freely available for non-commercial usage. Third party software included in the D2D software and their respective license information is given below.
+The Data 2 Dynamics (D2D) software is based on software developed by Andreas Raue (http://www.fdmold.uni-freiburg.de/~araue/). Since March 2013 the development is continued by the D2D development team using the BitBucket platform. Decisions concerning copyright changes remain at Andreas Raue. The software is open source and freely available. Third party software included in the D2D software and their respective license information is given below.
 
 # Third party license information
 
