@@ -82,18 +82,24 @@ Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error mo
 ...
 ```
 
-## Plotting and Fitting ##
-The command `arPlot` generates one figure for each data-set.
+## Plotting ##
+The command `arPlot` generates one figure for each data-set (one in total for this example).
 
-![Alt text](figures/raia_cancerresearch2011.png "Raia et al., Cancer Research 2010")
+![Alt text](https://bitbucket.org/repo/p9RB59/images/3288211755-arploty_raia.png "arPlotY: Raia et al., Cancer Research 2010")
 
-By default, only the observations are displayed. One way to visualize the underlying ODE solutions is to use the command `arPlotter`.
+By default the observations are displayed. A way to visualize also the underlying ODE solutions is to invoke `arPlotter` which opens a small graphical user interface that allows selecting data sets and available quantities to display by `arPlot` command.
 
-![arplotter_raia.png](https://bitbucket.org/repo/p9RB59/images/2268011664-arplotter_raia.png)
+![Alt text](https://bitbucket.org/repo/p9RB59/images/2268011664-arplotter_raia.png "arPlotter: Raia et al., Cancer Research 2010")
 
-By activating the checkbox `PlotX` and hitting the button `Update Plots` a new figure is opened that shows the dynamics of the internal variables.
+After activating the checkbox `PlotX` and hitting the button `Update Plots` a new figure is opened showing the dynamics of the internal variables.
 
-`arFit`, `arFitLHS`, Export figures
+![Alt text](https://bitbucket.org/repo/p9RB59/images/2886704637-arplotx_raia.png "arPlotX: Raia et al., Cancer Research 2010")
+
+## Fitting ##
+
+`arFit` runs the currently selected numerical optimization algorithm to calibrate the model to the experimental data. Maximum likelihood estimation is used here. If the the option flag in the global variable `ar.config.showFitting = true` the process of the model calibration is shown during the estimation (see `arPlot`). In this example the optimization routine is already converged to a local optimum hence calling `arFit` again does improve the likelihood further.
+
+, `arFitLHS`, Export figures
 
 ## Profile Likelihood ##
 `ple`, `plePlot`, `arPLETrajectories`, Export figures
