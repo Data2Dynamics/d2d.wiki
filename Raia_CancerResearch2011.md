@@ -10,8 +10,17 @@
 ## Summary ##
 This page provides a guided tour through the D2D software using the dynamical model of JAK2-STAT5 signal transduction published in [Raia et al., Cancer Research 2010](http://cancerres.aacrjournals.org/content/71/3/693). All required definition files are located in `/Examples/Raia_CancerResearch2011`, and their respective subfolders.
 
+Like most projects in D2D this example is based on the following.
+
+* a **model definition** file specifying inputs, reactions, observations, and error model
+* **data definition** files depicting experimental setups different from those defined previously
+* **data** files containing the measured data
+* a **setup** file to initialize the software, load model as well as data and create the associated C files
+
+D2D works hierarchical in the sense that specifications in the model definition are considered as defaults but may be overridden in a particular data definition. If on the other hand a data definition file is empty except the mandatory keywords, the defaults from the model definition are used. The latter case is the situation in this example. 
+
 ## Model definition ##
-The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, e.g. names and units of the dynamic variables and their interplay by providing reaction schemes. A model definition file is divided in several sections that are described in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
+The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their interplay by providing reaction schemes. A model definition file is divided in several sections that are described in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
 ```
 #!matlab
 ...
@@ -21,26 +30,40 @@ Rec             ->  Rec_i           CUSTOM "Rec_intern * Rec"
 Rec_i           ->  Rec             CUSTOM "Rec_recycle * Rec_i"
 ...
 ```
-Here, the membrane associated receptor either forms a complex with the ligand IL13 (first line) or is internalized (second line). The internalized receptor is again recruited to the membrane (third line). Each reaction rate is relative to the involved dynamic variables. The D2D software parses the reaction rate specification and considers each term that is not a dynamic variable as parameter, which later can be estimated from the data. As `il13_level` is set to the input dose for each experiment the generated parameters are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
+Here, the membrane associated receptor either forms a complex with the ligand IL13 (first line) or is internalized (second line). The internalized receptor is again recruited to the membrane (third line). Each reaction rate is relative to the involved dynamic variables. The D2D software parses the reaction rate specification and considers each term that is not a dynamic variable as parameter, which later can be estimated from the data. As `il13_level` is set to the input dose for each experiment the introduced parameters from the reactions above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
 
 ## Data definition ##
-The file `MedB1_real_data.def` in the `/data` subfolder specifies the observation function, i.e. the connection between dynamic variables and experimental data. Similarly to above a data definition file is divided in several sections that are also explained in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). The observation function is defined in the OBSERVABLES part and the associated error model after the keyword ERRORS.
+Later in the same file `il13_jak2_stat5.def` in the `/models` subfolder the observation functions are specified to make the connection between dynamic variables and experimental data. In particular the observation functions are defined in the OBSERVABLES part and the associated error model after the keyword ERRORS.
 ```
 #!matlab
 ...
 OBSERVABLES
-RecSurf_obs		C   au  conc.   0   0   "Rec + IL13_Rec + p_IL13_Rec"
+RecSurf_obs			C   au  conc.   0   0   "Rec + IL13_Rec + p_IL13_Rec"
 IL13_cell_obs		C   au  conc.   0   0   "scale_IL13_cell_obs * IL13_cell"
 ...
 ERRORS
-RecSurf_obs		"RecSurf_obs1 + RecSurf_obs2*RecSurf_obs"
-IL13_cell_obs	"IL13_cell_obs1 + IL13_cell_obs2*IL13_cell_obs"
+RecSurf_obs			"RecSurf_obs1 + RecSurf_obs2*RecSurf_obs"
+IL13_cell_obs		"IL13_cell_obs1 + IL13_cell_obs2*IL13_cell_obs"
 ...
 ```
 In these exemplary lines the total amount of receptor on the surface is defined as the observable `RecSurf_obs`. As the IL13 concentration can only be observed on a relative scale, the observational parameter `scale_IL13_cell_obs` is introduced. For each observable it is required to specify an error model, in this case a relative error `RecSurf_obs2*RecSurf_obs` with an offset `RecSurf_obs1` is implemented.
 
 ## Data file ##
-`MedB1_real_data.xls`
+The file `MedB1_real_data.def` in the `/data` subfolder is empty except for keywords hence the observables defined in the model definition above are not altered.
+
+The associated file `MedB1_real_data.xls` contains the experimental data.
+
+```
+#!
+
+time	il13_level	pIL4Ra_obs	pJAK2_obs	IL13_cell_obs	RecSurf_obs		...
+0.0		0			NaN			NaN			0.616			1.289752779
+5.0		0			NaN			NaN			NaN				NaN
+10.0	0			NaN			NaN			NaN				1.57854438
+...
+```
+
+Note that the headers of this file must match either the independent variable (here: `time`), a model parameter (e.g. `il13_level`), or the name of an observable (e.g. `RecSurf_obs`). Columns with unrecognized headers are ignored.
 
 ## Setup ##
 `Setup.m`
