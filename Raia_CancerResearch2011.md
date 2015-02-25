@@ -23,7 +23,7 @@ The following tasks are routinely performed after model and data have been loade
 
 * **Plotting** to visualize the dynamics generated from the current set of parameters
 * **Fitting** to adjust the parameters to describe the data as good as possible
-* **Uncertainty analysis** to assess parameter identifiability and confidence intervals
+* **Uncertainty analysis** to assess parameter identifiability and calculate confidence intervals
 
 ## Model definition ##
 The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their interplay by providing reaction schemes. A model definition file is divided in several sections that are described in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
