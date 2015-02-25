@@ -66,13 +66,34 @@ time	il13_level	pIL4Ra_obs	pJAK2_obs	IL13_cell_obs	RecSurf_obs		...
 Note that the headers of this file must match either the independent variable (here: `time`), a model parameter (e.g. `il13_level`), or the name of an observable (e.g. `RecSurf_obs`). Columns with unrecognized headers are ignored.
 
 ## Setup ##
-`Setup.m`
-Global variable `ar`
+Executing the script `Setup.m` loads model and data in MATLAB and automatically generates the C-files.
+After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
+
+Calling `arPrint` shows the list of all model parameters, their current values, upper bound (ub) and lower bound (lb), ... in the MATLAB command window.
+```
+#!matlab
+
+Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error model
+
+           name                       lb       value       ub          10^value        fitted   prior
+#   1|D  | CD274mRNA_production     |       -5       -1.7         +3 | 1     +0.021 |       1 | uniform(-5,3) 
+#   2|D  | DecoyR_binding           |       -5       -2.4         +3 | 1    +0.0039 |       1 | uniform(-5,3) 
+#   3|D  | JAK2_p_inhibition        |       -5       -1.1         +3 | 1     +0.078 |       1 | uniform(-5,3) 
+...
+```
 
 ## Plotting and Fitting ##
-`arPlot`, `arPlotter`, `arFit`, `arFitLHS`, Export figures
+The command `arPlot` generates one figure for each data-set.
 
 ![Alt text](figures/raia_cancerresearch2011.png "Raia et al., Cancer Research 2010")
+
+By default, only the observations are displayed. One way to visualize the underlying ODE solutions is to use the command `arPlotter`.
+
+![arplotter_raia.png](https://bitbucket.org/repo/p9RB59/images/2268011664-arplotter_raia.png)
+
+By activating the checkbox `PlotX` and hitting the button `Update Plots` a new figure is opened that shows the dynamics of the internal variables.
+
+`arFit`, `arFitLHS`, Export figures
 
 ## Profile Likelihood ##
 `ple`, `plePlot`, `arPLETrajectories`, Export figures
