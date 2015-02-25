@@ -19,6 +19,12 @@ Like most projects in D2D this example is based on the following.
 
 D2D works hierarchical in the sense that specifications in the model definition are considered as defaults but may be overridden in a particular data definition. If on the other hand a data definition file is empty except the mandatory keywords, the defaults from the model definition are used. The latter case is the situation in this example. 
 
+The following tasks are routinely performed after model and data have been loaded.
+
+* **Plotting** to visualize the dynamics generated from the current set of parameters
+* **Fitting** to adjust the parameters to describe the data as good as possible
+* **Uncertainty analysis** to assess parameter identifiability and confidence intervals
+
 ## Model definition ##
 The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their interplay by providing reaction schemes. A model definition file is divided in several sections that are described in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
 ```
