@@ -134,6 +134,7 @@ The resulting figure shows the profile likelihood of `init_Rec_i`.
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/2184416101-ple_init_rec_i_raia.png "PLE #14: Raia et al., Cancer Research 2011")
 
 The following conclusions can be drawn from this plot:
+
 * The parameter has a lower boundary at around 2
 * The profile shows only a minor increase for x-values > 4
 * The profile increases at around 4.7 because another parameter can not be decreased further to compensate depicted by the circles
