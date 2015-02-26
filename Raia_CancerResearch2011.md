@@ -109,7 +109,41 @@ To check whether the current local optimum is also globally optimal a sequence o
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/3770441653-arplotfits_raia2.png "arPlotFits: Raia et al., Cancer Research 2011")
 
-In this figure one can nicely see 1) the improvement of the initial likelihood value by several orders of magnitude, and 2) the plateaus after optimization demonstrating the robustness of the results.
+In this figure of 100 initial parameter sets one can nicely see 1) the improvement of the initial likelihood value by several orders of magnitude, and 2) the plateaus after optimization demonstrating the robustness of the results.
 
 ## Profile Likelihood ##
-`ple`, `plePlot`, `arPLETrajectories`, Export figures
+A convenient way to assess whether a parameter of a non-linear model has a finite confidence region (i.e. is identifiable) is by calculating the profile likelihood. It generalizes the concept of inverse Fisher-Information to the non-linear setting. After initializing by `arPLEInit` the profile of the parameter `k` is calculated by `ple(k,m)`. The second argument `m` specifies the maximum number of steps (default: 50). For this example, the first profile likelihood to look at is for the parameter `Rec_intern` calculated by the command `ple(k6,200)`.
+
+![Alt text](https://bitbucket.org/repo/p9RB59/images/2724488003-ple_rec_intern_raia.png "PLE #6: Raia et al., Cancer Research 2011")
+
+In the upper panel the profile likelihood is plotted. The parameter is identifiable because the profile (blue) crosses the statistical threshold (red) at both sides of the optimum. In the lower panel the variations of all other parameters along the profile are shown. This figure is especially informative for non-identifiabilites as demonstrated in the following exemplary profile.
+
+The second parameter investigated for identifiability is the initial concentration of the IL13 receptor `init_Rec_i`. Here, the default settings are not optimal. The commands provided below lead quickly to a satisfying result.
+
+```
+#!matlab
+k = arPrint('init_Rec_i');		% Find index of init_Rec_i
+global ar; global pleGlobals;	% Get access to global variables
+ar.ub(k) = 5;					% Set upper boundary to 10^5 for optimization
+pleGlobals.ub(k) = 5;			% Set upper boundary to 10^5 for profiling
+ple(k,[],[],.1,.1)				% Calculate profile with fixed stepsize of 0.1
+```
+
+The resulting figure shows the profile likelihood of `init_Rec_i`.
+
+![Alt text](https://bitbucket.org/repo/p9RB59/images/2184416101-ple_init_rec_i_raia.png "PLE #14: Raia et al., Cancer Research 2011")
+
+The following conclusions can be drawn from this plot:
+* The parameter has a lower boundary at around 2
+* The profile shows only a minor increase for x-values > 4
+* The profile increases at around 4.7 because another parameter can not be decreased further to compensate depicted by the circles
+* To check this statement, the profile is recalculated with larger boundaries for the receptor recycling
+
+```
+#!matlab
+j = arPrint('Rec_recycle');		% Find index of Rec_recycle
+ar.lb(j) = -8;					% Set lower boundary to 10^-8 for optimization
+pleGlobals.lb(j) = 5;			% Set lower boundary to 10^-8 for profiling
+ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
+```
+This demonstrates that `init_Rec_i` can not be restricted to high values, hence is practically non-identifiable.
