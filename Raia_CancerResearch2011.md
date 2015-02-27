@@ -113,10 +113,10 @@ To check whether the current local optimum is also globally optimal a sequence o
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/3770441653-arplotfits_raia2.png "arPlotFits: Raia et al., Cancer Research 2011")
 
-This figure shows the result for 100 initial parameter sets. It indicates 1) the improvement of the initial likelihood value by several orders of magnitude (gray crosses vs. red circles), and 2) the plateaus after optimization demonstrating that local minima are reliably detected. The more often the same local minima are found, the better the chance that all existing local minima including the global one were found.
+This figure shows the result for 100 different fits and indicates 1) the improvement of the initial likelihood value by several orders of magnitude (gray crosses vs. red circles), and 2) the plateaus after optimization demonstrating that local minima are reliably detected. The more often the same local minima are found, the better the chance that all existing local minima including the global one were found.
 
 ## Profile Likelihood ##
-A convenient way to assess whether a parameter of a non-linear model has a finite confidence region (i.e. is identifiable) is by calculating the profile likelihood. It generalizes the concept of inverse Fisher-Information to the non-linear setting. After initializing by `arPLEInit` the profile of the parameter `k` is calculated by `ple(k,m)`. The second argument `m` specifies the maximum number of steps (default: 50). For this example, the first profile likelihood to look at is for the parameter `Rec_intern` calculated by the command `ple(k6,200)`.
+A convenient way to assess whether a parameter of a non-linear model has a finite confidence region (i.e. is identifiable) is by calculating the profile likelihood. This concept generalizes the concept of standard errors and Fisher-Information for the non-linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profile for all parameters are calculated automatically by `ple`. The calculation for a specific parameter, e.g. for the internalization rate `Rec_intern` might be performed by `ple('Rec_intern',m)`. The second argument `m` can be used to specify the maximum number of steps (default: 50) along the profile. For this example, 200 points in lower an upper direction were calculated via `ple('Rec_intern',200)`.
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/2724488003-ple_rec_intern_raia.png "PLE #6: Raia et al., Cancer Research 2011")
 
