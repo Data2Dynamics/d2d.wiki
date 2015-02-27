@@ -8,7 +8,7 @@
 
 
 ## Summary ##
-This page provides a guided tour through the D2D software using the dynamical model of JAK2-STAT5 signal transduction published in [Raia et al., Cancer Research 2011](http://cancerres.aacrjournals.org/content/71/3/693). All required definition files are located in `/Examples/Raia_CancerResearch2011`, and their respective subfolders.
+This page provides a guided tour through the D2D software using the dynamical model of JAK2-STAT5 signal transduction published in [Raia et al., Cancer Research 2011](http://cancerres.aacrjournals.org/content/71/3/693). The definition files for the model and the data are located in `/Examples/Raia_CancerResearch2011`, and their respective subfolders.
 
 Like most projects in D2D this example is based on the following.
 
