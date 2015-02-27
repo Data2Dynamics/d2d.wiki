@@ -129,7 +129,7 @@ The second parameter examined for identifiability is the initial concentration o
 k = arPrint('init_Rec_i');		% Find index of init_Rec_i
 global ar; global pleGlobals;	% Get access to global variables
 ar.ub(k) = 5;					% Set upper boundary to 10^5 for optimization
-arPLEInit;   % Initialization, e.g. adopting ar.ub for the profile likelihood calculation
+arPLEInit;                      % Initialization, e.g. adopting the change of ar.ub for the profile likelihood calculation
 ple(k,[],[],.1,.1)				% Calculate profile with fixed stepsize of 0.1
 ```
 
@@ -147,7 +147,7 @@ The following conclusions can be drawn from this plot:
 #!matlab
 j = arPrint('Rec_recycle');		% Find index of Rec_recycle
 ar.lb(j) = -8;					% Set lower boundary to 10^-8 for optimization
-arPLEInit;                 % Initialization, e.g. adopting ar.ub for the profile likelihood calculation
+arPLEInit;                      % Initialization, e.g. adopting the change of ar.lb 
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
 The resulting profile likelihood is flat in upper direction which demonstrates that the receptor concentration `init_Rec_i` can not be significantly restricted by the data towards large numbers. Hence `init_Rec` is practically non-identifiable.
