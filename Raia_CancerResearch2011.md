@@ -10,7 +10,7 @@
 ## Summary ##
 This page provides a guided tour through the D2D software using the dynamical model of JAK2-STAT5 signal transduction published in [Raia et al., Cancer Research 2011](http://cancerres.aacrjournals.org/content/71/3/693). 
 
-Like most projects in D2D this example is based on the following.
+Like most projects in D2D this example is based on 
 
 * a **model definition** file specifying inputs, reactions, observations, and error model
 * **data definition** files depicting experimental setups different from those defined previously
@@ -21,14 +21,14 @@ These definition, data and setup files are located in `/Examples/Raia_CancerRese
 
 D2D works hierarchical in the sense that specifications in the model definition are considered as defaults but may be overwritten for particular data sets by specifications in the respective data definition file. If on the other hand a data definition file is empty except the mandatory keywords, the defaults from the model definition are used. The latter case is the situation in this example. 
 
-The following tasks are routinely performed after model and data have been loaded.
+The following tasks are routinely performed after model and data have been loaded:
 
-* **Plotting** to visualize the dynamics generated from the current set of parameters
+* **Plotting** to visualize the data and/or the dynamics generated from the current set of parameters
 * **Fitting** to adjust the parameters to describe the data as good as possible
 * **Uncertainty analysis** to assess parameter identifiability and calculate confidence intervals
 
 ## Model definition ##
-The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their interplay by providing reaction schemes. A model definition file is divided in several sections that are described in detail on [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models). Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
+The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their dynamic interactions by providing reaction schemes. A model definition file is divided in several sections that are described in detail at the [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models) page. Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
 ```
 #!matlab
 ...
