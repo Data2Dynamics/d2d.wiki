@@ -19,7 +19,7 @@ Like most projects in D2D this example is based on the following.
 
 These definition, data and setup files are located in `/Examples/Raia_CancerResearch2011`, and their respective subfolders.
 
-D2D works hierarchical in the sense that specifications in the model definition are considered as defaults but may be overridden in a particular data definition. If on the other hand a data definition file is empty except the mandatory keywords, the defaults from the model definition are used. The latter case is the situation in this example. 
+D2D works hierarchical in the sense that specifications in the model definition are considered as defaults but may be overwritten for particular data sets by specifications in the respective data definition file. If on the other hand a data definition file is empty except the mandatory keywords, the defaults from the model definition are used. The latter case is the situation in this example. 
 
 The following tasks are routinely performed after model and data have been loaded.
 
