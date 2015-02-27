@@ -38,10 +38,10 @@ Rec             ->  Rec_i           CUSTOM "Rec_intern * Rec"
 Rec_i           ->  Rec             CUSTOM "Rec_recycle * Rec_i"
 ...
 ```
-Here, the membrane associated receptor `Rec` either forms a complex `IL13_Rec` with the ligand `IL13` (first line) or is internalized (second line). The internalized receptor `Rec_i` is again recruited to the membrane (third line). Reactants and products are specified on the left and right of the reaction arrow `->`. Each reaction rate is added to the right-hand-side of the ODEs for the products and subtracted for the reactants. The D2D software parses the specified reaction rates and considers each term that is not a dynamic variable nor an input as parameter, which can be estimated later from the data. As `il13_level` is set to the input dose for each experiment the introduced parameters from the reactions above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
+Each line represents a biochemical reaction. Reactants and products are specified on the left and right of the reaction arrow `->` and the reaction rate is specified next. Here, the membrane associated receptor `Rec` either forms a complex `IL13_Rec` with the ligand `IL13` (first line) or is internalized (second line). The internalized receptor `Rec_i` is again recruited to the membrane (third line). Each reaction rate is added to the right-hand-side of the ODEs for the products and subtracted for the reactants. The D2D software parses the specified reaction rates and considers each term that is not a dynamic variable nor an input as parameter, which can be estimated later from the data. As `il13_level` is set to the input dose for each experiment the introduced parameters from the reactions above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
 
 ## Data definition ##
-Later in the same file `il13_jak2_stat5.def` in the `/models` subfolder the observation functions are specified to make the connection between dynamic variables and experimental data. In particular the observation functions are defined in the OBSERVABLES part and the associated error model after the keyword ERRORS.
+Later in the same file `il13_jak2_stat5.def` the observation functions are specified to make the default connection between dynamic variables and experimental data. In particular the observation functions are defined in the OBSERVABLES section and the associated error model after the keyword ERRORS.
 ```
 #!matlab
 ...
@@ -75,7 +75,7 @@ Note that the headers of this file must match either the independent variable (h
 
 ## Setup ##
 Executing the script `Setup.m` loads model and data in MATLAB and automatically generates the C-files.
-After the setup script finished successfully full functionality can be used. All information about model and data are now available in the global variable `ar`. Below some basic function are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
+After the setup script is finished once, the full functionality if the d2d framework can be applied for the analyses. All information about model and data are now available in the MATLAB environment as a global variable `ar`. Below some basic functions are explained briefly, for further information see [Extended Functionalities](Extended Functionalities) and [Function Reference](Function Reference).
 
 Calling `arPrint` shows the list of all model parameters, their current values, upper bound (ub) and lower bound (lb), ... in the MATLAB command window.
 ```
