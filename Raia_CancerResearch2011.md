@@ -150,4 +150,4 @@ ar.lb(j) = -8;					% Set lower boundary to 10^-8 for optimization
 arPLEInit;                      % Initialization, e.g. adopting the change of ar.lb 
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
-The resulting profile likelihood is flat in upper direction which demonstrates that the receptor concentration `init_Rec_i` can not be significantly restricted by the data towards large numbers. Hence `init_Rec` is practically non-identifiable.
+The resulting profile likelihood is flat in upper direction which demonstrates that the receptor concentration `init_Rec_i` can not be significantly restricted by the data towards large numbers. Hence `init_Rec_i` is practically non-identifiable.
