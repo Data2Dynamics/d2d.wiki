@@ -139,15 +139,15 @@ The resulting figure shows the profile likelihood of `init_Rec_i`.
 
 The following conclusions can be drawn from this plot:
 
-* The parameter has a lower boundary at around 2 (on the log10-scale)
-* The profile shows only a minor increase for values > 4
-* The profile increases at around 4.7 because another parameter can not be decreased further to compensate depicted by the circles. To check this statement, the profile is recalculated with larger boundaries for the receptor recycling
+* The parameter is signficantly larger than 2 (on the log10-scale)
+* The profile becomes flat for values > 4
+* The increases at around 4.7 induced because another parameter hits its lower boundary as indicated by the circles. To check this hypothesis, the profile is recalculated with a less stringent lower boundary for the receptor recycling parameter.
 
 ```
 #!matlab
 j = arPrint('Rec_recycle');		% Find index of Rec_recycle
 ar.lb(j) = -8;					% Set lower boundary to 10^-8 for optimization
-pleGlobals.lb(j) = 5;			% Set lower boundary to 10^-8 for profiling
+arPLEInit;                 % Initialization, e.g. adopting ar.ub for the profile likelihood calculation
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
-This demonstrates that `init_Rec_i` can not be restricted to high values, hence is practically non-identifiable.
+The resulting profile likelihood is flat in upper direction which demonstrates that the receptor concentration `init_Rec_i` can not be significantly restricted by the data towards large numbers. Hence `init_Rec` is practically non-identifiable.
