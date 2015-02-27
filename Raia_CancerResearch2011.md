@@ -28,7 +28,7 @@ The following tasks are routinely performed after model and data have been loade
 * **Uncertainty analysis** to assess parameter identifiability and calculate confidence intervals
 
 ## Model definition ##
-The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their dynamic interactions by providing reaction schemes. A model definition file is divided in several sections that are described in detail at the [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models) page. Most prominently the differential equation system is defined in the REACTIONS part as conversion scheme.
+The file `il13_jak2_stat5.def` in the `/models` subfolder specifies the ODE model, i.e. names and units of the dynamic variables and their dynamic interactions by providing reaction schemes. A model definition file is divided in several sections that are described in detail at the [Setting up models](https://bitbucket.org/d2d-development/d2d-software/wiki/Setting%20up%20models) page. Most prominently the differential equation system is defined in the REACTIONS section as conversion scheme.
 ```
 #!matlab
 ...
@@ -38,7 +38,7 @@ Rec             ->  Rec_i           CUSTOM "Rec_intern * Rec"
 Rec_i           ->  Rec             CUSTOM "Rec_recycle * Rec_i"
 ...
 ```
-Here, the membrane associated receptor either forms a complex with the ligand IL13 (first line) or is internalized (second line). The internalized receptor is again recruited to the membrane (third line). Each reaction rate is relative to the involved dynamic variables. The D2D software parses the reaction rate specification and considers each term that is not a dynamic variable as parameter, which later can be estimated from the data. As `il13_level` is set to the input dose for each experiment the introduced parameters from the reactions above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
+Here, the membrane associated receptor `Rec` either forms a complex `IL13_Rec` with the ligand `IL13` (first line) or is internalized (second line). The internalized receptor `Rec_i` is again recruited to the membrane (third line). Reactants and products are specified on the left and right of the reaction arrow `->`. Each reaction rate is added to the right-hand-side of the ODEs for the products and subtracted for the reactants. The D2D software parses the specified reaction rates and considers each term that is not a dynamic variable nor an input as parameter, which can be estimated later from the data. As `il13_level` is set to the input dose for each experiment the introduced parameters from the reactions above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
 
 ## Data definition ##
 Later in the same file `il13_jak2_stat5.def` in the `/models` subfolder the observation functions are specified to make the connection between dynamic variables and experimental data. In particular the observation functions are defined in the OBSERVABLES part and the associated error model after the keyword ERRORS.
