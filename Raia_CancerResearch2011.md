@@ -120,16 +120,16 @@ A convenient way to assess whether a parameter of a non-linear model has a finit
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/2724488003-ple_rec_intern_raia.png "PLE #6: Raia et al., Cancer Research 2011")
 
-In the upper panel the profile likelihood is plotted. The parameter is identifiable because the profile (blue) crosses the statistical threshold (red) at both sides of the optimum. In the lower panel the variations of all other parameters along the profile are shown. This figure is especially informative for non-identifiabilites as demonstrated in the following exemplary profile.
+In the upper panel the profile likelihood is plotted. The parameter is identifiable because the profile (blue line) crosses the statistical threshold (red) at both sides of the optimum. The lower panel shows along the profile, i.e. for specific values of `Rec_intern` how all other parameters have to be adjusted to describe the data. This dependencies are of particular interest for non-identifiabilities as demonstrated in the following exemplary profile.
 
-The second parameter investigated for identifiability is the initial concentration of the IL13 receptor `init_Rec_i`. Here, the default settings are not optimal. The commands provided below lead quickly to a satisfying result.
+The second parameter examined for identifiability is the initial concentration of the IL13 receptor `init_Rec_i`. Here, the default settings only shows a part of the profile of interest. The following commands quickly provide the whole profile likelihood.
 
 ```
 #!matlab
 k = arPrint('init_Rec_i');		% Find index of init_Rec_i
 global ar; global pleGlobals;	% Get access to global variables
 ar.ub(k) = 5;					% Set upper boundary to 10^5 for optimization
-pleGlobals.ub(k) = 5;			% Set upper boundary to 10^5 for profiling
+arPLEInit;   % Initialization, e.g. adopting ar.ub for the profile likelihood calculation
 ple(k,[],[],.1,.1)				% Calculate profile with fixed stepsize of 0.1
 ```
 
@@ -139,10 +139,9 @@ The resulting figure shows the profile likelihood of `init_Rec_i`.
 
 The following conclusions can be drawn from this plot:
 
-* The parameter has a lower boundary at around 2
-* The profile shows only a minor increase for x-values > 4
-* The profile increases at around 4.7 because another parameter can not be decreased further to compensate depicted by the circles
-* To check this statement, the profile is recalculated with larger boundaries for the receptor recycling
+* The parameter has a lower boundary at around 2 (on the log10-scale)
+* The profile shows only a minor increase for values > 4
+* The profile increases at around 4.7 because another parameter can not be decreased further to compensate depicted by the circles. To check this statement, the profile is recalculated with larger boundaries for the receptor recycling
 
 ```
 #!matlab
