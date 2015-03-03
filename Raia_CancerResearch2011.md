@@ -25,8 +25,8 @@ previously
 * a **setup** file to initialize the software, load model as well as data and create the 
 associated C files
 
-These definition, data and setup files are located in `/Examples/
-Raia_CancerResearch2011`, and their respective subfolders.
+These definition, data and setup files are located in `/Examples/Raia_CancerResearch2011`, 
+and their respective subfolders.
 
 The Data2Dynamics software works hierarchical in the sense that specifications in the 
 model definition are considered as defaults but may be overwritten for particular data sets 
