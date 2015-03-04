@@ -102,8 +102,7 @@ The associated file `MedB1_real_data.xls` contains the experimental data.
 #!
 
 time	il13_level	pIL4Ra_obs	pJAK2_obs	IL13_cell_obs	RecSurf_obs		...
-0.0		0			NaN			NaN			0.616			
-1.289752779
+0.0		0			NaN			NaN			0.616			1.289752779
 5.0		0			NaN			NaN			NaN				NaN
 10.0	0			NaN			NaN			NaN				1.57854438
 ...
@@ -119,8 +118,9 @@ generates the C-files.
 After the setup script is finished once, the full functionality of the Data2Dynamics 
 framework can be applied for the analyses. All information about model and data are now 
 available in the MATLAB environment as a global variable `ar`. Below some basic 
-functions are explained briefly, for further information see [Extended Functionalities]
-(Extended Functionalities) and [Function Reference](Function Reference).
+functions are explained briefly, for further information see
+[Extended Functionalities](Extended Functionalities) and
+[Function Reference](Function Reference).
 
 Calling `arPrint` shows the list of all model parameters in the MATLAB command window. 
 The output contains: the parameter index (#), a classifier (D=parameter involved in 
@@ -134,12 +134,9 @@ respective non-log10 parameter value (10^value), if the parameter is free for fi
 Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error model
 
            name                       lb       value       ub          10^value        fitted   prior
-#   1|D  | CD274mRNA_production     |       -5       -1.7         +3 | 1     +0.021 |       1 | 
-uniform(-5,3) 
-#   2|D  | DecoyR_binding           |       -5       -2.4         +3 | 1    +0.0039 |       1 | 
-uniform(-5,3) 
-#   3|D  | JAK2_p_inhibition        |       -5       -1.1         +3 | 1     +0.078 |       1 | 
-uniform(-5,3) 
+#   1|D  | CD274mRNA_production     |       -5       -1.7         +3 | 1     +0.021 |       1 | uniform(-5,3)
+#   2|D  | DecoyR_binding           |       -5       -2.4         +3 | 1    +0.0039 |       1 | uniform(-5,3)
+#   3|D  | JAK2_p_inhibition        |       -5       -1.1         +3 | 1     +0.078 |       1 | uniform(-5,3)
 ...
 ```
 
@@ -199,17 +196,15 @@ and indicates 1) the improvement of the initial likelihood value by several orde
 magnitude (gray crosses vs. red circles), and 2) the plateaus after optimization 
 demonstrating that local minima are reliably detected. The more often the same local 
 minima are found, the better the chance that all existing local minima including the global 
-one were found. See Raue et al. [Lessons Learned from Quantitative Dynamical Modeling 
-in Systems Biology.](http://www.plosone.org/article/info%3Adoi
-%2F10.1371%2Fjournal.pone.0074335) PLOS ONE 8(9), e74335, 2013 for further 
+one were found. See [Raue et al., PLOS ONE 2013](http://www.plosone.org/article/info%3Adoi
+%2F10.1371%2Fjournal.pone.0074335) for further 
 explanation.
 
 ## Profile Likelihood ##
 A convenient way to assess whether a parameter of a non-linear model has a finite 
-confidence region (i.e. is identifiable, see Raue et al. [Structural and practical identifiability 
-analysis of partially observed dynamical models by exploiting the profile likelihood.](http://
-bioinformatics.oxfordjournals.org/cgi/content/abstract/btp358v1) Bininformatics 25(15), pp. 
-1923-1929, 2009 for further explanation) is by calculating the profile likelihood. This 
+confidence region (i.e. is identifiable, see [Raue et al., Bioinformatics 2009](http://
+bioinformatics.oxfordjournals.org/cgi/content/abstract/btp358v1) for further explanation) is by
+calculating the profile likelihood. This
 concept generalizes the concept of standard errors and Fisher-Information for the non-
 linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profile for 
 all parameters are calculated automatically by `ple`. The calculation for a specific 
@@ -236,10 +231,8 @@ interest. The following commands quickly provide the whole profile likelihood.
 #!matlab
 k = arPrint('init_Rec_i');			% Find index of parameter init_Rec_i
 global ar; global pleGlobals;		% Get access to global variables
-ar.ub(k) = 5;						% Set upper boundary of init_Rec_i to 10^5 for 
-optimization
-pleGlobals.ub(k) = 5;				% Set upper boundary of init_Rec_i to 10^5 for 
-profiling
+ar.ub(k) = 5;						% Set upper boundary of init_Rec_i to 10^5 for MLE
+pleGlobals.ub(k) = 5;				% Set upper boundary of init_Rec_i to 10^5 for PLE
 ple('init_Rec_i',[],[],.1,.1)		% Calculate profile with fixed stepsize of 0.1
 ```
 
@@ -260,9 +253,8 @@ parameter.
 ```
 #!matlab
 j = arPrint('Rec_recycle');		% Find index of Rec_recycle
-ar.lb(j) = -8;					% Set lower boundary of Rec_recycle to 10^-8 for 
-optimization
-pleGlobals.lb(j) = -8;			% Set lower boundary of Rec_recycle to 10^-8 for profiling
+ar.lb(j) = -8;					% Set lower boundary of Rec_recycle to 10^-8 for MLE
+pleGlobals.lb(j) = -8;			% Set lower boundary of Rec_recycle to 10^-8 for PLE
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
 The resulting profile likelihood is flat in upper direction which demonstrates that the 
