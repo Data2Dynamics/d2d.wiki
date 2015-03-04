@@ -64,7 +64,7 @@ membrane associated receptor `Rec` either forms a complex `IL13_Rec` with the li
 `IL13` (first line) or is internalized (second line). The internalized receptor `Rec_i` is again 
 recruited to the membrane (third line). Each reaction rate is added to the right-hand-side of 
 the ODEs for the products and subtracted for the reactants. The Data2Dynamics software 
-parses the specified reaction rates and considers each term that is not a dynamic variable 
+parses the specified reaction rates and considers each term that is neither a dynamic variable 
 nor an input as parameter, which can be estimated later from the data. As `il13_level` is 
 set to the input dose for each experiment the introduced parameters from the reactions 
 above are `Kon_IL13Rec`, `Rec_intern` and `Rec_recycle`.
@@ -109,7 +109,7 @@ time	il13_level	pIL4Ra_obs	pJAK2_obs	IL13_cell_obs	RecSurf_obs		...
 ```
 
 Note that the headers of this file must match either the independent variable (here: `time`), 
-a model parameter (e.g. `il13_level`), or the name of an observable (e.g. `RecSurf_obs`). 
+or a model parameter (e.g. `il13_level`), or the name of an observable (e.g. `RecSurf_obs`). 
 Columns with unrecognized headers are ignored.
 
 ## Setup ##
@@ -127,7 +127,7 @@ The output contains: the parameter index (#), a classifier (D=parameter involved
 dynamics, E=error model parameter), the parameter name, its current values (values), 
 upper bound (ub) and lower bound (lb), if the values are given on a log10-scale and the 
 respective non-log10 parameter value (10^value), if the parameter is free for fitting (fitted, 
-0=fix, 1=fitted, 2=constant) and the prior distribution for this parameter (prior) ....
+0=fix, 1=fitted, 2=constant) and the prior distribution for this parameter (prior).
 ```
 #!matlab
 
@@ -142,13 +142,13 @@ Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error mo
 
 ## Plotting ##
 The user has several possibilities to specify which kind of plots should be shown by the 
-default plotting command `arPlot`. After the setup, one figure for each data-set is shown 
+default plotting command `arPlot`. After the setup, one figure for each data set is shown 
 (one in total for this example).
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/1248694602-arploty_raia2.png 
 "arPlotY: Raia et al., Cancer Research 2011")
 
-One way to also visualize the underlying ODE solutions is to invoke `arPlotter` which 
+One way to also visualize the underlying ODE solutions is to invoke `arPlotter`, which 
 opens a small graphical user interface that allows selecting data sets and available 
 quantities to display by the `arPlot` command. 
 
@@ -159,7 +159,7 @@ The list contains the data set name (dataset), its current log-likelihood value 
 the number of data points in this data set, the number of experimental conditions, if the 
 data plot is shown (PlotY), if the internal model dynamics are shown (PlotX), if the model 
 reaction fluxes are shown (PlotV), if the data set if plotted on a log10 y-axis (PlotLog), if it 
-is fitter on a log10 y-axis (FitLog) and if it is fitted at all (Fit).
+is fitted on a log10 y-scale (FitLog) and if it is fitted at all (Fit).
 After activating the checkbox `PlotX` and hitting the button `Update Plots` a new figure is 
 opened showing the dynamics of the internal variables.
 
@@ -167,19 +167,19 @@ opened showing the dynamics of the internal variables.
 "arPlotX: Raia et al., Cancer Research 2011")
 
 All commands executed in the Data2Dynamics framework via a graphical user interface 
-can of course also be performed at the MATLAB command line which enables the creation 
+can of course also be performed at the MATLAB command line, which enables the creation 
 of analysis workflows. 
 
 ## Fitting ##
 
 `arFit` starts the selected numerical optimization algorithm to calibrate the model to the 
 experimental data. Several optimizers `ar.config.optimizers` can be selected specified by 
-adjusting the index `ar.config.optimizer`. If the the option flag in the global variable 
+adjusting the index `ar.config.optimizer`. If the option flag in the global variable 
 `ar.config.showFitting = true` model calibration is shown for each iteration by internally 
 calling `arPlot`. In this example, optimal parameters values are already loaded from a 
 workspace in the setup file, see line `arLoadPars`. If this line is commented the parameter 
 values are set to default values of 0.1 as can be verified by the `arPrint` command. `arFit` 
-then nicely demostrates the efficiency of the implemented optimization technique by 
+then nicely demonstrates the efficiency of the implemented optimization technique by 
 shown the iterative improvements.
 
 To check whether the current local optimum is also globally optimal a sequence of `n` fits 
@@ -191,7 +191,7 @@ displayed in a sorted manner by `arPlotFits`.
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/3770441653-arplotfits_raia2.png 
 "arPlotFits: Raia et al., Cancer Research 2011")
 
-This figure shows the result for `n=100` independent fits from random intial starting points 
+This figure shows the result for `n=100` independent fits from random initial starting points 
 and indicates 1) the improvement of the initial likelihood value by several orders of 
 magnitude (gray crosses vs. red circles), and 2) the plateaus after optimization 
 demonstrating that local minima are reliably detected. The more often the same local 
@@ -202,11 +202,10 @@ explanation.
 
 ## Profile Likelihood ##
 A convenient way to assess whether a parameter of a non-linear model has a finite 
-confidence region (i.e. is identifiable, see [Raue et al., Bioinformatics 2009](http://
-bioinformatics.oxfordjournals.org/cgi/content/abstract/btp358v1) for further explanation) is by
+confidence region (i.e. is identifiable, see [Raue et al., Bioinformatics 2009](http://bioinformatics.oxfordjournals.org/content/25/15/1923) for further explanation) is by
 calculating the profile likelihood. This
 concept generalizes the concept of standard errors and Fisher-Information for the non-
-linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profile for 
+linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profiles for 
 all parameters are calculated automatically by `ple`. The calculation for a specific 
 parameter, e.g. for the internalization rate `Rec_intern` might be performed by 
 `ple('Rec_intern', m)`. The second argument `m` can be used to specify the maximum 
@@ -219,7 +218,7 @@ upper direction were calculated via `ple('Rec_intern', 200)`.
 In the upper panel the profile likelihood is plotted. The parameter is identifiable because 
 the profile (blue line) crosses the statistical threshold (red) at both sides of the optimum. 
 The lower panel shows along the profile, i.e. for specific values of `Rec_intern` how all 
-other parameters have to be adjusted to describe the data. This dependencies are of 
+other parameters have to be adjusted to describe the data. These dependencies are of 
 particular interest for non-identifiabilities as demonstrated in the following exemplary 
 profile.
 
@@ -243,7 +242,7 @@ The resulting figure shows the profile likelihood of `init_Rec_i`.
 
 The following conclusions can be drawn from this plot:
 
-* The parameter is signficantly larger than 2 (on the log10-scale)
+* The parameter is significantly larger than 2 (on the log10-scale)
 * The profile becomes flat for values > 4
 * The increase at around 4.7 induced is due to another parameter (`Rec_recycle`) hitting 
 its lower boundary as indicated by the circles in the lower panel. To check this hypothesis, 
@@ -257,6 +256,6 @@ ar.lb(j) = -8;					% Set lower boundary of Rec_recycle to 10^-8 for MLE
 pleGlobals.lb(j) = -8;			% Set lower boundary of Rec_recycle to 10^-8 for PLE
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
-The resulting profile likelihood is flat in upper direction which demonstrates that the 
+The resulting profile likelihood is flat in upper direction, which demonstrates that the 
 receptor concentration `init_Rec_i` can not be significantly restricted by the data towards 
 large numbers. Hence `init_Rec_i` is practically non-identifiable.
