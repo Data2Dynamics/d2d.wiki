@@ -127,7 +127,7 @@ The output contains: the parameter index (#), a classifier (D=parameter involved
 dynamics, E=error model parameter), the parameter name, its current values (values), 
 upper bound (ub) and lower bound (lb), if the values are given on a log10-scale and the 
 respective non-log10 parameter value (10^value), if the parameter is free for fitting (fitted, 
-0=fix, 1=fitted, 2=constant) and the prior distribution for this parameter (prior).
+0=fix, 1=fitted, 2=constant), and the prior distribution for this parameter (prior).
 ```
 #!matlab
 
@@ -180,7 +180,7 @@ calling `arPlot`. In this example, optimal parameters values are already loaded 
 workspace in the setup file, see line `arLoadPars`. If this line is commented the parameter 
 values are set to default values of 0.1 as can be verified by the `arPrint` command. `arFit` 
 then nicely demonstrates the efficiency of the implemented optimization technique by 
-shown the iterative improvements.
+showing the iterative improvements.
 
 To check whether the current local optimum is also globally optimal a sequence of `n` fits 
 for random initial guesses is executed using the command `arFitLHS(n)`. For deterministic 
@@ -204,8 +204,8 @@ explanation.
 A convenient way to assess whether a parameter of a non-linear model has a finite 
 confidence region (i.e. is identifiable, see [Raue et al., Bioinformatics 2009](http://bioinformatics.oxfordjournals.org/content/25/15/1923) for further explanation) is by
 calculating the profile likelihood. This
-concept generalizes the concept of standard errors and Fisher-Information for the non-
-linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profiles for 
+concept generalizes the concept of standard errors and Fisher-Information for the
+non-linear setting. After initializing the profile likelihood calculation by `arPLEInit`, the profiles for 
 all parameters are calculated automatically by `ple`. The calculation for a specific 
 parameter, e.g. for the internalization rate `Rec_intern` might be performed by 
 `ple('Rec_intern', m)`. The second argument `m` can be used to specify the maximum 
@@ -217,7 +217,7 @@ upper direction were calculated via `ple('Rec_intern', 200)`.
 
 In the upper panel the profile likelihood is plotted. The parameter is identifiable because 
 the profile (blue line) crosses the statistical threshold (red) at both sides of the optimum. 
-The lower panel shows along the profile, i.e. for specific values of `Rec_intern` how all 
+The lower panel shows along the profile, i.e. for specific values of `Rec_intern`, how all 
 other parameters have to be adjusted to describe the data. These dependencies are of 
 particular interest for non-identifiabilities as demonstrated in the following exemplary 
 profile.
