@@ -86,7 +86,7 @@ RecSurf_obs			"RecSurf_obs1 + RecSurf_obs2*RecSurf_obs"
 IL13_cell_obs		"IL13_cell_obs1 + IL13_cell_obs2*IL13_cell_obs"
 ...
 ```
-In these exemplary lines the total amount of receptor on the surface is defined as the 
+For example, the total amount of receptor on the surface is defined as the 
 observable `RecSurf_obs`. As the IL13 concentration can only be observed on a relative 
 scale, the observational parameter `scale_IL13_cell_obs` is introduced. For each 
 observable it is required to specify an error model, in this case a relative error 
@@ -219,8 +219,7 @@ In the upper panel the profile likelihood is plotted. The parameter is identifia
 the profile (blue line) crosses the statistical threshold (red) at both sides of the optimum. 
 The lower panel shows along the profile, i.e. for specific values of `Rec_intern`, how all 
 other parameters have to be adjusted to describe the data. These dependencies are of 
-particular interest for non-identifiabilities as demonstrated in the following exemplary 
-profile.
+particular interest for non-identifiabilities as demonstrated in the following example.
 
 The second parameter examined for identifiability is the initial concentration of the IL13 
 receptor `init_Rec_i`. Here, the default settings only calculate a part of the profile of 
