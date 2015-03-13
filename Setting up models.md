@@ -134,8 +134,10 @@ Step functions, splines and user defined functions can be used as mathematical e
 
 **Smooth step functions** can be defined by:
 
-* `"smoothstep1(t, level1, switch_time, level2, smoothness)"` giving a smooth step function at the value `switch_time` of the independent variable (usually time). The smoothness parameter controls the smoothness of the step. For large values, the step becomes increasingly sigmoidal.
+* `"smoothstep1(t, level1, switch_time, level2, smoothness)"` giving a smooth step function at the value `switch_time` of the independent variable (usually time).
 * `"smoothstep2(t, level1, switch_time1, level2, switch_time2, level3, smoothness)"` giving a smooth double step function at the values `switch_time1/2` of the independent variable `t`.
+
+The smoothness parameter controls the smoothness of the step. For large values, the step becomes increasingly sigmoidal.
 
 **Bolus injections** can be defined by:
 
