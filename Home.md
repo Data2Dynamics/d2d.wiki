@@ -46,6 +46,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [How to implement a bolus injection ?](How to implement a bolus injection) 
 * [How to implement washing and an injection ?](How to implement washing and bolus injection) 
 * [How to implement a moment ODE model ?](How to implement a moment ODE model) 
+* [Working with events](Events)
 
 ## Copyright notice
 Copyright © 2013 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright)
