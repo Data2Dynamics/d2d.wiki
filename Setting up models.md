@@ -137,10 +137,12 @@ Step functions, splines and user defined functions can be used as mathematical e
 * `"smoothstep1(t, level1, switch_time, level2, smoothness)"` giving a smooth step function at the value `switch_time` of the independent variable (usually time). The smoothness parameter controls the smoothness of the step. For large values, the step becomes increasingly sigmoidal.
 * `"smoothstep2(t, level1, switch_time1, level2, switch_time2, level3, smoothness)"` giving a smooth double step function at the values `switch_time1/2` of the independent variable `t`.
 
-**Bolus injection** can be modelled as follows:
+**Bolus injections** can be defined by:
+
 * `"bolus(t, amount, time_point, duration)"` giving a bolus injection at value `time point` of the independent variable `t`. This corresponds to a Gaussian curve with area `amount` and standard deviation `duration`.
 
 **Cubic splines** with 3, 4 or 5 knots can be defined by:
+
 * `"spline3(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, q_initial_slope_constraint, initial_slope)"`
 * `"spline4(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, q_initial_slope_constraint, initial_slope)"`
 * `"spline5(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5, q_initial_slope_constraint, initial_slope)"`
