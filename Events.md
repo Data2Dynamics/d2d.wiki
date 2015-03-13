@@ -23,4 +23,4 @@ ar.config.useEvents = 1
 to make use of the event system.
 
 ### Manually ###
-Events are stored in both the condition substructure and data substructure of the ``ar`` structure. Adding events manually is straightforward. To add events to specific datasets, add them to the list in the ``ar`` structure under ``ar.model(#).data(#).tEvents``. Events pertaining to specific conditions can analogously be added to the condition substructure as ``ar.model(#).condition(#).tEvents``
+Events are stored in both the condition substructure and data substructure of the ``ar`` structure. Adding events manually is straightforward. To add events to specific datasets, add them to the list in the ``ar`` structure under ``ar.model(#).data(#).tEvents``. Events pertaining to specific conditions can analogously be added to the condition substructure as ``ar.model(#).condition(#).tEvents``. To activate events for a specific condition or dataset, set the variable ``ar.model(#).data/condition(#).qEvents`` to 1. Subsequently invoke ``arLink`` and set ``ar.config.useEvents`` to 1 as in the automated example.
