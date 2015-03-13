@@ -3,7 +3,7 @@ In some cases, experiments contain sudden events; such as a addition of an inhib
 There are two ways to make use of the event system.
 
 ### Automated ###
-To automatically seek the model inputs for events (such as step functions), invoke the command
+To automatically scan the model inputs for events (such as step functions), invoke the command
 
 ```
 #!matlab
@@ -20,7 +20,6 @@ to relink the model. Subsequently invoke
 #!matlab
 ar.config.useEvents = 1
 ```
-
 to make use of the event system.
 
 ### Manually ###
