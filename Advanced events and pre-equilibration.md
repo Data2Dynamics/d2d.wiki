@@ -1,6 +1,6 @@
 This chapter will serve as a basic introduction to the event system added in revision 3/26/2015. You can find the code for this introduction in `/examples/Advanced Events`.
 
-The D2D framework allows incorporation of so-called events. Typically, events are characterized by a sudden change in a concentration, state or input. This short tutorial will provide an introduction to incorporating dynamic events in the model. Using the event system requires some familiarity with the D2D framework. However, it is well suited for dynamic changes to the model as adding or removing events does not require the model to be recompiled. Events provide direct access to the states in the model at any point in time and invoke re-initialization of the ODE solver. As such, they are a powerful mechanism to introduce abrupt changes in the system.
+The D2D framework allows incorporation of so-called events. Typically, events are characterized by a sudden change in a concentration, state or input. This short tutorial will provide an introduction to incorporating dynamic events in the model. Using the event system requires some familiarity with the D2D framework. However, it is well suited for dynamic changes to the model since adding or removing events does not require the model to be recompiled. Events provide direct access to the model states at any point in time and invoke re-initialization of the ODE solver. As such, they are a powerful mechanism to introduce abrupt changes in the system.
 
 To run this example, first initialize the D2D framework, load a model and compile it. We also set a few parameters.
 ```
@@ -12,7 +12,9 @@ arSetPars('k_prod', .2);
 arSetPars('k_deg', -3);
 arSetPars('k_tr', -0.5);
 ```
-Events can be added using the `arAddEvent` command. This command adds an event to a condition. Such an event is added for a specific condition at a specific time point. In this model, we only have one model and one condition; hence the first two arguments are both 1. The third arguments refers to the time point at which the event is supposed to occur. We could stop here; which would add the event (being a point where the solver is re-initialized), but not changing any of the state variables. However; in this example, we would like to perturb the system at these events. For this, we can use the last three arguments, which correspond to the name of the state we wish to change (in this case stateA or stateB) and the coefficients corresponding to a linear equation of the form aX+b; where X represents the old state variable (Note that instead of a state identifier; we could have also supplied a numeric vector, which corresponds to state indices).
+Events can be added using the `arAddEvent` command. This command adds an event to a condition. An event is added for a specific condition at a specific time point. In this example, we only have one model and one condition; hence the first two arguments are both 1. The third argument refers to the time point at which the event is supposed to occur. We could stop here; which would add the event (a point where the solver is re-initialized), but not changing any of the state variables. This can be useful for making sure that simulations remain accurate around abrupt input changes (such as step functions).
+
+However, in this example, we would like to perturb the system at these events. To do this, we can use the last three arguments, which correspond to the name of the state we wish to change (in this case `stateA` or `stateB`) and the coefficients corresponding to a linear equation of the form aX+b; where X represents the old state variable. Note that instead of a state identifier, we could have also supplied a numeric vector, which corresponds to state indices.
 
 ```
 arAddEvent(1, 1, 50,  'stateA', 1,  10);    % Add 10A at t=50 [A=(1*A+10)]
@@ -32,9 +34,9 @@ If we now simulate the system, we can see the effect of our events:
 
 ![adv_events1.png](https://bitbucket.org/repo/p9RB59/images/777607324-adv_events1.png)
 
-One thing we notice is that prior to the events; the system is not in steady state. Let's, for demonstration purposes, assume that we wish to ensure that the system is in steady state prior to the event. One approach would be to encode the algebraic steady state equations in the model definition files. When possible, this is the preferred approach, since it automatically takes into the account the steady state without any simulation requirements. However, in some practical cases, the steady state equations may be too complex to determine beforehand. In such cases, pre-simulation provides an answer. Again; there are two ways of dealing with this. If the system equilibrates quickly, and the parameters are known to give rise to very fast equilibration at all times, one can simply start the simulation at negative time. However, when optimizing parameters this is often not an option, since the equilibration time might depend strongly on the parameters we wish to infer. In such cases, the event-based equilibration system provides a solution.
+One thing we notice is that the system is not in steady state prior to the events. Let's, for demonstration purposes, assume that we wish to ensure that the system is in steady state prior to the event. One approach would be to algebraically encode the steady state in the model definition files by means of parameter transformations. When possible, this is the preferred approach, since it automatically takes into the account the steady state without any simulation requirements. However, in some practical cases, the steady state equations may be too complex to determine beforehand. In such cases, pre-simulation provides an answer. Again; there are two ways of dealing with this. If the system equilibrates quickly, and all feasible parameter values correspond to short equilibration times, one can simply start the simulation at negative time. This would give the system some time to equilibrate before the first input is applied. However, when the parameters are largely unknown, this is often not an option, since the equilibration time might depend strongly on the parameters we wish to infer. In such cases, the event-based equilibration system provides a solution.
 
-Event based prequilibration corresponds to simulating the system (and also the sensitivity equations) up to steady state *prior* to simulating the true system. Pre-equilibration uses separate conditions for this (stored in a subfield ss_condition). These conditions are based on (copies of) conditions that are already present in the model. After the equilibration has been performed for all steady state conditions, the final values for the states and sensitivities are copied as initial values for the relevant target conditions (again, using the event system). The command to invoke pre-equilibration steps is `arSteadyState`.
+Event based pre-equilibration corresponds to simulating the system (and also the sensitivity equations) up to steady state *prior* to simulating the true system. Pre-equilibration uses separate conditions for this (stored in a subfield `ss_condition`). These conditions are based on copies of conditions that are already present in the model. After the equilibration has been performed for all steady state conditions, the final values for the states and sensitivities are copied as initial values for the relevant target conditions (using the event system). Long story short, the command to invoke pre-equilibration steps is `arSteadyState`.
 
 Let's add a pre-equilibration step:
 ```
@@ -44,11 +46,11 @@ Here we add a steady state pre-equilibration for model 1 (first argument), where
 
 ![adv_events2.png](https://bitbucket.org/repo/p9RB59/images/394754400-adv_events2.png)
 
-One important thing to note is that **all** the properties of a condition are copied. So that if a condition has an input, the steady state condition will also use that input. It is therefore practical, to in many cases use a condition without input as source condition. A second important comment is that the event system does not work during equilibration. Therefore, event based steps will be ignored for the equilibration condition.
+One important thing to note is that **all** the properties of a condition are copied. If a condition has an input, the steady state condition will also use that input. It is therefore practical to use a condition without input as source condition. Also note that the event system does *not* work during equilibration. Therefore, event based steps will be ignored for the equilibration condition.
 
 **How do I find which condition number to use as source and target?**
 
-The second example involves a slightly more realistic case; where there are multiple datasets and multiple conditions. First load the model and data:
+The second example involves a slightly more realistic use case. Here, there are multiple data-sets and multiple conditions. First load the model and data:
 
 ```
 arInit;
@@ -81,7 +83,7 @@ In order to find the appropriate condition for adding the event, we can invoke t
 	input_bas_inh = 1	
 ```
 
-Here, condition 2 and 3 have a different value for `input_bas_inh`, which represents an inhibition of basal activation and therefore correspond to a different steady state than condition 1. Also note that the model contains a step function; which requires us to invoke arFindInputs, to make sure that we reset the solver on the step function location.
+Here, condition 2 and 3 have a different value for `input_bas_inh`, which represents an inhibition of basal activation and therefore correspond to a different steady state than condition 1. Also note that the model contains a step function; which requires us to invoke `arFindInputs`, to make sure that we reset the solver on the step function location.
 ```
 arFindInputs;
 ```
@@ -91,7 +93,7 @@ We can now add the steady states:
 arSteadyState(1, 1, 1, -1e7);
 arSteadyState(1, 2, [2,3], -1e7);
 ```
-Again, the first argument corresponds to the model, the second argument to the source condition and the third to the target condition. The fourth argument is optional and represents a starting time for the equilibration. In this case, we have a step function at t=0, and we want to make sure that the equilibration never reaches this step function. For this example, this is sufficient. For more complex models, a safer option may be to also include conditions without input, and specifically use those for the equilibration step.
+Again, the first argument corresponds to the model, the second argument to the source condition and the third to the target condition. The fourth argument is optional and represents a starting time for the equilibration. In this case, we have a step function at t=0, and we want to make sure that the equilibration never reaches this step function. Hence, we start equilibration at -1e7. For this example, this is sufficient. For more complex models, a safer and preferable option would be to include conditions without input (e.g. with a stimulus dose of zero) and specifically use those for the equilibration step.
 
 If we now simulate and plot the model (using `arPlot`), we see that the appropriate steady states have been taken into account.
 
@@ -99,14 +101,16 @@ If we now simulate and plot the model (using `arPlot`), we see that the appropri
 
 **I made a mistake/Added an event I didn't want/how do I get my old model back?**
 
-Simply invoke `arClearEvents`. This should remove all events and equilibration steps. If you completely want to shut the event system down, because you think you may be encountering a bug or some other problem, set ar.config.useEvents to 0. Please don't forget to report the bug to us too.
+Simply invoke `arClearEvents`. This should remove all events and equilibration steps. If you completely want to shut the event system down, because you think you may be encountering a bug or some other problem, set `ar.config.useEvents` to `0`. Please don't forget to report the bug to us too.
 
 **Tolerances**
 
-Finally a word on tolerances. Equilibration is based on simulating the system until the right hand side of the differential equations falls below an absolute tolerance. This absolute tolerance can be set in `ar.config.eq_tol` and is set to 10^-8 by default. Equilibration will start by simulating 100 time units (`ar.config.init_eq_step`) and increasing this time by a factor of five every time equilibration was not reached (`ar.config.eq_step_factor`). 20 of such increases of the equilibration time are attempted (`ar.config.max_eq_steps`). If the requested tolerance is achieved, the simulation proceeds as expected. If the tolerances cannot be met before reaching `max_eq_steps`, the simulation aborts and presents a simulation failure. If this happens, check whether a stable steady state actually exists. Finally, if for any reason, the duration of the equilibration step is required, it can be found in the ss_condition substructure; namely in the field `tEq` (Example: `ar.model(1).ss_condition(1).tEq`)
+Finally, a word on tolerances. Equilibration is based on simulating the system until the right hand side of the differential equations falls below an absolute tolerance. This absolute tolerance can be set in `ar.config.eq_tol` and is set to `10^-8` by default. Equilibration will start by simulating `100` time units (`ar.config.init_eq_step`) and increasing this time by a factor of five every time the equilibration tolerance was not reached (`ar.config.eq_step_factor`). `20` of such increases of the equilibration time are attempted (`ar.config.max_eq_steps`). If the requested tolerance is achieved, the simulation proceeds as expected. If the tolerances cannot be met before reaching `max_eq_steps`, the simulation aborts and presents a simulation failure. If this happens, check whether a stable steady state actually exists. Finally, if for any reason, the duration of the equilibration step is required, it can be found in the `ss_condition` substructure; namely in the field `tEq` (Example: `ar.model(1).ss_condition(1).tEq`). The right hand side of the ODEs at the final equilibration attempt can be found in the subfield `dxdt`.
 
-**Implentational details**
+**Implementation details**
 
-If for any reason you would like to add functionality or debug something, the state and sensitivity changes are stored in ar.model.condition.modx_A, modx_B, modsx_A and modsx_B. The time points for the event system are included in tFine and tExp upon linking. `arAddEvent` (which is called by arSteadyState) invokes model linking.
+If for any reason you would like to add functionality or debug something, the state and sensitivity changes are stored in `ar.model.condition.modx_A`, `modx_B`, `modsx_A` and `modsx_B`. The time points for the event system are included in `tFine` and `tExp` upon linking with `arLink`. `arAddEvent` (which is called by arSteadyState) invokes model linking. Finally, the `src` subfield of the `ss_condition` substructure refers to the condition simulation files which are used for equilibrating that condition (i.e. 5 refers to the simulation files corresponding to condition 5).
+
+
 
 We hope the event system is useful. Please let us know if you find any bugs. Thank you.
