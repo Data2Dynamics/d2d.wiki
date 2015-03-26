@@ -97,6 +97,13 @@ If we now simulate and plot the model (using `arPlot`), we see that the appropri
 
 ![adv_events3.png](https://bitbucket.org/repo/p9RB59/images/3469565560-adv_events3.png)
 
+**I made a mistake/Added an event I didn't want/how do I get my old model back?**
+Simply invoke `arClearEvents`. This should remove all events and equilibration steps.
+
+**Tolerances**
 Finally a word on tolerances. Equilibration is based on simulating the system until the right hand side of the differential equations falls below an absolute tolerance. This absolute tolerance can be set in `ar.config.eq_tol` and is set to 10^-8 by default. Equilibration will start by simulating 100 time units (`ar.config.init_eq_step`) and increasing this time by a factor of five every time equilibration was not reached (`ar.config.eq_step_factor`). 20 of such increases of the equilibration time are attempted (`ar.config.max_eq_steps`). If the requested tolerance is achieved, the simulation proceeds as expected. If the tolerances cannot be met before reaching `max_eq_steps`, the simulation aborts and presents a simulation failure. If this happens, check whether a stable steady state actually exists. Finally, if for any reason, the duration of the equilibration step is required, it can be found in the ss_condition substructure; namely in the field `tEq` (Example: `ar.model(1).ss_condition(1).tEq`)
+
+**Implentational details**
+If for any reason you would like to add functionality or debug something, the state and sensitivity changes are stored in ar.model.condition.modx_A, modx_B, modsx_A and modsx_B. The time points for the event system are included in tFine and tExp upon linking. `arAddEvent` (which is called by arSteadyState) invokes model linking.
 
 We hope the event system is useful. Please let us know if you find any bugs. Thank you.
