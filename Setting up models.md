@@ -230,7 +230,7 @@ pSTAT5_au		"sd_STAT5_au"
 ...
 ```
 * The 1st argument corresponds to an unique identifiers as given in the observables section (here `tSTAT5_au` and `pSTAT5_au`). It is mandatory to specify the measurement noise for each observable in the data definition file.
-* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sd_STAT5_abs + sd_STAT5_rel * tSTAT5_au"`.
+* The 2nd argument specify the mathematical expression of the noise function (here `"sd_STAT5_au"` and `"sd_STAT5_au"` indicates that both measurements have the same measurement noise). Relative measurement noise can be implemented by using the observable identifier, e.g. `"sqrt(sd_STAT5_abs^2 + sd_STAT5_rel^2 * tSTAT5_au^2)"`.
 
 ### 1.9.1 Defining the measurement noise in the data sheet
 Sometimes, instead of using a parametrized function for the measurement noise, one like to directly specify the amount of noise calculated from replicates in the data sheet. Put these value in the data sheet with column header same as the observable name but with the addition `_std` (here e.g. `tSTAT5_au_std` and `pSTAT5_au_std`). Please note that these values will be interpreted as standard deviation of the data not as variance! An example for this usage can be found in the example application `/Example/Swameye_PNAS2003`.
