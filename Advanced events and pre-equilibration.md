@@ -98,10 +98,14 @@ arSteadyState(1, 2, [2,3], -1e7);
 Again, the first argument corresponds to the model, the second argument to the source condition and the third to the target condition. The fourth argument is optional and represents a starting time for the equilibration. In this case, we have a step function at t=0, and we want to make sure that the equilibration never reaches this step function. Hence, we start equilibration at -1e7. For this example, this is sufficient. For more complex models, a safer and preferable option would be to include conditions without input (e.g. with a stimulus dose of zero) and specifically use those for the equilibration step. Rather than hardcoding the condition numbers as demonstrated above, one can reference the relevant conditions by name using the function `arFindCondition`. 
 
 Example:
+```
 arSteadyState(1, arFindCondition(ar,'steady'), 'all');
+```
 
 Or even:
+```
 arSteadyState(1, arFindCondition(ar,'steady', 'input_A', 0, 'input_B', 5), 'all');
+```
 
 To select a specific condition when the reference dataset contains multiple conditions. Please see the help for `arFindCondition` for more optional flags and options. If we now simulate and plot the model (using `arPlot`), we see that the appropriate steady states have been taken into account.
 
