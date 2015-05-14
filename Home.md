@@ -32,7 +32,7 @@ The software and the theoretical concepts implemented therein were developed bas
 
 * [Epo induced JAK2/STAT5 signaling model in CFU-E cells](Bachmann_MSB2011) - Bachmann et al., Molecular Systems Biology 2011
 
-* [STAT5 activation model in BaF3-EpoR cells](Boehm_JProteomeRes2014) - Böhm et al., Journal of proteome research 2014
+* [STAT5 activation model in BaF3-EpoR cells](Boehm_JProteomeRes2014) - Boehm et al., Journal of proteome research 2014
 
 * [JAK/STAT signaling model](Swameye_PNAS2003) - Swameye et al., PNAS 2003
 
