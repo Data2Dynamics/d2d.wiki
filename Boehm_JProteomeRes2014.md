@@ -4,6 +4,6 @@
 
 **Folder:** `/Examples/Boehm_JProteomeRes2014`. 
 
-**Facts:** The model contains 32 data points, 8 free parameters and 1 experimental conditions.
+**Facts:** The model contains 48 data points, 9 free parameters and 1 experimental conditions.
 
-![Alt text](https://bitbucket.org/repo/p9RB59/images/3783939144-Boehm_JProteomeRes2014.png "Boehm et al., Journal of proteome research 2014")
+![Alt text](https://bitbucket.org/repo/p9RB59/images/4286943494-Boehm_JProteomeRes2014.png "Boehm et al., Journal of proteome research 2014")
