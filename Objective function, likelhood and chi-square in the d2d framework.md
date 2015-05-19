@@ -3,13 +3,13 @@ At this page, the following aspects and their relationships are explained:
 
 * How is objective function used for parameter estimation calculated?
 * What's done in arChi2?
-* What's plotted exactly at vertical axis of the profile likelihood plots?
+* What's plotted on the vertical axis of the profile likelihood plots?
 * How are priors considered?
 * What's the impact of the number of parameters?
 * What's the impact of fitting error parameters?
 * Why is ar.chi2 unequal to sum(ar.res.^2)?
 * What's the bessel correction?
-* Is it possible the assess, whether the model is in agreement with the data?
+* Is it possible to assess whether the model is in agreement with the data?
 
 
 
@@ -44,8 +44,8 @@ ar.chi2
 
 
 ## Objective function used for parameter estimation  ##
-The objective function, also called merrit function, is defined in arFit.m.
-The optimizer calls the merrit-function which, in turn, calls arChi2 to update the model and the residuals.
+The objective function, also called merit function, is defined in arFit.m.
+The optimizer calls the merit-function which, in turn, calls arChi2 to update the model and the residuals.
 
 By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimize sum(res.^2) where 
 ```
@@ -53,8 +53,8 @@ By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals 
 res = [ar.res ar.constr] .
 ```
 
-In d2d, the residuals of the whole model ar.res consists is the union of all residuals of the individual data sets ar.model.data.res. If errors are fitted, the union of ar.model.data.reserr is added. 
-If steady-state constraints are used, ar.constr is not empty and therefore also contributes to res.
+In d2d, the residual vector of the whole model (``ar.res``) consists of the union of all residuals of the individual data sets ar.model.data.res. When error model parameters are fitted, the union of ar.model.data.reserr is also added. 
+If steady-state constraints are used, ar.constr contains their contribution to res.
 The objective function can be calculated by hand via 
 ```
 #!matlab
@@ -66,7 +66,7 @@ sum([ar.res,ar.constr].^2).
 
 arChi2 calls arSimu and therefore integrates the ODE and updates the model predictions based on the current parameters in ar.p.
 
-Then the following variables are calculated for assessing the goodness-of-fit:
+The following variables are calculated for assessing the goodness-of-fit:
 
 * **ar.ndata**, i.e. the number of data points used for fitting
 * **ar.config.fiterrors_correction** which is the Bessel correction given by 
@@ -74,15 +74,14 @@ Then the following variables are calculated for assessing the goodness-of-fit:
 #!matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
 ```
-* **ar.chi2** contains the contribution of data and prior. It is is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
+* **ar.chi2** contains the contribution of data and prior. It is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
 * **ar.chi2err** is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurement errors, if used for fitting according to ar.model.data.qFit.
 * **ar.chi2prior** is the sum of penalties originating from priors for parameters. 
 For Gaussian priors, the penalties have to following form: 
 ```
 (ar.mean(jp)-ar.p(jp))./ar.std(jp)".
 ```
-* **ar.chi2constr** is a potential penalty occuring if steady state constraints are introduced for dx/dt at the first time point. 
-Qualitatively, such constraints are penalized by 
+* **ar.chi2constr** is a penalty which is used when steady state constraints are introduced for dx/dt at the first time point. Qualitatively, such constraints are penalized by 
 ```
 (dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState.
 ```
@@ -102,7 +101,7 @@ and looks the following:
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
 ```
 
-Negative values for -2\*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors=1. The standard chi-square is obtained by 
+Negative values for -2\*log(L) only occur if error parameters are fitted, i.e. if ar.config.fiterrors=1. The standard chi-square is obtained by 
 
 ```
 #!matlab
@@ -113,13 +112,13 @@ Negative values for -2\*log(L) only occurs if error parameters are fitted, i.e. 
 global chi^2 = 33.0002, 46 data points, 16 free parameters, first order optimality criterion 0.244546 (0)
 ```
 
-However, note that the estimated parameters in general depend on the fitted errors. 
-Therefore, if ar.config.fiterrors is altered, the minimum changes.
+Note that the estimated parameters in general depend on the fitted errors. 
+Therefore, when ar.config.fiterrors is altered, the minimum changes.
 
 ## Difference between residuals and chi2: res vs. chi2 ##
-In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ar.model.data.chi2err.
+In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ar.model.data.chi2err.
 
-The magnitude of ar.model.data.reserr should be relative to the square root of contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
+The magnitude of ar.model.data.reserr should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
 ```
 #!c
    double add_c = 50.0;
@@ -134,14 +133,14 @@ The magnitude of ar.model.data.reserr should be relative to the square root of c
    reserr[it + (iy*nt)] = sqrt(reserr[it + (iy*nt)]);
    chi2err[iy] += pow(reserr[it + (iy*nt)], 2) - add_c;
 ```
-The constant add_c does not change the fit but the order of magnitude of the residuals and of the merrit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res if error parameters are fitted.
+The constant add_c does not change the optimum, but the order of magnitude of the residuals and merit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res when error parameters are fitted.
 
  
 ## Vertical axis of likelihood profiles ##
 The vertical axis of the likelihood profiles is given by pleGlobals.chi2s
 and contains the contribution of data and priors to the objective function. 
 
-The calculation is the following:
+It is calculated in the following manner:
 
 pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
 the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
@@ -171,7 +170,7 @@ global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1
 ```
 
 ## Impact of the number of parameters ##
-In this context, the number of parameters is the number of fitted parameters and therefore depend on ar.qFit.
+In this context, the number of parameters corresponds to the number of fitted parameters and therefore depend on ar.qFit.
 
 If the Bessel correction is active, the outcome of arChi2 depends on the number of parameters
 because the residuals of the data depends on the fiterrors_correction (arSimuCalc.c):
@@ -225,13 +224,11 @@ res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] 
 ```
 
 ## Interpretation and assessing the model ##
-If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedome, i.e. ar.chi2fit should be similar as ar.ndata - sum(ar.qFit==1).
+If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedom, i.e. ar.chi2fit should be similar as ar.ndata - sum(ar.qFit==1).
 The corresponding statistical test is the frequently applied goodness-of-fit test which is implemented in d2d in as arChi2Test.
 
-Please note, that the goodness-of-fit test strongly depends on correct measurement errors. It primarily assesses wether the errors fit and is therefore not recommended to assess wether the dynamics of the model fits to the data. 
+Please note, that the goodness-of-fit test strongly depends on correct measurement errors. It primarily assesses whether the errors fit and is therefore not recommended to assess whether the dynamics of the model fit the data. 
 
-Fitting errors as a first step and then applying the goodness-of-fit test is not valid.
+Estimating error model parameters as a first step and then applying the goodness-of-fit test is not valid.
 
-A more reliable procedure for comparing several models is given by the likelihood ratio test. 
-This method is also applicable if error parameters are fitted.
-Since applicability and interpretation of likelihood ratio test is a complex topic, we refer to the scientific literature at this point.
+A more reliable procedure for comparing several models is given by the likelihood ratio test. This method is also applicable if error parameters are fitted. Since applicability and interpretation of likelihood ratio tests is a complex topic, we refer to the scientific literature at this point.
