@@ -33,7 +33,7 @@ By default, arChi2 calls arSimu and therefore integrates the ODE and updates the
 Then the following variables assessing goodness^-of-fit are calculated:
 
 * ar.ndata, i.e. the number of data points used for fitting
-* ar.chi2 which is the sum of ar.model(m).data(d).chi2 for all data poins (all m and d) which are used for fitting
+* ar.chi2 contains the contribution of data and prior. It is is the sum of ar.model(m).data(d).chi2 for all data poins (all m and d) which are used for fitting plus the terms originating from parameter priors.
 * ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurment errors if used for fitting 
 * ar.chi2prior is the sum of penalties originating from priors for parameters. 
 For Gaussian priors, the penalties have to following form: "(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
@@ -67,7 +67,11 @@ Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
  
 ## Vertical axis of likelihood profiles ##
-The vertical axis of the likelihood profiles is given by pleGlobals.chi2s.
+The vertical axis of the likelihood profiles is given by pleGlobals.chi2s
+and contains the contribution of data and priors to the objective function. 
+
+The calculation is the following:
+
 pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
 the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
 
