@@ -154,7 +154,7 @@ If L1 or L2 priors are used, then the penalty terms are calculated in arChi2
 and enter ar.chi2 and ar.chi2prior.
 In this case, the contribution of the priors is printed at the command line
 ```
-#! matlab
+#!matlab
 >> arChi2
 global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1 prior assumptions, ...
 ```
@@ -196,7 +196,7 @@ SD = 1/(n-1) * sum (yexp-mean).^2
 ```
 is the Bessel correction of the Maximum Likelihood estimator
 ```
-#! matlab
+#!matlab
 SD_MLE = 1/n * sum (yexp-mean).^2
 ```
 
