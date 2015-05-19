@@ -46,7 +46,7 @@ and looks the following:
 #! matlab
 >> arChi2
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
-#
+!#
 
 Negative values for -2*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
 
