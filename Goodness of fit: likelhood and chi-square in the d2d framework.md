@@ -37,14 +37,14 @@ feval(pleGlobals.merit_fkt)
 The objective function, also called merrit function, is defined in arFit.m.
 The optimizer calls the merrit-function which, in turn, calls arChi2 to update the model and the residuals.
 
-By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are interally squared and summed up, i.e. lsqnonlin minimize sum(res.^2) where 
+By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimize sum(res.^2) where 
 ```
 #!matlab
 res = [ar.res ar.constr] .
 ```
 
-In d2d, the residuals of the whole model ar.res consists is the union of all residuals of the individual data sets ar.model.data.res and, if errors are fitted, also of ar.model.data.reserr. 
-If steady-state constraints are used, ar.constr is not empty and therefore also contributes.
+In d2d, the residuals of the whole model ar.res consists is the union of all residuals of the individual data sets ar.model.data.res. If errors are fitted, the union of ar.model.data.reserr is added. 
+If steady-state constraints are used, ar.constr is not empty and therefore also contributes to res.
 The objective function can be calculated by hand via 
 ```
 #!matlab
@@ -52,24 +52,39 @@ sum([ar.res,ar.constr].^2).
 ```
 
 ## arChi2 ##
-arChi2 is the major function for assessing the mismatch between model and data. 
+@arChi2 is the major function for assessing the mismatch between model and data. 
 
-By default, arChi2 calls arSimu and therefore integrates the ODE and updates the model predictions based on the current parameters in ar.p.
+arChi2 calls arSimu and therefore integrates the ODE and updates the model predictions based on the current parameters in ar.p.
 
 Then the following variables are calculated for assessing the goodness-of-fit:
 
 * ar.ndata, i.e. the number of data points used for fitting
-* ar.config.fiterrors_correction which is given by ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
-* ar.chi2 contains the contribution of data and prior. It is is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (qFit) plus potential terms originating from parameter priors.
-* ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurment errors if used for fitting. 
+* ar.config.fiterrors_correction which is the Bessel correction given by 
+´´´
+#!matlab
+ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
+´´´
+* ar.chi2 contains the contribution of data and prior. It is is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
+* ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurement errors, if used for fitting according to ar.model.data.qFit.
 * ar.chi2prior is the sum of penalties originating from priors for parameters. 
-For Gaussian priors, the penalties have to following form: "(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
-* ar.chi2constr is a potential penalty originating if steady state constraints are introduced for dx/dt at the first time point. 
-Qualitatively, such constraints are "(dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState".
+For Gaussian priors, the penalties have to following form: 
+´´´
+(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
+´´´
+* ar.chi2constr is a potential penalty occuring if steady state constraints are introduced for dx/dt at the first time point. 
+Qualitatively, such constraints are penalized by 
+´´´
+(dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState.
+´´´
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
-Otherwise it is ar.chi2+ar.chi2err.
+Otherwise it is 
+´´´
+ar.chi2fit = ar.chi2+ar.chi2err.
+´´´
 
-The output written at the command line is -2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
+The output written at the command line is 
+´´´-2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
+´´´
 and looks the following:
 
 ```
