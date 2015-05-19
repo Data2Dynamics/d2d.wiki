@@ -135,9 +135,9 @@ The well-known formula
 is the Bessel correction of the Maximum Likelihood estimator
 
 ```
-#!latex
+<math>
 \hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
-```
+</math>
 
 This example shows the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
 
