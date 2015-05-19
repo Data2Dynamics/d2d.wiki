@@ -1,9 +1,9 @@
 Integrations in the d2d-framework are performed via the CVODEs package. Therefore, relative and absolute tolerances, RTOL and ATOL, are set. The default values for both are 10^{-6}.
 The integration steps are chosen in a way that the Newton iteration of the implicit backward differentiation formula within CVODEs satisfies the error tolerance given by:
 ```
-RTOL * |x_i| + ATOL
+RTOL * |x_i| + ATOL , with internal state x_i.
 ```
-, with internal state x_i.
+
 
 Changing tolerance values can help improve the speed or convergence by setting looser or tighter tolerances, respectively. Hence, there is a trade-off between fast integration, which however provide worse chi2 values and sensitivities that can hamper the optimisation.
 For the ODE sensitivities, which are integrated simultaneous with the internal states, the relative tolerance is unchanged whereas the absolute tolerance is set to ```ATOL/|p_i|``` for the sensitivity wrt. parameter i.
@@ -22,5 +22,4 @@ ar.config.atolV = 1;
 #!matlab
 ar.config.atolV_sens = 1;
 ```
-, respectively.
 The range of the rescaled tolerances are hereby bounded to ```[1.e-4, 1.e-12]``` to preserve a good integration feasibility.
