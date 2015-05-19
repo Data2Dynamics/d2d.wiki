@@ -40,7 +40,7 @@ Qualitatively, such constraints are "(dxdt ./ x) ./ ar.model(m).condition(c).std
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
 Otherwise it is ar.chi2+ar.chi2err.
 
-The output written at the command line is -2 log(L) = 2\*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
+The output written at the command line is -2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
 and looks the following:
 
 ```
@@ -49,7 +49,7 @@ and looks the following:
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
 ```
 
-Negative values for -2*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
+Negative values for -2\*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
 
 ```
 #!matlab
@@ -73,8 +73,7 @@ The calculation is the following:
 pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
 the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
 
-pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn defined in arPLEInit as @arPLEMerit. In arPLEMerit, the same formulas are used:
-
+pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn defined in arPLEInit.m as @arPLEMerit. In arPLEMerit, the following formulas are used:
 ```
 #!matlabT
 if(ar.config.fiterrors == 1)
@@ -95,13 +94,13 @@ In this case, the contribution of the priors is printed at the command line
 ```
 #! matlab
 >> arChi2
-global chi^2 = 21.9374, 47 data points, 16 free parameters, 1 violation of 1 prior assumptions, ...
+global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1 prior assumptions, ...
 ```
 
 ## Impact of the number of parameters ##
-In this context, the number of parameters is the number of FITTED parameters.
+In this context, the number of parameters is the number of fitted parameters and therefore depend on ar.qFit.
 
-If the Bessel correction is on, the outcome of arChi2 depends on the number of parameters
+If the Bessel correction is active, the outcome of arChi2 depends on the number of parameters
 because the residuals of the data depends on the fiterrors_correction (arSimuCalc.c):
 ```
 #!
