@@ -9,6 +9,8 @@ At this page, the following aspects and their relationships are explained:
 * impact of fitting error parameters
 * impact of the bessel correction
 
+
+
 ## Objective function used for parameter estimation  ##
 The objective functions are defined in arFit.m
 The optimizer calculates a merrit-function which
@@ -43,10 +45,11 @@ Otherwise it is ar.chi2+ar.chi2err.
 The output written at the command line is -2*log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 and looks the following:
 
-#! matlab
+```
+#!matlab
 >> arChi2
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
-!#
+```
 
 Negative values for -2*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
 
