@@ -87,13 +87,18 @@ end
 ```
 
 ## Impact of the number of parameters ##
+In this context, the number of parameters is the number of FITTED parameters.
+
 If the Bessel correction is on, the outcome of arChi2 depends on the number of parameters
-because the residuals of the data depends on the fit_error_correction (arSimuCalc.c):
+because the residuals of the data depends on the fiterrors_correction (arSimuCalc.c):
 ```
-#! c
+#!
 res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
 
 ```
+
+Since the fiterrors_correction enters each data residual in the same way, the fit does not depend on the number of fitted parameters. This situation can slightly change, if errors are fitted and/or priors and/or steady state constraints are used.
+
 
 ## Bessel correction ##
 Maximum likelihood estimation yields biased estimates for error parameters in the finite sample case. The so-called Bessel correction has been suggested to modify the likelihood for reducing the bias of estimated variances.
