@@ -9,6 +9,18 @@ At this page, the following aspects and their relationships are explained:
 * impact of fitting error parameters
 * impact of the bessel correction
 
+## Objective function used for parameter estimation  ##
+The objective functions are defined in arFit.m
+The optimizer calculates a merrit-function which
+in turn alles arChi2 to update the model and the residuals.
+
+By default, lsqnonlin is used for optimization.
+Lsqnonlin works with residuals which are interally squared and summed up.
+In d2d, the residuals are stored in ar.res. If steady-state constraints are used, 
+then additional residuals are in ar.constr.
+
+Therefore, lsqnonlin minimize sum(res.^2) where res = [ar.res ar.constr];
+
 
 
 ## arChi2 ##
