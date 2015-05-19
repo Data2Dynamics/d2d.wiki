@@ -225,7 +225,10 @@ res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] 
 If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedome, i.e. ar.chi2fit should be similar as ar.ndata - sum(ar.qFit==1).
 The corresponding statistical test is the frequently applied goodness-of-fit test which is implemented in d2d in as arChi2Test.
 
-Please note, that the goodness-of-fit test strongly depend on correct measurment errors. It primarily assesses wether the errors fit and is therefore not recommended. Fitting errors as a first step and then applying the goodness-of-fit test is not valid.
+Please note, that the goodness-of-fit test strongly depends on correct measurement errors. It primarily assesses wether the errors fit and is therefore not recommended to assess wether the dynamics of the model fits to the data. 
 
-A more reliable procedure for comparing several models is given by the likelihood ratio test.
-Since applicability and interpretation of likelihood ratio test is a complex topic, we refer to the literature at this point.
+Fitting errors as a first step and then applying the goodness-of-fit test is not valid.
+
+A more reliable procedure for comparing several models is given by the likelihood ratio test. 
+This method is also applicable if error parameters are fitted.
+Since applicability and interpretation of likelihood ratio test is a complex topic, we refer to the scientific literature at this point.
