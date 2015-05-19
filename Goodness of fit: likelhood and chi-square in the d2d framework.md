@@ -112,6 +112,8 @@ In the case of fitted error parameters, there is a mismatch between the objectiv
 The magnitude of ar.model.data.reserr should be relative to the square root of contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
 ```
 #!c
+   double add_c = 50.0;
+(...)
    reserr[it + (iy*nt)] = 2.0*log(ystd[it + (iy*nt)]);
 (...)
    reserr[it + (iy*nt)] += add_c;
