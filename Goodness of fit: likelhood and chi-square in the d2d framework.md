@@ -129,7 +129,7 @@ Maximum likelihood estimation yields biased estimates for error parameters in th
 The well-known formula
 
 ```
-#! matlab
+#!matlab
 SD = 1/(n-1) * sum (yexp-mean).^2
 ```
 is the Bessel correction of the Maximum Likelihood estimator
@@ -140,9 +140,14 @@ SD_MLE = 1/n * sum (yexp-mean).^2
 
 This example illustrates the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
 
-By default, the following formula is used in d2d for the Bessel correction:
+In d2d
 ```
-#! matlab
+#!matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
+```
+is used in d2d for the Bessel correction and it enters into the residuals by
+```
+#!matlab
+res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
 ```
 
