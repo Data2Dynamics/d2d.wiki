@@ -53,11 +53,14 @@ and looks the following:
 
 Negative values for -2*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
 
+```
+#!matlab
 >> ar.config.fiterrors=0;
 
 >> arChi2
 
 global chi^2 = 33.0002, 46 data points, 16 free parameters, first order optimality criterion 0.244546 (0)
+```
 
 However, note that the estimated parameters in general depend on the fitted errors. 
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
@@ -71,12 +74,14 @@ contrained optimization and coincides with pleGlobals.chi2 for a single paramete
 pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which is defined in arPLEInit as arPLEMerit for lsqnonlin. 
 In arPLEMerit, the same formulas are used:
 
+```
+#!matlab
 if(ar.config.fiterrors == 1)
     chi2 = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit;
 else
     chi2 = ar.chi2;
 end
-
+```
 
 
 ## Bessel correction ##
@@ -84,11 +89,16 @@ Maximum likelihood estimation yields biased estimates for error parameters in th
 
 The well-known formula
 
+```
+#!latex
 \hat\sigma = 1/(n-1) \Sigma_i^N (y-\mu)^2
-
+```
 is the Bessel correction of the Maximum Likelihood estimator
 
+```
+#!latex
 \hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
+```
 
 This example shows the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
 
