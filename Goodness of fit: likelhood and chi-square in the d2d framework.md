@@ -58,6 +58,12 @@ However, note that the estimated parameters in general depend on the fitted erro
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
  
+## Vertical axis of likelihood profiles ##
+The vertical axis of the likelihood profiles is given by pleGlobals.chi2s
+which in turn coincides with pleGlobals.chi2 for all parameter vectors.
+
+
+
 
 ## Bessel correction ##
 Maximum likelihood estimation yields biased estimates for error parameters in the finite sample case. The so-called Bessel correction has been suggested to modify the likelihood for reducing the bias of estimated variances.
