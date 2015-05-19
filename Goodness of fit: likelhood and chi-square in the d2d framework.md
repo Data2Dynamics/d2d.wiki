@@ -11,22 +11,22 @@ At this page, the following aspects and their relationships are explained:
 
 
 ## Helpful commands ##
-Evaluation of the objective function used in optimization:
+1) Evaluation of the objective function used in optimization:
 ```
 #!matlab
 sum([ar.res,ar.constr].^2)
 ```
--2\*log(L): 
+2) Goodnes-of-Fit -2\*log(L): 
 ```
 #!matlab
 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
-oder output of
+or output of
 ```
 #!matlab
 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
-oder
+or
 ```
 #!matlab
 feval(pleGlobals.merit_fkt)
