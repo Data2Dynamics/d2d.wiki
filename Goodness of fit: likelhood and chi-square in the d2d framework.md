@@ -93,21 +93,22 @@ However, note that the estimated parameters in general depend on the fitted erro
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
 ## res vs. chi2 ##
-There is a mismatch between the objective function used for optimization which is based ar.model.data.reserr and the chi2 variables in the global variable ar which are based on ar.model.data.chi2err.
+In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ar.model.data.chi2err.
 
-The magnitude of ar.model.data.reserr should be relative to the square root of contribution of the standard deviation parameters in the log-likelihood. To omit negative terms, an additive constant add_c=50 is added in arSimuCalc.c. 
+The magnitude of ar.model.data.reserr should be relative to the square root of contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
 ```
 #!c
-            reserr[it + (iy*nt)] += add_c;
-            /* 2*log(ystd) + add_c > 0 */
-            if(reserr[it + (iy*nt)] < 0) {
-                printf("ERROR error model < 1e-10 not allowed\n");
-                return;
-            }
-            reserr[it + (iy*nt)] = sqrt(reserr[it + (iy*nt)]);
-            chi2err[iy] += pow(reserr[it + (iy*nt)], 2) - add_c;
+   reserr[it + (iy*nt)] = 2.0*log(ystd[it + (iy*nt)]);
+(...)
+   reserr[it + (iy*nt)] += add_c;
+   if(reserr[it + (iy*nt)] < 0) {
+       printf("ERROR error model < 1e-10 not allowed\n");
+       return;
+   }
+   reserr[it + (iy*nt)] = sqrt(reserr[it + (iy*nt)]);
+   chi2err[iy] += pow(reserr[it + (iy*nt)], 2) - add_c;
 ```
-This constant does not change the fit but the order of magnitude of the merrit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer and ar.chi2fit are not comparable if error parameters are fitted.
+This constant does not change the fit but the order of magnitude of the residuals and of the merrit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res if error parameters are fitted.
 
  
 ## Vertical axis of likelihood profiles ##
