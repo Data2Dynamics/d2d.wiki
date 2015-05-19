@@ -134,7 +134,6 @@ The well-known formula
 ```
 is the Bessel correction of the Maximum Likelihood estimator
 
-```
 <math>
 \hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
 </math>
