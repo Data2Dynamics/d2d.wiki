@@ -68,11 +68,10 @@ Therefore, if ar.config.fiterrors is altered, the minimum changes.
  
 ## Vertical axis of likelihood profiles ##
 The vertical axis of the likelihood profiles is given by pleGlobals.chi2s.
-pleGlobals is obtained by evaluating all parameter vectors calulated by
-contrained optimization and coincides with pleGlobals.chi2 for a single parameter vector.
+pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
+the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
 
-pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which is defined in arPLEInit as arPLEMerit for lsqnonlin. 
-In arPLEMerit, the same formulas are used:
+pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn defined in arPLEInit as @arPLEMerit. In arPLEMerit, the same formulas are used:
 
 ```
 #!matlab
