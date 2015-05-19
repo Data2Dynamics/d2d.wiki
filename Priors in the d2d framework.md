@@ -1,6 +1,5 @@
 Prior knowledge about parameters can be considered as well. If knowledge is available, a Gaussian distribution can be used as a penalisation term for individual parameters by setting
 
-```
 #!matlab
 
 ar.type(jp)=1;
