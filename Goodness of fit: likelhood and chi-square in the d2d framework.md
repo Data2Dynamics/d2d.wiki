@@ -151,3 +151,24 @@ is used in d2d for the Bessel correction and it enters into the residuals in arS
 res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
 ```
 
+## Helpful commands ##
+Evaluation of the objective function used in optimization:
+```
+#!matlab
+sum([ar.res,ar.constr].^2)
+```
+-2\*log(L): 
+```
+#!matlab
+2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
+```
+oder output of
+```
+#!matlab
+2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
+```
+oder
+```
+#!matlab
+feval(pleGlobals.merit_fkt)
+```
