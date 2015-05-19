@@ -60,33 +60,32 @@ Then the following variables are calculated for assessing the goodness-of-fit:
 
 * ar.ndata, i.e. the number of data points used for fitting
 * ar.config.fiterrors_correction which is the Bessel correction given by 
-´´´
+```
 #!matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
-´´´
+```
 * ar.chi2 contains the contribution of data and prior. It is is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
 * ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurement errors, if used for fitting according to ar.model.data.qFit.
 * ar.chi2prior is the sum of penalties originating from priors for parameters. 
 For Gaussian priors, the penalties have to following form: 
-´´´
+```
 (ar.mean(jp)-ar.p(jp))./ar.std(jp)".
-´´´
+```
 * ar.chi2constr is a potential penalty occuring if steady state constraints are introduced for dx/dt at the first time point. 
 Qualitatively, such constraints are penalized by 
-´´´
+```
 (dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState.
-´´´
+```
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
 Otherwise it is 
-´´´
+```
 ar.chi2fit = ar.chi2+ar.chi2err.
-´´´
-
+```
 The output written at the command line is 
-´´´-2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
-´´´
+```
+-2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
+```
 and looks the following:
-
 ```
 #!matlab
 >> arChi2
