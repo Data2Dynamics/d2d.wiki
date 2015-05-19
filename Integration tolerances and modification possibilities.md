@@ -20,7 +20,7 @@ ar.config.atolV = 1;
  and for the sensitivities with 
 ```
 #!matlab
-ar.config.atolV_sens = 1
+ar.config.atolV_sens = 1;
 ```
 , respectively.
 The range of the rescaled tolerances are bounded to ```[1.e-4, 1.e-12]``` to preserve a good integration feasibility.
