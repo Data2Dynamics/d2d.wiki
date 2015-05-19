@@ -1,3 +1,4 @@
+## Content of this page ##
 At this page, the following aspects and their relationship are explained:
 
 * objective function for parameter estimation 
@@ -15,6 +16,7 @@ By default, arChi2 calles arSimu and therefore integrates the ODE and updates th
 
 Then the following variables assessing goodness of fit are calculated:
 
+* ar.ndata the number of data points used for fitting
 * ar.chi2 is the sum of ar.model(m).data(d).chi2 for all data poins (all m and d) which are used for fitting
 * ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurment errors used for fitting 
 * ar.chi2prior is the penalty originating from priors for the parameters. For Gaussian priors, the penalties have to following form: "(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
@@ -40,3 +42,13 @@ However, note that the estimated parameters in general depend on the fitted erro
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
  
+## Bessel correction ##
+Maximum likelihood estimations yields for biased estimates for error parameters in the finite sample case. The so-called Bessel correction has been suggested to modify the likelihood for reducing the bias of estimated variances.
+
+The well-known formula
+\hat\sigma = 1/(n-1) \Sigma_i^N (y-\mu)^2
+is a Bessel correction of the Maximum Likelihood estimator
+\hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
+
+
+ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
