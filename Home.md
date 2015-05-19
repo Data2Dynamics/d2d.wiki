@@ -45,7 +45,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
 
 ## Frequently asked questions
-* [Goodness of fit: likelhood and chi-square in the d2d framework](Goodness of fit: likelhood and chi-square in the d2d framework)
+* [Goodness of fit, likelhood and chi-square in the d2d framework](Goodness of fit, likelhood and chi-square in the d2d framework)
 * [How to set up steady state constraints ?](How to set up steady state constraints) 
 * [How to implement a bolus injection ?](How to implement a bolus injection) 
 * [How to implement washing and an injection ?](How to implement washing and bolus injection) 
