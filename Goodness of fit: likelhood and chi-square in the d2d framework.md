@@ -40,7 +40,7 @@ Qualitatively, such constraints are "(dxdt ./ x) ./ ar.model(m).condition(c).std
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
 Otherwise it is ar.chi2+ar.chi2err.
 
-The output written at the command line is -2*log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
+The output written at the command line is -2 log(L) = 2\*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 and looks the following:
 
 ```
