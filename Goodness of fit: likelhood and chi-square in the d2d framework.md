@@ -31,6 +31,13 @@ or if ple has been performed
 #!matlab
 feval(pleGlobals.merit_fkt)
 ```
+3) Standard chi-square
+```
+#!matlab
+ar.config.fiterrors = 0;
+arChi2
+ar.chi2fit
+```
 
 
 ## Objective function used for parameter estimation  ##
@@ -81,7 +88,7 @@ Otherwise it is
 ```
 ar.chi2fit = ar.chi2+ar.chi2err.
 ```
-The output written at the command line is 
+The output written by arChi2.m at the command line is 
 ```
 -2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
 ```
@@ -92,7 +99,7 @@ and looks the following:
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
 ```
 
-Negative values for -2\*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors equals to one. The standard chi-square is obtained by 
+Negative values for -2\*log(L) only occurs if error parameters are fitted, i.e. if ar.config.fiterrors=1. The standard chi-square is obtained by 
 
 ```
 #!matlab
@@ -106,7 +113,7 @@ global chi^2 = 33.0002, 46 data points, 16 free parameters, first order optimali
 However, note that the estimated parameters in general depend on the fitted errors. 
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
-## res vs. chi2 ##
+## Difference between residuals and chi2: res vs. chi2 ##
 In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ar.model.data.chi2err.
 
 The magnitude of ar.model.data.reserr should be relative to the square root of contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
@@ -124,7 +131,7 @@ The magnitude of ar.model.data.reserr should be relative to the square root of c
    reserr[it + (iy*nt)] = sqrt(reserr[it + (iy*nt)]);
    chi2err[iy] += pow(reserr[it + (iy*nt)], 2) - add_c;
 ```
-This constant does not change the fit but the order of magnitude of the residuals and of the merrit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res if error parameters are fitted.
+The constant add_c does not change the fit but the order of magnitude of the residuals and of the merrit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res if error parameters are fitted.
 
  
 ## Vertical axis of likelihood profiles ##
@@ -152,7 +159,7 @@ Parameters without priors have ar.type(jp)==0.
 If there is no prior impact in the whole model, ar.chi2prior==0. 
 
 If L1 or L2 priors are used, then the penalty terms are calculated in arChi2
-and enter ar.chi2 and ar.chi2prior.
+and enter ar.chi2prior, ar.chi2 and ar.chi2fit.
 In this case, the contribution of the priors is printed at the command line
 ```
 #!matlab
@@ -178,12 +185,12 @@ Since the fiterrors_correction enters each data residual in the same way, the fi
 
 1. ar.config.fiterrors = 0
 In this case, 
-1. 1. the Bessel correction is switched off in arChi2 by setting ar.config.fiterrors_correction = 1 and
-1. 2. the error residuals ar.model.data.reserr are ignored for fitting and for calculating ar.res.
+* the Bessel correction is switched off in arChi2 by setting ar.config.fiterrors_correction = 1 and
+* the error residuals ar.model.data.reserr are ignored for fitting and for calculating ar.res.
 
 2. ar.config.fiterrors = 1
-The error residuals contribute to fitting. 
-If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
+a. The error residuals contribute to fitting. 
+b. If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
 
 
 ## Bessel correction ##
