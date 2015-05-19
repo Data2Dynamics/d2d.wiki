@@ -18,11 +18,10 @@ in turn alles arChi2 to update the model and the residuals.
 
 By default, lsqnonlin is used for optimization.
 Lsqnonlin works with residuals which are interally squared and summed up.
-In d2d, the residuals are stored in ar.res. If steady-state constraints are used, 
-then additional residuals are in ar.constr.
+In d2d, the residuals are stored in ar.res. If steady-state constraints are used, then additional residuals are in ar.constr.
 
 Therefore, lsqnonlin minimize sum(res.^2) where res = [ar.res ar.constr];
-
+ar.res consists of all ar.model.data.res and, if errors are fitted, also of ar.model.data.reserr. 
 
 
 ## arChi2 ##
