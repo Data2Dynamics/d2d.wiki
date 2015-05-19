@@ -42,13 +42,21 @@ However, note that the estimated parameters in general depend on the fitted erro
 Therefore, if ar.config.fiterrors is altered, the minimum changes.
 
  
+
 ## Bessel correction ##
-Maximum likelihood estimations yields for biased estimates for error parameters in the finite sample case. The so-called Bessel correction has been suggested to modify the likelihood for reducing the bias of estimated variances.
+Maximum likelihood estimation yields biased estimates for error parameters in the finite sample case. The so-called Bessel correction has been suggested to modify the likelihood for reducing the bias of estimated variances.
 
 The well-known formula
+
 \hat\sigma = 1/(n-1) \Sigma_i^N (y-\mu)^2
-is a Bessel correction of the Maximum Likelihood estimator
+
+is the Bessel correction of the Maximum Likelihood estimator
+
 \hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
 
+This example shows the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
+
+By default, the following formula is used in d2d for the Bessel correction:
 
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
+
