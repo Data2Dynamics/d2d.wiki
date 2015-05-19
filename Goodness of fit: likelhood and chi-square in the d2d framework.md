@@ -22,13 +22,10 @@ Then the following variables assessing goodness^-of-fit are calculated:
 * ar.chi2 which is the sum of ar.model(m).data(d).chi2 for all data poins (all m and d) which are used for fitting
 * ar.chi2err is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurment errors if used for fitting 
 * ar.chi2prior is the sum of penalties originating from priors for parameters. 
-
 For Gaussian priors, the penalties have to following form: "(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
 * ar.chi2constr is a potential penalty originating if steady state constraints are introduced for dx/dt at the first time point. 
-
 Qualitatively, such constraints are "(dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState".
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
-
 Otherwise it is ar.chi2+ar.chi2err.
 
 The output written at the command line is -2*log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
