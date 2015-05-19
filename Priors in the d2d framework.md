@@ -21,5 +21,3 @@ for a uniform distributed penalisation term with normal bounds and
 ar.type(jp)=3;
 ```
 for a L1 penalisation term.
-
-To specify 
