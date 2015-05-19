@@ -1,13 +1,16 @@
 ## Content of this page ##
 At this page, the following aspects and their relationships are explained:
 
-* objective function used for parameter estimation 
-* arChi2 
-* vertical axis of the profile likelihood plots
-* impact of priors 
-* impact of the number of parameters
-* impact of fitting error parameters
-* impact of the bessel correction
+* How is objective function used for parameter estimation calculated?
+* What's done in arChi2?
+* What's plotted exactly at vertical axis of the profile likelihood plots?
+* How are priors considered?
+* What's the impact of the number of parameters?
+* What's the impact of fitting error parameters?
+* Why is ar.chi2 unequal to sum(ar.res.^2)?
+* What's the bessel correction?
+* Is it possible the assess, whether the model is in agreement with the data?
+
 
 
 ## Helpful commands ##
