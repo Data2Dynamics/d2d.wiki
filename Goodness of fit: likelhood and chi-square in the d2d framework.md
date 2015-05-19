@@ -129,18 +129,20 @@ Maximum likelihood estimation yields biased estimates for error parameters in th
 The well-known formula
 
 ```
-#!latex
-\hat\sigma = 1/(n-1) \Sigma_i^N (y-\mu)^2
+#! matlab
+SD = 1/(n-1) * sum (yexp-mean).^2
 ```
 is the Bessel correction of the Maximum Likelihood estimator
+```
+#! matlab
+SD_MLE = 1/n * sum (yexp-mean).^2
+```
 
-$$
-\hat\sigma = 1/n \Sigma_i^N (y-\mu)^2
-$$
-
-This example shows the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
+This example illustrates the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
 
 By default, the following formula is used in d2d for the Bessel correction:
-
+```
+#! matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
+```
 
