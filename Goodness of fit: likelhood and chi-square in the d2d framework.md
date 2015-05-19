@@ -41,6 +41,7 @@ For Gaussian priors, the penalties have to following form: "(ar.mean(jp)-ar.p(jp
 Qualitatively, such constraints are "(dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState".
 * ar.chi2fit coincides with ar.chi2 if the error parameters are not fitted. 
 Otherwise it is ar.chi2+ar.chi2err.
+* ar.config.fiterrors_correction which is given by ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
 
 The output written at the command line is -2*log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 and looks the following:
@@ -78,12 +79,26 @@ the profile likelihood calculation and coincides with pleGlobals.chi2 for a sing
 pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn defined in arPLEInit as @arPLEMerit. In arPLEMerit, the same formulas are used:
 
 ```
-#!matlab
+#!matlabT
 if(ar.config.fiterrors == 1)
     chi2 = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit;
 else
     chi2 = ar.chi2;
 end
+```
+
+## Impact of priors ##
+arPrint indicates the type of prior in the last column.
+Parameters without priors have ar.type(jp)==0.
+If there is no prior impact in the whole model, ar.chi2prior==0. 
+
+If L1 or L2 priors are used, then the penalty terms are calculated in arChi2
+and enter ar.chi2 and ar.chi2prior.
+In this case, the contribution of the priors is printed at the command line
+```
+#! matlab
+>> arChi2
+global chi^2 = 21.9374, 47 data points, 16 free parameters, 1 violation of 1 prior assumptions, ...
 ```
 
 ## Impact of the number of parameters ##
@@ -98,6 +113,18 @@ res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] 
 ```
 
 Since the fiterrors_correction enters each data residual in the same way, the fit does not depend on the number of fitted parameters. This situation can slightly change, if errors are fitted and/or priors and/or steady state constraints are used.
+
+
+## Impact of error parameters ##
+
+1. ar.config.fiterrors = 0
+In this case, 
+1. 1. the Bessel correction is switched off in arChi2 by setting ar.config.fiterrors_correction = 1 and
+1. 2. the error residuals ar.model.data.reserr are ignored for fitting and for calculating ar.res.
+
+2. ar.config.fiterrors = 1
+The error residuals contribute to fitting. 
+If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
 
 
 ## Bessel correction ##
