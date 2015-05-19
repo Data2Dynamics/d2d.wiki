@@ -26,7 +26,7 @@ or output of
 #!matlab
 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
-or
+or if ple has been performed
 ```
 #!matlab
 feval(pleGlobals.merit_fkt)
