@@ -46,10 +46,10 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 
 ## Frequently asked questions
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
-* [How to set up steady state constraints ?](How to set up steady state constraints) 
-* [How to implement a bolus injection ?](How to implement a bolus injection) 
-* [How to implement washing and an injection ?](How to implement washing and bolus injection) 
-* [How to implement a moment ODE model ?](How to implement a moment ODE model) 
+* [How to set up steady state constraints?](How to set up steady state constraints) 
+* [How to implement a bolus injection?](How to implement a bolus injection) 
+* [How to implement washing and an injection?](How to implement washing and bolus injection) 
+* [How to implement a moment ODE model?](How to implement a moment ODE model) 
 * [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
 * [How to deal with integrator tolerances?](Integration tolerances and modification possibilities)
 
