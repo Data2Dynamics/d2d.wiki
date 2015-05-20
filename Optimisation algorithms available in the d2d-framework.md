@@ -1,8 +1,8 @@
 The default parameter estimation procedure of the d2d-framework uses a deterministic optimisation algorithm (LSQNONLIN) based on evaluated sensitivities, which are integrated together with the ODE system.
-This approach is justify in [1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0074335) to be the most efficient and reliable for typical problems in Systems Biology.
+This approach is justify in [ [1] ](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0074335) to be the most efficient and reliable for typical problems in Systems Biology.
 The initial parameters in a multi-start setup are taken from a Latin hypercube sampling.
 
-However, plenty of other optimisation algorithms which are described in [1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0074335) can be utilised, too.
+However, plenty of other optimisation algorithms which are described in [ [1] ](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0074335) can be utilised, too.
 These comprise stochastic methods, e.g. different realisations of particle swarm optimisation, evolutionary strategies and hill climbing strategies.
 They are accessible via
 ```
