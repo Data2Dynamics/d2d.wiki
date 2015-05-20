@@ -27,7 +27,7 @@ sum([ar.res,ar.constr].^2)
 or output of
 ```
 #!matlab
-2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
+arChi2
 ```
 or if ple has been performed
 ```
