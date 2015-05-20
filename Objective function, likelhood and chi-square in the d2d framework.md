@@ -8,7 +8,7 @@ At this page, the following aspects and their relationships are explained:
 * What's the impact of the number of parameters?
 * What's the impact of fitting error parameters?
 * Why is ``ar.chi2`` unequal to ``sum(ar.res.^2)``?
-* What's the bessel correction?
+* What's the Bessel correction?
 * Is it possible to assess whether the model is in agreement with the data?
 
 
