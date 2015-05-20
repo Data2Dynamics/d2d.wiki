@@ -12,6 +12,7 @@ arFitEvA2(optimizer_index)
 with the index ranging from one to thirteen for the different methods described in [EvA2 Optimization Framework](http://www.ra.cs.uni-tuebingen.de/publikationen/2010/Kron10EvA2Short.pdf).
 
 In addition, several deterministic optimisation procedures and functions, e.g. the MATLAB function fmincon or a self-written algorithm containing SR1 updates of the Hessian can be used and controlled via
+```
 #!matlab
 ar.config.optimizer = 1:7;
 ar.config.optim.***
