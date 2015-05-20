@@ -47,7 +47,7 @@ ar.chi2
 The objective function, also called merit function, is defined in arFit.m.
 The optimizer calls the merit-function which, in turn, calls arChi2 to update the model and the residuals.
 
-By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimize sum(res.^2) where 
+By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimizes sum(res.^2) where 
 ```
 #!matlab
 res = [ar.res ar.constr] .
@@ -79,7 +79,7 @@ ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==
 * **ar.chi2prior** is the sum of penalties originating from priors for parameters. 
 For Gaussian priors, the penalties have to following form: 
 ```
-(ar.mean(jp)-ar.p(jp))./ar.std(jp)".
+(ar.mean(jp)-ar.p(jp))./ar.std(jp).
 ```
 * **ar.chi2constr** is a penalty which is used when steady state constraints are introduced for dx/dt at the first time point. Qualitatively, such constraints are penalized by 
 ```
@@ -92,7 +92,7 @@ ar.chi2fit = ar.chi2+ar.chi2err.
 ```
 The output written by arChi2.m at the command line is 
 ```
--2 log(L) = 2\*ar.ndata\*log(sqrt(2\*pi)) + ar.chi2fit
+-2 log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
 and looks the following:
 ```
@@ -145,7 +145,7 @@ It is calculated in the following manner:
 pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
 the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
 
-pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn defined in arPLEInit.m as @arPLEMerit. In arPLEMerit, the following formulas are used:
+pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn is defined in arPLEInit.m as @arPLEMerit. In arPLEMerit, the following formulas are used:
 ```
 #!matlabT
 if(ar.config.fiterrors == 1)
@@ -170,10 +170,10 @@ global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1
 ```
 
 ## Impact of the number of parameters ##
-In this context, the number of parameters corresponds to the number of fitted parameters and therefore depend on ar.qFit.
+In this context, the number of parameters corresponds to the number of fitted parameters and therefore depends on ar.qFit.
 
 If the Bessel correction is active, the outcome of arChi2 depends on the number of parameters
-because the residuals of the data depends on the fiterrors_correction (arSimuCalc.c):
+because the residuals of the data depend on the fiterrors_correction (arSimuCalc.c):
 ```
 #!
 res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
@@ -187,12 +187,14 @@ Since the fiterrors_correction enters each data residual in the same way, the fi
 
 1. ar.config.fiterrors = 0
 In this case, 
+
 * the Bessel correction is switched off in arChi2 by setting ar.config.fiterrors_correction = 1 and
 * the error residuals ar.model.data.reserr are ignored for fitting and for calculating ar.res.
 
 2. ar.config.fiterrors = 1
-a. The error residuals contribute to fitting. 
-b. If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
+
+* The error residuals contribute to fitting. 
+* If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
 
 
 ## Bessel correction ##
@@ -224,7 +226,7 @@ res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] 
 ```
 
 ## Interpretation and assessing the model ##
-If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedom, i.e. ar.chi2fit should be similar as ar.ndata - sum(ar.qFit==1).
+If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedom, i.e. ar.chi2fit should be similar to ar.ndata - sum(ar.qFit==1).
 The corresponding statistical test is the frequently applied goodness-of-fit test which is implemented in d2d in as arChi2Test.
 
 Please note, that the goodness-of-fit test strongly depends on correct measurement errors. It primarily assesses whether the errors fit and is therefore not recommended to assess whether the dynamics of the model fit the data. 
