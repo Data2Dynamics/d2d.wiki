@@ -7,7 +7,7 @@ At this page, the following aspects and their relationships are explained:
 * How are priors considered?
 * What's the impact of the number of parameters?
 * What's the impact of fitting error parameters?
-* Why is ar.chi2 unequal to sum(ar.res.^2)?
+* Why is ``ar.chi2`` unequal to ``sum(ar.res.^2)``?
 * What's the bessel correction?
 * Is it possible to assess whether the model is in agreement with the data?
 
