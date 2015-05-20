@@ -53,9 +53,13 @@ By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals 
 res = [ar.res ar.constr] .
 ```
 
-In d2d, the residual vector of the whole model (``ar.res``) consists of the union of all residuals of the individual data sets ar.model.data.res. When error model parameters are fitted, the union of ar.model.data.reserr is also added. 
-If steady-state constraints are used, ar.constr contains their contribution to ``res``.
-The objective function can be calculated by hand via 
+In d2d, the residual vector of the whole model (``ar.res``) consists of 
+1. the union of all residuals of the individual data sets ar.model.data.res
+2. and the residuals originating from penalties of for the individual parameters.
+3. When error model parameters are fitted, the union of ar.model.data.reserr is also added. 
+
+If steady-state constraints are used, ar.constr is added to ``ar.res`` for optimization.
+The comprehensive objective function can be calculated by hand via 
 ```
 #!matlab
 sum([ar.res,ar.constr].^2).
