@@ -171,6 +171,7 @@ If there is no prior impact in the whole model, ``ar.chi2prior==0``.
 
 If L1 or L2 priors are used, then the penalty terms are calculated in ``arChi2``
 and enter ``ar.chi2prior``, ``ar.chi2`` and ``ar.chi2fit``.
+In addition ``ar.res`` is augmented in ``arChi2`` by additional entries for the penalties.
 
 If priors are used, the contribution of the priors is printed at the command line
 ```
