@@ -122,7 +122,7 @@ Therefore, when ar.config.fiterrors is altered, the minimum changes.
 ## Difference between residuals and chi2: res vs. chi2 ##
 In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ``ar.model.data.chi2err``.
 
-The magnitude of ``ar.model.data.reserr`` should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
+The magnitude of ``ar.model.data.reserr`` should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for ``2*log(ystd)``, an additive constant add_c=50 is added in arSimuCalc.c. 
 ```
 #!c
    double add_c = 50.0;
@@ -162,6 +162,7 @@ end
 ## Impact of priors ##
 arPrint indicates the type of prior in the last column.
 The following priors or respective penalties are available:
+
 * ``ar.type(jp)==0``: Parameters without priors. Such parameters only have lower and upper founds defined in ``ar.lb`` and ``ar.ub``.
 * ``ar.type(jp)==1``: Parameters with L2 penalty corresponding to a normally distributed prior.
 * ``ar.type(jp)==3``: Parameters with L1 penalty.
