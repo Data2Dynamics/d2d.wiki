@@ -47,14 +47,14 @@ ar.chi2
 The objective function, also called merit function, is defined in arFit.m.
 The optimizer calls the merit-function which, in turn, calls arChi2 to update the model and the residuals.
 
-By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimizes sum(res.^2) where 
+By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimizes ``sum(res.^2)`` where 
 ```
 #!matlab
 res = [ar.res ar.constr] .
 ```
 
 In d2d, the residual vector of the whole model (``ar.res``) consists of the union of all residuals of the individual data sets ar.model.data.res. When error model parameters are fitted, the union of ar.model.data.reserr is also added. 
-If steady-state constraints are used, ar.constr contains their contribution to res.
+If steady-state constraints are used, ar.constr contains their contribution to ``res``.
 The objective function can be calculated by hand via 
 ```
 #!matlab
@@ -62,30 +62,30 @@ sum([ar.res,ar.constr].^2).
 ```
 
 ## arChi2 ##
-@arChi2 is the major function for assessing the mismatch between model and data. 
+``arChi2`` is the major function for assessing the mismatch between model and data. 
 
-arChi2 calls arSimu and therefore integrates the ODE and updates the model predictions based on the current parameters in ar.p.
+``arChi2`` calls ``arSimu`` and therefore integrates the ODE and updates the model predictions based on the current parameters in ``ar.p``.
 
 The following variables are calculated for assessing the goodness-of-fit:
 
-* **ar.ndata**, i.e. the number of data points used for fitting
-* **ar.config.fiterrors_correction** which is the Bessel correction given by 
+* ``ar.ndata``, i.e. the number of data points used for fitting
+* ``ar.config.fiterrors_correction`` which is the Bessel correction given by 
 ```
 #!matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
 ```
-* **ar.chi2** contains the contribution of data and prior. It is the sum of ar.model(m).data(d).chi2 for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
-* **ar.chi2err** is the sum of all ar.model(m).data(d).chi2err from all parameter dependent measurement errors, if used for fitting according to ar.model.data.qFit.
-* **ar.chi2prior** is the sum of penalties originating from priors for parameters. 
+* ``ar.chi2`` contains the contribution of data and prior. It is the sum of ``ar.model(m).data(d).chi2`` for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
+* ``ar.chi2err`` is the sum of all ``ar.model(m).data(d).chi2err`` from all parameter dependent measurement errors, if used for fitting according to ``ar.model.data.qFit``.
+* ``ar.chi2prior`` is the sum of penalties originating from priors for parameters. 
 For Gaussian priors, the penalties have to following form: 
 ```
 (ar.mean(jp)-ar.p(jp))./ar.std(jp).
 ```
-* **ar.chi2constr** is a penalty which is used when steady state constraints are introduced for dx/dt at the first time point. Qualitatively, such constraints are penalized by 
+* ``ar.chi2constr`` is a penalty which is used when steady state constraints are introduced for dx/dt at the first time point. Qualitatively, such constraints are penalized by 
 ```
 (dxdt ./ x) ./ ar.model(m).condition(c).stdSteadyState.
 ```
-* **ar.chi2fit** coincides with ar.chi2 if the error parameters are not fitted. 
+* ``ar.chi2fit`` coincides with ar.chi2 if the error parameters are not fitted. 
 Otherwise it is 
 ```
 ar.chi2fit = ar.chi2+ar.chi2err.
@@ -101,7 +101,7 @@ and looks the following:
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
 ```
 
-Negative values for -2\*log(L) only occur if error parameters are fitted, i.e. if ar.config.fiterrors=1. The standard chi-square is obtained by 
+Negative values for -2\*log(L) only occur if error parameters are fitted, i.e. if ``ar.config.fiterrors==1``. The standard chi-square is obtained by 
 
 ```
 #!matlab
@@ -116,9 +116,9 @@ Note that the estimated parameters in general depend on the fitted errors.
 Therefore, when ar.config.fiterrors is altered, the minimum changes.
 
 ## Difference between residuals and chi2: res vs. chi2 ##
-In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ar.model.data.chi2err.
+In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ``ar.model.data.chi2err``.
 
-The magnitude of ar.model.data.reserr should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
+The magnitude of ``ar.model.data.reserr`` should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for 2*log(ystd), an additive constant add_c=50 is added in arSimuCalc.c. 
 ```
 #!c
    double add_c = 50.0;
@@ -133,19 +133,19 @@ The magnitude of ar.model.data.reserr should be proportional to the square root 
    reserr[it + (iy*nt)] = sqrt(reserr[it + (iy*nt)]);
    chi2err[iy] += pow(reserr[it + (iy*nt)], 2) - add_c;
 ```
-The constant add_c does not change the optimum, but the order of magnitude of the residuals and merit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ar.chi2\* are not comparable to ar.res when error parameters are fitted.
+The constant ``add_c`` does not change the optimum, but the order of magnitude of the residuals and merit-function. The additive constant does not enter ar.model.data.chi2err. This is the reason why the output fval of the optimizer as well as ar.chi2fit and all other fields ``ar.chi2\*`` are not comparable to ``ar.res`` when error parameters are fitted.
 
  
 ## Vertical axis of likelihood profiles ##
-The vertical axis of the likelihood profiles is given by pleGlobals.chi2s
+The vertical axis of the likelihood profiles is given by ``pleGlobals.chi2s``
 and contains the contribution of data and priors to the objective function. 
 
 It is calculated in the following manner:
 
-pleGlobals.chi2s is obtained by evaluating all parameter vectors obtained by
-the profile likelihood calculation and coincides with pleGlobals.chi2 for a single parameter vector.
+``pleGlobals.chi2s`` is obtained by evaluating all parameter vectors obtained by
+the profile likelihood calculation and coincides with ``pleGlobals.chi2`` for a single parameter vector.
 
-pleGlobals.chi2 is calculated by evaluating pleGlobal.merit_fkt which in turn is defined in arPLEInit.m as @arPLEMerit. In arPLEMerit, the following formulas are used:
+``pleGlobals.chi2`` is calculated by evaluating ``pleGlobal.merit_fkt`` which in turn is defined in arPLEInit.m as ``arPLEMerit``. In ``arPLEMerit``, the following formulas are used:
 ```
 #!matlabT
 if(ar.config.fiterrors == 1)
@@ -157,12 +157,17 @@ end
 
 ## Impact of priors ##
 arPrint indicates the type of prior in the last column.
-Parameters without priors have ar.type(jp)==0.
-If there is no prior impact in the whole model, ar.chi2prior==0. 
+The following priors or respective penalties are available:
+* ``ar.type(jp)==0``: Parameters without priors. Such parameters only have lower and upper founds defined in ``ar.lb`` and ``ar.ub``.
+* ``ar.type(jp)==1``: Parameters with L2 penalty corresponding to a normally distributed prior.
+* ``ar.type(jp)==3``: Parameters with L1 penalty.
 
-If L1 or L2 priors are used, then the penalty terms are calculated in arChi2
-and enter ar.chi2prior, ar.chi2 and ar.chi2fit.
-In this case, the contribution of the priors is printed at the command line
+If there is no prior impact in the whole model, ``ar.chi2prior==0``. 
+
+If L1 or L2 priors are used, then the penalty terms are calculated in ``arChi2``
+and enter ``ar.chi2prior``, ``ar.chi2`` and ``ar.chi2fit``.
+
+If priors are used, the contribution of the priors is printed at the command line
 ```
 #!matlab
 >> arChi2
@@ -170,9 +175,9 @@ global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1
 ```
 
 ## Impact of the number of parameters ##
-In this context, the number of parameters corresponds to the number of fitted parameters and therefore depends on ar.qFit.
+In this context, the number of parameters corresponds to the number of fitted parameters and therefore depends on ``ar.qFit``.
 
-If the Bessel correction is active, the outcome of arChi2 depends on the number of parameters
+If the Bessel correction is active, the outcome of ``arChi2`` depends on the number of parameters
 because the residuals of the data depend on the fiterrors_correction (arSimuCalc.c):
 ```
 #!
@@ -185,16 +190,16 @@ Since the fiterrors_correction enters each data residual in the same way, the fi
 
 ## Impact of error parameters ##
 
-1. ar.config.fiterrors = 0
+1. ``ar.config.fiterrors = 0``
 In this case, 
 
-* the Bessel correction is switched off in arChi2 by setting ar.config.fiterrors_correction = 1 and
+* the Bessel correction is switched off in ``arChi2`` by setting ``ar.config.fiterrors_correction = 1`` and
 * the error residuals ar.model.data.reserr are ignored for fitting and for calculating ar.res.
 
-2. ar.config.fiterrors = 1
+2. ``ar.config.fiterrors = 1``
 
 * The error residuals contribute to fitting. 
-* If ar.config.useFitErrorCorrection==1, the Bessel correction is performed.
+* If ``ar.config.useFitErrorCorrection==1``, the Bessel correction is performed.
 
 
 ## Bessel correction ##
@@ -226,7 +231,7 @@ res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] 
 ```
 
 ## Interpretation and assessing the model ##
-If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedom, i.e. ar.chi2fit should be similar to ar.ndata - sum(ar.qFit==1).
+If measurement errors are known, then the chi-square goodness of fit statistic should be in the same order of magnitude as the degrees of freedom, i.e. ``ar.chi2fit`` should be similar to ar.ndata - sum(ar.qFit==1).
 The corresponding statistical test is the frequently applied goodness-of-fit test which is implemented in d2d in as arChi2Test.
 
 Please note, that the goodness-of-fit test strongly depends on correct measurement errors. It primarily assesses whether the errors fit and is therefore not recommended to assess whether the dynamics of the model fit the data. 
@@ -234,3 +239,5 @@ Please note, that the goodness-of-fit test strongly depends on correct measureme
 Estimating error model parameters as a first step and then applying the goodness-of-fit test is not valid.
 
 A more reliable procedure for comparing several models is given by the likelihood ratio test. This method is also applicable if error parameters are fitted. Since applicability and interpretation of likelihood ratio tests is a complex topic, we refer to the scientific literature at this point.
+
+``arPlotResiduals`` can be used to assess the distribution of the residuals by a QQ-plot or by their auto-correlation.
