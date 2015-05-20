@@ -46,6 +46,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 
 ## Frequently asked questions
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
+* [Optimisation algorithms available in the d2d-framework](Optimisation algorithms available in the d2d-framework)
 * [How to set up steady state constraints?](How to set up steady state constraints) 
 * [How to implement a bolus injection?](How to implement a bolus injection) 
 * [How to implement washing and an injection?](How to implement washing and bolus injection) 
