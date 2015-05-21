@@ -47,7 +47,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 ## Frequently asked questions
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
 * [What are the most important fields of the global variable ``ar``?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
-* [What are the most important functions?](What are the most important functions?)
+* [What are the most important functions?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
 * [Optimisation algorithms available in the d2d-framework](Optimisation algorithms available in the d2d-framework)
 * [How to set up steady state constraints?](How to set up steady state constraints) 
 * [How to implement a bolus injection?](How to implement a bolus injection) 
