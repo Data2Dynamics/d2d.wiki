@@ -49,13 +49,13 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [What are the most important functions?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
 * [Optimisation algorithms available in the d2d-framework](Optimisation algorithms available in the d2d-framework)
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
-* [How to set up priors?](https://bitbucket.org/d2d-development/d2d-software* [How to set up steady state constraints?](How to set up steady state constraints) 
+* [How to set up priors?](https://bitbucket.org/d2d-development/d2d-software/wiki/Priors%20in%20the%20d2d%20framework)
+* [How to set up steady state constraints?](How to set up steady state constraints) 
 * [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
 * [How to deal with integrator tolerances?](Integration tolerances and modification possibilities)
 * [How to implement a bolus injection?](How to implement a bolus injection) 
 * [How to implement washing and an injection?](How to implement washing and bolus injection) 
 * [How to implement a moment ODE model?](How to implement a moment ODE model) 
-/wiki/Priors%20in%20the%20d2d%20framework)
 
 ## Copyright notice
 Copyright © 2013 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright)
