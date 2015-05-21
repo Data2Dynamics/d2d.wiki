@@ -54,7 +54,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
 * [How to deal with integrator tolerances?](Integration tolerances and modification possibilities)
 * [How to set up priors?](https://bitbucket.org/d2d-development/d2d-software/wiki/Priors%20in%20the%20d2d%20framework)
-* [What are the most important fields of the global variable ``ar``?](What are the most important fields of the global variable ar?)
+* [What are the most important fields of the global variable ``ar``?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
 
 ## Copyright notice
 Copyright © 2013 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright)
