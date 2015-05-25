@@ -7,4 +7,5 @@ Architecture of the code and the most important commands of the D2D framework. A
 # Profile Likelihood Estimations #
 
 ![D2D_CodeArchitecturePLE.png](https://bitbucket.org/repo/p9RB59/images/1923882882-D2D_CodeArchitecturePLE.png)
+
 An important feature of the D2D framework is the ability of Profile Likelihood Estimations (PLE). An existing ``ar`` struct (see above) can be used to initialise the ``pleGlobals``. Results of ``ple`` can be loaded, saved, plotted and reported separately with respective commands.
