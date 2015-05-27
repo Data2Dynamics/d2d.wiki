@@ -119,7 +119,7 @@ global chi^2 = 33.0002, 46 data points, 16 free parameters, first order optimali
 Note that the estimated parameters in general depend on the fitted errors. 
 Therefore, when ar.config.fiterrors is altered, the minimum changes.
 
-## Difference between residuals and chi2: res vs. chi2 ##
+## Difference between residuals and chi2: ``res`` vs. ``chi2`` ##
 In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ``ar.model.data.chi2err``.
 
 The magnitude of ``ar.model.data.reserr`` should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for ``2*log(ystd)``, an additive constant add_c=50 is added in arSimuCalc.c. 
