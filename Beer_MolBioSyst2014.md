@@ -4,6 +4,6 @@
 
 **Folder:** `/Examples/Beer_MolBiosyst2014`. 
 
-**Facts:** The model contains 48 data points, 9 free parameters and 1 experimental conditions.
+**Facts:** The model contains 27132 data points, 72 free parameters and 19 experimental conditions.
 
 ![Alt text](https://bitbucket.org/repo/p9RB59/images/4286943494-Boehm_JProteomeRes2014.png "Beer et al., Molecular BioSystems 2014")
