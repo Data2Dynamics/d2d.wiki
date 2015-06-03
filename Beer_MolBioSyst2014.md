@@ -6,5 +6,4 @@
 
 **Facts:** The model contains 27132 data points, 72 free parameters and 19 experimental conditions.
 
-![Alt text](https://bitbucket.org/repo/p9RB59/images/736526974-Beer_MolBiosyst2014.png "Beer et al., Molecular BioSystems 2014")
-
+![An exemplary data set of synT1 is shown](https://bitbucket.org/repo/p9RB59/images/385128124-Beer_MolBiosyst2014.png "Beer et al., Molecular BioSystems 2014")
