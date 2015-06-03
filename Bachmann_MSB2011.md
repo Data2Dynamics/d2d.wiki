@@ -7,5 +7,6 @@
 **Facts:** The model contains 542 data points, 113 free parameters and 24 experimental conditions.
 
 ![Alt text](figures/bachmann_MSB2011.png "Bachmann et al., Molecular Systems Biology 2011")
+
 **Figure:** Shows only parts of the data.
 
