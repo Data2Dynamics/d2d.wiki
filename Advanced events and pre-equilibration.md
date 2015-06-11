@@ -115,6 +115,10 @@ To select a specific condition when the reference dataset contains multiple cond
 
 By default, all values of a steady state equilibration are copied into the destination initial condition. In some cases, this is undesirable. If you wish to omit states; supply a cell array of state names that are to be omitted from the equilibration. Note however, that this can lead to the system initially not being in equilibrium in the target condition.
  
+** Important note on number of initial condition parameters **
+
+If you have conserved moieties in your system, that is, conserved pools of species whose total does not vary; only one initial condition parameter for each closed pool suffices. This initial will represent the total of the conserved moieties. For unconserved species, all initials can be set to zero as they will be equilibrated to their respective values. This results in a reduction of the number of parameters in the system.
+
 **I made a mistake/Added an event I didn't want/how do I get my old model back?**
 
 Simply invoke `arClearEvents`. This should remove all events and equilibration steps. If you completely want to shut the event system down, because you think you may be encountering a bug or some other problem, set `ar.config.useEvents` to `0`. Please don't forget to report the bug to us too.
