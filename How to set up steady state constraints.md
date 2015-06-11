@@ -1,5 +1,5 @@
 ## Preface ##
-Often, the dynamics of the model should be in a steady state at the beginning of a simulation. This reflects the biological situation of cells being in a resting (i.e. unstimulated) state. D2D offers three approaches to deal with steady states; both of which have their own advantages and drawbacks:
+Often, the dynamics of the model should be in a steady state at the beginning of a simulation. This reflects the biological situation of cells being in a resting (i.e. unstimulated) state. D2D offers three approaches to deal with steady states; each of which have their own advantages and drawbacks:
 
 **Analytical steady states**: Analytical steady states via parameter transformations in the CONDITIONS field
 
