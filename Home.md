@@ -3,6 +3,7 @@
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
 **Cite:** 
+
 * Raue A., et al. [Data2Dynamics: a modeling environment tailored to parameter estimation in dynamical systems.](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btv405?ijkey=YPsnNzFC4CIzy5g&keytype=ref)  Bioinformatics (2015) doi: 10.1093/bioinformatics/btv405 .
 
 * Raue A., et al. [Lessons Learned from Quantitative Dynamical Modeling in Systems Biology.](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0074335) PLOS ONE, 8(9), e74335, 2013.
