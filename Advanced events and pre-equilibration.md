@@ -36,6 +36,15 @@ If we now simulate the system, we can see the effect of our events:
 
 ![adv_events1.png](https://bitbucket.org/repo/p9RB59/images/777607324-adv_events1.png)
 
+## Caution: Conditions versus data sets ##
+In D2D, a condition is defined as a model in combination with a specific set of parameter transformations and initial condition. One condition typically results in one simulation. Quite often, one data set gives rise to several conditions (e.g. dose response data). Conversely however, conditions may be shared among multiple data sets. This saves simulation time when many datasets make use of the same conditions. However, if one wishes to set an event for one specific dataset and not the other; but the two share conditions, then this is a problem. When this happens, it is important to invoke ``arSplitDataConditions`` with the appropriate parameters, **before** assigning events. ``arSplitConditions`` splits the conditions corresponding to a list of data indices; such that these datasets get their own unique conditions. These data indices can be found by issuing the command ``arFindData`` with a string that (partially) matches the dataset's filename.
+
+```
+arSplitDataConditions( (ar), model, dataIDs, verbose )
+```
+
+Note that ``arSplitConditions`` **cannot** be undone without recompilation of the model.
+
 ## Steady States ##
 
 One thing we notice is that the system is not in steady state prior to the events. Let's, for demonstration purposes, assume that we wish to ensure that the system is in steady state prior to the event. One approach would be to algebraically encode the steady state in the model definition files by means of parameter transformations. When possible, this is the preferred approach, since it automatically takes into the account the steady state without any simulation requirements. However, in some practical cases, the steady state equations may be too complex to determine beforehand. In such cases, pre-simulation provides an answer. Again; there are two ways of dealing with this. If the system equilibrates quickly, and all feasible parameter values correspond to short equilibration times, one can simply start the simulation at negative time. This would give the system some time to equilibrate before the first input is applied. However, when the parameters are largely unknown, this is often not an option, since the equilibration time might depend strongly on the parameters we wish to infer. In such cases, the event-based equilibration system provides a solution.
