@@ -1,4 +1,4 @@
-Here, a basic introduction to the integration-based computation of prediction bands on the model dynamics will be given. The example in `/Examples/ABC_toyModel` was added in the revision of 07/22/2015.
+Here, a basic introduction to the integration-based computation of prediction bands (PBs) on the model dynamics will be given. The example in `/Examples/ABC_toyModel` was added in the revision of 07/22/2015.
 
 The integration framework is located in the folder `/PPL`.
 It allows to compute prediction bands on the whole time-course of model dynamics of the model components (internal states) as well as for the observations. In addition, new observations like ratios or sums of the internal states or observations can be added to the model and their prediction band can be calculated.
