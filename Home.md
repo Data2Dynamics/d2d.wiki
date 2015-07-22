@@ -49,6 +49,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [Setting up models](Setting up models)
 * [First steps](First steps)
 * [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
+* [Computation of integration-based prediction bands](Computation of integration-based prediction bands)
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
