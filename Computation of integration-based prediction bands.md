@@ -44,4 +44,5 @@ arPlot2
 ```
 
 The plot then shows the data points as dots, the best fit as solid line and the PBs as shaded area, together with the thresholds of the confidence intervals calculated via validation profile likelihood for the stated time points:
-![ABC.pdf](https://bitbucket.org/repo/p9RB59/images/777607324-adv_events1.png)
+
+![ABC.png](https://bitbucket.org/repo/p9RB59/images/4073693051-ABC.png)
