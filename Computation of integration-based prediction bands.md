@@ -46,3 +46,5 @@ arPlot2
 The plot then shows the data points as dots, the best fit as solid line and the PBs as shaded area, together with the thresholds of the confidence intervals calculated via validation profile likelihood for the stated time points:
 
 ![ABC.png](https://bitbucket.org/repo/p9RB59/images/4073693051-ABC.png)
+
+Prediction bands in a Systems Biology application can be computed by commenting out the last line in the Setup.m file within the Swameye example at `/Examples/PPL`, or including an appropriate line in the other examples of the D2D framework.
