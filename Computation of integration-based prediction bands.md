@@ -35,3 +35,13 @@ The doPPL statement in the Setup.m of the ABC toy example is given by
 doPPL(1,1,1:3,linspace(0,100,11),0,1,0.25);
 ```
 where the initial correction factor and the integrator step size (0.25) is added.
+
+As the normal arPlot2-function plots the data points, best fit and the corresponding (estimated) error of the data points, the plotting of PBs has to be stated in the config struct:
+
+```
+ar.config.ploterrors = -1;
+arPlot2
+```
+
+The plot then shows the data points as dots, the best fit as solid line and the PBs as shaded area, together with the thresholds of the confidence intervals calculated via validation profile likelihood for the stated time points:
+![ABC.pdf](https://bitbucket.org/repo/p9RB59/images/777607324-adv_events1.png)
