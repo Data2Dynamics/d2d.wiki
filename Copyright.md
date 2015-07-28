@@ -31,6 +31,18 @@ Additional BSD Notice:
 2. Neither the United States Government nor the University of California nor any of their employees, makes any warranty, express or implied, or assumes any liability or responsibility for the accuracy, completeness, or usefulness of any information, apparatus, product, or process disclosed, or represents that its use would not infringe privately-owned rights.
 3. Also, reference herein to any specific commercial products, process, or services by trade name, trademark, manufacturer or otherwise does not necessarily constitute or imply its endorsement, recommendation, or favoring by the United States Government or the University of California. The views and opinions of authors expressed herein do not necessarily state or reflect those of the United States Government or the University of California, and shall not be used for advertising or product endorsement purposes.
 
+## SuiteSparse, a suite of sparse matrix algorithms (especially the KLU sparse solver)
+
+** Source: ** http://www.suitesparse.com
+
+KLU, Copyright (C) 2004-2013, University of Florida
+by Timothy A. Davis and Ekanathan Palamadai.
+
+KLU is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
 ## pthreads-win32 - a POSIX threads library for Microsoft Windows
 
 **Source:** http://sources.redhat.com/pthreads-win32
