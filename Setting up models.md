@@ -143,13 +143,18 @@ The smoothness parameter controls the smoothness of the step. For large values, 
 
 * `"bolus(t, amount, time_point, duration)"` giving a bolus injection at value `time point` of the independent variable `t`. This corresponds to a Gaussian curve with area `amount` and standard deviation `duration`.
 
-**Cubic splines** with 3, 4 or 5 knots can be defined by:
+**Cubic splines** with 3, 4, 5 or 10 knots can be defined by:
 
 * `"spline3(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, q_initial_slope_constraint, initial_slope)"`
 * `"spline4(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, q_initial_slope_constraint, initial_slope)"`
 * `"spline5(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5, q_initial_slope_constraint, initial_slope)"`
+* `"spline10(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5, t_knot6, p_knot6, t_knot7, p_knot7, t_knot8, p_knot8, t_knot9, p_knot9, t_knot10, p_knot10,  q_initial_slope_constraint, initial_slope)"`
 
 Here, `t` denotes the independent variable, `t_knot1-5` indicate the locations of the spline knots (these should be fixed to a numeric value), `p_knot1-5` denote the spline parameters (these can either be fixed or left as free parameters to be estimated) and `q_initial_slope_constraint` is a flag (`0` = no, `1` = yes) that indicates if the slope of the spline at the first knot is to be constained to the value given in `initial_slope` (both values should be fixed to a numeric value). The spline parameter p_knot is defined as  the value u(t_knot) of the spline at t_knot. If the spline should be constrained to positive values use the functions `spline_pos3`, `spline_pos4` and `spline_pos5` the same way as described above. An example using splines is given in `Examples/Swameye_PNAS2003`.
+
+**Monotonic splines** with 3, 4, 5 or 10 knots can be defined by:
+Monotonic splines can also be used. These are splines which are monotonic between knots. Their syntax is similar to that of the regular splines. For an example comparing the spline types see `Examples/MonotoneSpline".
+* `"spline3(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3)"`
 
 **Custom input function** can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
 
