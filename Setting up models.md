@@ -87,7 +87,7 @@ The concentration dynamics of the model, in particular the transport reactions, 
 
 * The 1st argument specifies the unique identifiers (here `cyt` and `nuc`) that can be used in the mathematical expressions later. 
 * The 2nd-4th argument specify the unit types (here `V` = volume), the units itself (here `"pl"`), and labels used for plots (here `"vol."`). 
-* The 5th argument specifies the numerical size of the compartments. Omitting the 5th argument will expose a parameter called `vol_#` where # is the compartment name. This parameter can also be estimated or specified in a condition. Please note that by default, the parameter is set to constant. You can change it to estimated using ``arSetPars``.
+* The 5th argument specifies the numerical size of the compartments. Omitting the 5th argument will expose a parameter called `vol_#` where # is the compartment name. This parameter can also be estimated or specified in a condition. Note that by default, the parameter is set to constant. If you wish to estimate it, change it to fitted using ``arSetPars``.
 
 If no compartments are required, the section should be left empty.
 
