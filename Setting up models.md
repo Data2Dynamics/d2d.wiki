@@ -89,7 +89,7 @@ The concentration dynamics of the model, in particular the transport reactions, 
 * The 2nd-4th argument specify the unit types (here `V` = volume), the units itself (here `"pl"`), and labels used for plots (here `"vol."`). 
 * The 5th argument specifies the numerical size of the compartments. Omitting the 5th argument will expose a parameter called `vol_#` where # is the compartment name. This parameter can then be estimated or specified in a condition. Note that by default, the parameter is set to constant. If you wish to estimate it, change it to fitted using ``arSetPars``.
 
-If no compartments are required, the section should be left empty.
+If no compartments are required, this section should be left empty. Note that in D2D, rates are always specified relatively to the origin of the species. If an in- and out rate of a compartment should be equal and is estimated using a single parameter (e.g. to model passive diffusion), it is important to correct the kinetic rates by the appropriate volumes.
 
 ## 1.4 Defining the dynamic STATES of the model
 This section describes the dynamic variables / states that evolve over time as will be specified in the REACTIONS / ODES section later.
