@@ -86,7 +86,7 @@ nuc             V   "pl"      "vol."        0.275
 The concentration dynamics of the model, in particular the transport reactions, are solved with respect to the size of the compartments.
 
 * The 1st argument specifies the unique identifiers (here `cyt` and `nuc`) that can be used in the mathematical expressions later. 
-* The 2nd-4th argument specify the unit types (here `V` = volume), the units itself (here `"pl"`), and labels used for plots (here `"vol."`). 
+* The 2nd-4th argument specify the unit types (here `V` = volume), the units itself (here `"pl"`), and labels used for plots (here `"vol."`). These labels do not affect the calculations.
 * The 5th argument specifies the numerical size of the compartments. Omitting the 5th argument will expose a parameter called `vol_#` where # is the compartment name. This parameter can then be estimated or specified in a condition. Note that by default, the parameter is set to constant. If you wish to estimate it, change it to fitted using ``arSetPars``.
 
 If no compartments are required, this section should be left empty. Note that in D2D, rates are always specified relative to the origin of the species. If an in- and out rate of a compartment should be equal and is estimated using a single parameter (e.g. to model passive diffusion), it is important to correct the kinetic rates by the appropriate volumes.
@@ -103,7 +103,7 @@ npSTAT5         C   "nM"      "conc."       nuc 1 "nuclear phospho STAT5" 1
 ...
 ```
 * The 1st argument specifies the unique identifiers (here `STAT5`, `pSTAT5` and `npSTAT5`) that can be used in the mathematical expressions (reactions / ODE system) later. Initial conditions for each dynamic variable will be generated as free parameters using the prefix `init_`.
-* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). 
+* The 2nd-4th argument specify the unit types (here `C` = concentration), the unit itself (here `"nM"`), and a plain text used for plots (here `"conc."`). These labels do not affect the calculations.
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes), default is yes.
 * The 7th argument a clear text label for plotting.
