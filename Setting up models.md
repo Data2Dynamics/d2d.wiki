@@ -43,6 +43,9 @@ OBSERVABLES
 ERRORS
 ...
 
+SUBSTITUTIONS (optional)
+...
+
 CONDITIONS
 ...
 ```
@@ -249,7 +252,20 @@ To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiter
 
 For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
 
-## 1.10 CONDITIONS section
+## 1.10 SUBSTITUTION section
+In this section identifiers can be specified which can subsequently be used in model conditions. They will be iteratively substituted in the expressions in the CONDITIONS sections.
+
+```
+#!matlab
+SUBSTITUTIONS
+mySteadyState    "kpro/myDegradation"
+myDegradation    "2*kdeg"
+...
+```
+* The 1st argument specifies a unique identifier, which may not have the same name as any model parameter
+* The 2nd argument specifies a mathematical expression that will replace located instances of the identifier. Note that these will be evaluated repeatedly until there are no further substitutions. Hence, in this example `mySteadyState` will equate to `0.5 * kpro / kdeg`. Cyclic substitutions are *not* allowed.
+
+## 1.11 CONDITIONS section
 In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
 ```
 #!matlab
@@ -262,7 +278,7 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 * The 1st argument specifies a target parameter that occurred in the model definition above.
 * The 2nd argument specifies a mathematical expression that will replace the target parameter in the model (here `"koff/kon"`, `"0"` and `"STAT5ActJAK2/init_EpoRJAK2"`). This can be any mathematical expression of composed of new and old parameters. Take care not to implement recursive conditions. All replacements are executed once and sequentially, so order matters.
 
-## 1.11 PARAMETERS section
+## 1.12 PARAMETERS section
 In this optional section the default settings for parameter can be specified. Please note that the intension of this section is to save final parameter values for documentation purpose. During work in progress parameter values should be manipulate "soft" in the MATLAB workspace variables.
 
 # 2. Data Definition File #
@@ -283,6 +299,9 @@ OBSERVABLES
 ...
 
 ERRORS
+...
+
+SUBSTITUTIONS (optional)
 ...
 
 CONDITIONS
@@ -316,8 +335,11 @@ SAv             "1 + 0.1*t"
 ## 2.3 OBSERVABLES and ERRORS sections
 At this point of the model definition files one can specify observables and their corresponding error model that override the default specifications from the model definition file (see Sections 1.8 and 1.9). 
 
-## 2.4 Defining the CONDITIONS for the specific experiment
-Like in the model definition file, see 1.10 for detailed explanation, experiment specific conditions can be specified.
+## 2.4 Defining the SUBSTITUTIONS for the specific experiment
+Like in the model definition file, see 1.10 for detailed explanation, experiment specific substitutions can be specified.
+
+## 2.5 Defining the CONDITIONS for the specific experiment
+Like in the model definition file, see 1.11 for detailed explanation, experiment specific conditions can be specified.
 ```
 #!matlab
 CONDITIONS
@@ -326,5 +348,5 @@ init_Epo_EpoR    "10"
 ```
 Please note that these "data" conditions are applied to the model after the "model" conditions have been applied.
 
-## 2.5 PARAMETERS section
-Like in the model definition file, see 1.11 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
+## 2.6 PARAMETERS section
+Like in the model definition file, see 1.12 for detailed explanation, the default settings for parameter can be specified also on the level of the data definition file, i.e. for the additional parameter that might be introduced there.
