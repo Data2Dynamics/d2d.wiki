@@ -252,6 +252,15 @@ To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiter
 
 For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`). 
 
+```
+#!matlab
+PARAMETERS
+#ar.pExternLabels   ar.pExtern    ar.qFitExtern    ar.qLog10Extern    ar.lbExtern    ar.ubExtern
+init_PX             0             1                0                  0              1000
+...
+```
+
+
 ## 1.10 SUBSTITUTIONS section
 In this section identifiers can be specified which can subsequently be used in model conditions. They will be iteratively substituted in the expressions in the CONDITIONS sections.
 
