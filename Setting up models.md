@@ -282,12 +282,6 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 In this optional section the default settings for parameter can be specified. Please note that the intension of this section is to save final parameter values for documentation purpose. During work in progress parameter values should be manipulate "soft" in the MATLAB workspace variables.
 
 Example:
-#!matlab
-PARAMETERS
-#ar.pExternLabels   ar.pExtern    ar.qFitExtern    ar.qLog10Extern    ar.lbExtern    ar.ubExtern
-init_PX	 	    0	          1	           0	              0	             1000
-...
-```
 
 
 
