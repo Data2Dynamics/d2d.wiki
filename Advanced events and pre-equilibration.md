@@ -1,4 +1,4 @@
-This chapter will serve as a basic introduction to the event system added in revision 3/26/2015. You can find the code for this introduction in `/examples/Advanced Events`.
+This chapter will serve as a basic introduction to the event system added in revision 3/26/2015. You can find the code for this introduction in `/examples/Advanced_Events`.
 
 The D2D framework allows incorporation of so-called events. Typically, events are characterized by a sudden change in a concentration, state or input. Depending on how the system is modeled, such events can induce sudden (near) discontinuities in the model simulations. Considering that the ODE solver uses automatic step size control, this can be problematic as the simulation may skip over aforementioned events. Rather than limiting the step size manually, it is better to specify such events. This signals the solver to only integrate up to the point of the event and then re-initialize the integrator to perform the remainder of the simulation.
 
