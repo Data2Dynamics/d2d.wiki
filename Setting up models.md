@@ -162,7 +162,7 @@ Here, `t` denotes the independent variable, `t_knot1-5` indicate the locations o
 * `"monospline5(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5)"`
 * `"monospline10(t, t_knot1, p_knot1, t_knot2, p_knot2, t_knot3, p_knot3, t_knot4, p_knot4, t_knot5, p_knot5, t_knot6, p_knot6, t_knot7, p_knot7, t_knot8, p_knot8, t_knot9, p_knot9, t_knot10, p_knot10)"`
 
-Monotonic are splines which are monotonic between knots. Their syntax is similar to that of the regular splines. For an example comparing the spline types see `Examples/MonotoneSpline`.
+Monotonic are splines which are monotonic between knots. Their syntax is similar to that of the regular splines. For an example comparing the spline types see `Examples/Splines`.
 
 **Custom input function** can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
 
