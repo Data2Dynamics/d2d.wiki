@@ -205,7 +205,7 @@ ODES
 where these mathematical expressions define the right-hand sides of the ODEs. Take care that there are as many ODEs as dynamic variables in the model.
 
 ## 1.7 Defining DERIVED variables
-In this section variable that are derived from the dynamic and input variables can be defined.
+In this section variable that are derived from the dynamic and input variables can be defined. Derived variables can be used in the OBSERVABLES and REACTIONS sections.
 
 ```
 #!matlab
