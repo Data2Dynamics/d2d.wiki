@@ -1,6 +1,6 @@
 # Examples with experimental data #
 
-* ***Becker_Science2010*** is an Epo receptor model in BaF3 cells. It provides a nice systemic interpretation of two feedbacks as improved input-output relationship of the pathway.
+* [***Becker_Science2010***](Becker_Science2010) is an Epo receptor model in BaF3 cells. It provides a nice systemic interpretation of two feedbacks as improved input-output relationship of the pathway.
 
 More details are provided in the following publication: 
 
