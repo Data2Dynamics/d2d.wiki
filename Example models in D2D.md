@@ -39,7 +39,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 # Benchmark Examples # 
 
-* The ***Dream6***
+* The ***Dream6*** example contains three models used in the DREAM6 parameter estimation challenge. *DREAM* stands for *Dialogue for Reverse Engineering Assessments and Methods* and aims assessment of state-of-the-art methodology in computational biology. In the DREAM6 challenge, a fixed model structure in combination with simulated data was provided to estimate the parameters of gene regulatory network models. The participants of the challenge were also demanded to select informative experimental setups (in terms of obsvables and pertubations like knockout, knockdown or over-expression). The challenge covered three models which were analyzed by the participants indpendently. The DREAM6 models are excellent benchmark models for assessing methodology for parameter estimation, uncertainty quantification, and experimental design.
 
 # Examples from Biomodels Database #
 
