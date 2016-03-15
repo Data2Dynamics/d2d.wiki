@@ -4,17 +4,19 @@
 
 More details are provided in the following publication: 
 
-Becker V, Schilling M, Bachmann J, Baumann U, Raue A, Maiwald T, Timmer J, Klingmüller U.
+[Becker V, Schilling M, Bachmann J, Baumann U, Raue A, Maiwald T, Timmer J, Klingmüller U.
 Covering a broad dynamic range: information processing at the erythropoietin receptor.
 Science. 2010 Jun 11;328(5984):1404-8. doi: 10.1126/science.1184913
+](http://science.sciencemag.org/content/328/5984/1404)
 
-* [IL-13 induced JAK2/STAT5 signaling model in MedB-1 cells](Raia_CancerResearch2011) - Raia et al., Cancer Research 2010
+* [Raia_CancerResearch2011](Raia_CancerResearch2011) is a model of the JAK2/STAT5 signalling after IL13 stimulation in two lymphoma-derived cell lines.  
 
 More details are provided in the following publication: 
 
-Raia V, Schilling M, Böhm M, Hahn B, Kowarsch A, Raue A, Sticht C, Bohl S, Saile M, Möller P, Gretz N, Timmer J, Theis F, Lehmann WD, Lichter P, Klingmüller U.
+[Raia V, Schilling M, Böhm M, Hahn B, Kowarsch A, Raue A, Sticht C, Bohl S, Saile M, Möller P, Gretz N, Timmer J, Theis F, Lehmann WD, Lichter P, Klingmüller U.
 Dynamic mathematical modeling of IL13-induced signaling in Hodgkin and primary mediastinal B-cell lymphoma allows prediction of therapeutic targets.
 Cancer Res. 2011 Feb 1;71(3):693-704. doi: 10.1158/0008-5472.CAN-10-2987. 
+](http://cancerres.aacrjournals.org/content/71/3/693.full)
 
 * [Epo induced JAK2/STAT5 signaling model in CFU-E cells](Bachmann_MSB2011) - Bachmann et al., Molecular Systems Biology 2011
 
