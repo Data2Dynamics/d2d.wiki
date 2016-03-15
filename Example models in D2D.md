@@ -37,6 +37,10 @@ Beer R, Herbst K, Ignatiadis N, Kats I, Adlung L, Meyer H, Niopek D, Christianse
 Creating functional engineered variants of the single-module non-ribosomal peptide synthetase IndC by T domain exchange.
 Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
+
+
+
+
 # Benchmark Examples # 
 
 * The ***Dream6*** example contains three models used in the DREAM6 parameter estimation challenge. *DREAM* stands for *Dialogue for Reverse Engineering Assessments and Methods* and aims assessment of state-of-the-art methodology in computational biology. In the DREAM6 challenge, fixed model structures in combination with simulated data were provided to estimate the parameters of gene regulatory network models. Besides parameter estimation, the participants of the challenge were also demanded to select informative experimental setups (in terms of obsvables and pertubations like knockout, knockdown or over-expression). The challenge covered three models which were analyzed by the participants indpendently. The DREAM6 models are excellent benchmark models for assessing methodology for parameter estimation, uncertainty quantification, and experimental design.
@@ -48,7 +52,18 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 * The ***Elowitz2000_Repressilator*** model [is described here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-07).
 
 
-* ***Fribourg2014_ImmuneResponseH1N1*** 
+* ***Fribourg2014_ImmuneResponseH1N1*** is a model of the interplay between the dentritic cell and two different influenza viruses. It is described in [more detail here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2015-05).
+
+* ***Huang1996_MapKinase*** is one of the first mathematical models of the *MAP-kinase signalling pathway* which one of the most important pathways in a large set of biological processes. [More details are provided here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-06).
+
+* ***Kholodenko1999_EGFRsignaling*** describes Epidermal Growth Factor Receptor signalling in the context of tumor cells. [More details are found here.](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-08)
+
+* ***Restif2007_VaccinationInvasion*** is a model for vaccination and the dynamics of immune evasion which is described in [more detail here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2015-02).
+
+* ******
+
+
+
 
 # Toy Examples #
 
@@ -63,6 +78,7 @@ The term *sloppiness* was introduced for the observation that the eigenvalue spe
 
 * ***Event_Test*** is a basic example for testing and illustrating the implementation of events.
 
+* ***Input_Tests*** is a basic example for testing and illustrating the implementation of input functions.
 
-
+* ***Splines*** is an example for illustrating the application of splines for estimating observed inputs.
 
