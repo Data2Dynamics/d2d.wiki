@@ -64,7 +64,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 * The model ***DallaMan2007_GlucoseInsulinSystem*** is a multi-compartement physiological model describing the concentration of glucose and insulin in the blood. It is one of the most famous examples of mathematical modelling because it has been approved by the FDA as the only alternative to animal testing.
 
-* The ***Elowitz2000_Repressilator*** model [is described here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-07).
+* The ***Elowitz2000_Repressilator*** model [is described here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-07). The model describes three genes which regulate each other via a negative-feedback circle. Parameter values were determined exhibiting oscillatory behaviour.
 
 
 * ***Fribourg2014_ImmuneResponseH1N1*** is a model of the interplay between the dentritic cell and two different influenza viruses. It is described in [more detail here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2015-05).
