@@ -60,7 +60,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 * ***Restif2007_VaccinationInvasion*** is a model for vaccination and the dynamics of immune evasion which is described in [more detail here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2015-02).
 
-* ******
+* ***Steckmann2012_Fibrillogenesis*** represents a model for the dynamics of peptide secondary structure conversion during amyloid β-protein fibrillogenesis. For [more details, see here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2015-10).
 
 
 
@@ -82,3 +82,10 @@ The term *sloppiness* was introduced for the observation that the eigenvalue spe
 
 * ***Splines*** is an example for illustrating the application of splines for estimating observed inputs.
 
+* ***Step_Estimation*** tests optimization of models with complex step functions.
+
+* ***Stoichiometry*** is a small test example for reactions with non unity stoichiometry.
+
+* ***Volume_Estimation***  is a basic example for testing and illustrating the implementation of compartments with different volumes.
+
+* ***Washing_and_Injection_Test*** is another example for the implementation of input functions.
