@@ -43,9 +43,10 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 # Examples from Biomodels Database #
 
-* DallaMan2007_GlucoseInsulinSystem
+* The model ***DallaMan2007_GlucoseInsulinSystem*** represents one of the most famous examples of mathematical modelling because it has been used to ... insulin ... 
 
 
+* The ***Elowitz2000_Repressilator*** model [is described here](https://www.ebi.ac.uk/biomodels-main/static-pages.do?page=ModelMonth%2F2006-07).
 
 # Toy Examples #
 
@@ -56,6 +57,5 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 * ***Bolus_Injection_Test***
 
 * The ***Dream6_NonSloppy*** model provides a model as well as a set of experiments which are not *sloppy*. 
-The term *sloppiness* was introduced for the observation that the eigenvalue spectrum of the Hessian for typical models in systems biology cover more than 6 orders of magnitudes. The example invalidates the claim, that sloppyness is a universal property of ODE models of biochemical interaction networks.
+The term *sloppiness* was introduced for the observation that the eigenvalue spectrum of the Hessian for typical models in systems biology cover more than 6 orders of magnitudes. The example invalidates the claim, that sloppyness is a universal property of ODE models representing biochemical interaction networks.
 
- 
