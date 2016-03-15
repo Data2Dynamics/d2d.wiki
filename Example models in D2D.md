@@ -1,6 +1,6 @@
 # Examples with experimental data #
 
-* [***Becker_Science2010***](Becker_Science2010) is an Epo receptor model in BaF3 cells. It provides a nice systemic interpretation of two feedbacks as improved input-output relationship of the pathway.
+* [***Becker_Science2010***](Becker_Science2010) is an Epo receptor model in BaF3 cells. It provides a nice systemic interpretation of two mechanistic processes at the receptor level allowing ligand sensing of the pathway over several orders of magnitudes of the ligand concentration.
 
 More details are provided in the following publication: 
 
@@ -18,32 +18,35 @@ Dynamic mathematical modeling of IL13-induced signaling in Hodgkin and primary m
 Cancer Res. 2011 Feb 1;71(3):693-704. doi: 10.1158/0008-5472.CAN-10-2987. 
 ](http://cancerres.aacrjournals.org/content/71/3/693.full)
 
-* [Epo induced JAK2/STAT5 signaling model in CFU-E cells](Bachmann_MSB2011) - Bachmann et al., Molecular Systems Biology 2011
+* [Bachmann_MSB2011](Bachmann_MSB2011) provides a systemic interpretation of the function of the two transcriptional negative feedbacks in the JAK2/STAT5 pathway in EPO-treated CFU-E cells.
 
 More details are provided in the following publication: 
 
-Bachmann J, Raue A, Schilling M, Böhm ME, Kreutz C, Kaschek D, Busch H, Gretz N, Lehmann WD, Timmer J, Klingmüller U.Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range.
+[Bachmann J, Raue A, Schilling M, Böhm ME, Kreutz C, Kaschek D, Busch H, Gretz N, Lehmann WD, Timmer J, Klingmüller U. 
+Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range.
 Mol Syst Biol. 2011 Jul 19;7:516. doi: 10.1038/msb.2011.50.
+](http://msb.embopress.org/content/7/1/516.short)
 
-
-* [STAT5 activation model in BaF3-EpoR cells](Boehm_JProteomeRes2014) - Boehm et al., Journal of proteome research 2014
+* [Boehm_JProteomeRes2014](Boehm_JProteomeRes2014) describes STAT5 activation model in BaF3-EpoR cells.
 
 More details are provided in the following publication: 
 
-Boehm ME, Adlung L, Schilling M, Roth S, Klingmüller U, Lehmann WD.
+[Boehm ME, Adlung L, Schilling M, Roth S, Klingmüller U, Lehmann WD.
 Identification of isoform-specific dynamics in phosphorylation-dependent STAT5 dimerization by quantitative mass spectrometry and mathematical modeling.
 J Proteome Res. 2014 Dec 5;13(12):5685-94. doi: 10.1021/pr5006923.
+](http://pubs.acs.org/doi/abs/10.1021/pr5006923)
 
-* [JAK/STAT signaling model](Swameye_PNAS2003) - Swameye et al., PNAS 2003
+* [JAK/STAT signaling model](Swameye_PNAS2003) is an early model of JAK/STAT signaling in BaF3 cells. The model has been used to predict recycling of STAT dimers from the nucleaus back to the cytosol. It is one of the first models combining experimental data and mathematical modelling in the field of molecular biology. It is one of the first applications of statistical parameter estimation techniques in the field of systems biology. The model was also used in the paper to design an informative validation experiment.
+
 
 More details are provided in the following publication: 
 
-Proc Natl Acad Sci U S A. 2003 Feb 4;100(3):1028-33. Epub 2003 Jan 27.
+[Proc Natl Acad Sci U S A. 2003 Feb 4;100(3):1028-33. Epub 2003 Jan 27.
 Identification of nucleocytoplasmic cycling as a remote sensor in cellular signaling by databased modeling.
 Swameye I, Muller TG, Timmer J, Sandra O, Klingmuller U.
+](http://www.pnas.org/content/100/3/1028.long)
 
-
-* [Indigoidine synthesis in *E. coli*](Beer_MolBioSyst2014) - Beer et al., Molecular BioSystems 2014
+* [Beer_MolBioSyst2014](Beer_MolBioSyst2014) is a model of Indigoidine synthesis in *E. coli*.
 
 More details are provided in the following publication: 
 
