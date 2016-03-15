@@ -1,6 +1,6 @@
 # Examples with experimental data #
 
-* [Epo receptor model in BaF3 cells](Becker_Science2010) - Becker et al., Science 2010
+*  [Epo receptor model in BaF3 cells](Becker_Science2010) - Becker et al., Science 2010
 
 Becker V, Schilling M, Bachmann J, Baumann U, Raue A, Maiwald T, Timmer J, Klingmüller U.
 Covering a broad dynamic range: information processing at the erythropoietin receptor.
@@ -37,12 +37,23 @@ Beer R, Herbst K, Ignatiadis N, Kats I, Adlung L, Meyer H, Niopek D, Christianse
 Creating functional engineered variants of the single-module non-ribosomal peptide synthetase IndC by T domain exchange.
 Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
+# Benchmark Examples # 
+
+* The ***Dream6***
+
 # Examples from Biomodels Database #
+
+* DallaMan2007_GlucoseInsulinSystem
+
+
 
 # Toy Examples #
 
-* The *ABC_toyModel* is a basic model consisting of two consecutive conversion reaction. If not all components are measured, it can be used to illustrate non-identifiablity and non-observability.
+* The ***ABC_toyModel*** is a basic model consisting of two consecutive conversion reaction. If not all components are measured, it can be used to illustrate non-identifiablity and non-observability.
 
-* The *Advanced_Events* model illustrates how events are defined as well as the benefit. Events are required, if the ODEs are not differentiable. This occurs, if a step or pulse is used as input, e.g. if the model describes the dynamics starting at time point t=0, but the cells are stimulated at t>0.
+* The ***Advanced_Events*** model illustrates how events are defined as well as the benefit. Events are required, if the ODEs are not differentiable. This occurs, e.g. if a step is used as an imput, i.e. if the model describes the dynamics starting at time point t=0, but the cells are stimulated at t>0.
+
+* ***Bolus_Injection_Test***
+
 
  
