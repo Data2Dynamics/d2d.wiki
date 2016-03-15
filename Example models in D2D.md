@@ -1,6 +1,6 @@
 # Examples with experimental data #
 
-*  ***[Epo receptor model in BaF3 cells]***(Becker_Science2010) - Becker et al., Science 2010
+* [Epo receptor model in BaF3 cells](Becker_Science2010) - Becker et al., Science 2010
 
 Becker V, Schilling M, Bachmann J, Baumann U, Raue A, Maiwald T, Timmer J, Klingmüller U.
 Covering a broad dynamic range: information processing at the erythropoietin receptor.
