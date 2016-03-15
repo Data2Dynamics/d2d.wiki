@@ -39,7 +39,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 # Benchmark Examples # 
 
-* The ***Dream6*** example contains three models used in the DREAM6 parameter estimation challenge. *DREAM* stands for *Dialogue for Reverse Engineering Assessments and Methods* and aims assessment of state-of-the-art methodology in computational biology. In the DREAM6 challenge, a fixed model structure in combination with simulated data was provided to estimate the parameters of gene regulatory network models. The participants of the challenge were also demanded to select informative experimental setups (in terms of obsvables and pertubations like knockout, knockdown or over-expression). The challenge covered three models which were analyzed by the participants indpendently. The DREAM6 models are excellent benchmark models for assessing methodology for parameter estimation, uncertainty quantification, and experimental design.
+* The ***Dream6*** example contains three models used in the DREAM6 parameter estimation challenge. *DREAM* stands for *Dialogue for Reverse Engineering Assessments and Methods* and aims assessment of state-of-the-art methodology in computational biology. In the DREAM6 challenge, fixed model structures in combination with simulated data were provided to estimate the parameters of gene regulatory network models. Besides parameter estimation, the participants of the challenge were also demanded to select informative experimental setups (in terms of obsvables and pertubations like knockout, knockdown or over-expression). The challenge covered three models which were analyzed by the participants indpendently. The DREAM6 models are excellent benchmark models for assessing methodology for parameter estimation, uncertainty quantification, and experimental design.
 
 # Examples from Biomodels Database #
 
@@ -55,5 +55,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 
 * ***Bolus_Injection_Test***
 
+* The ***Dream6_NonSloppy*** model provides a model as well as a set of experiments which are not *sloppy*. 
+The term *sloppiness* was introduced for an eigenvalue spectrum of the Hessian, covering more than 6 orders of magnitudes. The example invalidates the claim, that sloppyness is a universal property of ODE models of biochemical interaction networks.
 
  
