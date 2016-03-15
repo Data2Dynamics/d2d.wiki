@@ -28,7 +28,7 @@ The Data2Dynamics software package is a collection of numerical methods for quan
 
 ## Example Applications
 
-* [Brief summary of all available example models.](https://bitbucket.org/d2d-development/d2d-software/wiki/Example%20models%20in%20D2D)
+[Brief summary of all available example models.](https://bitbucket.org/d2d-development/d2d-software/wiki/Example%20models%20in%20D2D)
 
 The software and the theoretical concepts implemented therein were developed based on Systems Biology applications. Some of the applications are provided as examples and blue prints for new applications:
 
