@@ -1,6 +1,6 @@
 # Examples with experimental data #
 
-* [***Becker_Science2010***](Becker_Science2010) is an Epo receptor model in BaF3 cells. It provides a nice interpretation of two mechanistic processes at the receptor level allowing ligand sensing by the pathway over several orders of magnitudes of the ligand's concentration.
+* [***Becker_Science2010***](Becker_Science2010) is an Epo receptor model in BaF3 cells. It provides a nice interpretation in terms of systems properties of two mechanistic processes at the receptor level allowing ligand sensing by the pathway over several orders of magnitudes of the ligand's concentration.
 
 More details are provided in the following publication: 
 
