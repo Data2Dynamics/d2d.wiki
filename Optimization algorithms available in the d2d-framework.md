@@ -42,6 +42,7 @@ Custom self-written optimization routines like ``STRSCNE``, ``arNLS``, ``fmincon
 
 Third party optimization routines with self-written interfaces include  ``NL2SOL``,  ``TRESNEI``, and  ``Ceres``. They can be chosen by setting ``ar.config.optimizer`` to ``8``,``9``, and ``10``.
 
-The optimization struct for Googles Ceres non-linear solver is specified in ``ar.config.optimceres``.
+The optimization struct for Googles Ceres non-linear solver is specified in ``ar.config.optimceres``. When encountering problems while compiling or running Ceres check out the wiki page 
+[Solving issues with Ceres](Solving issues with Ceres) 
 
 [1] Raue A., et al. Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLOS ONE, 8(9), e74335, 2013.
