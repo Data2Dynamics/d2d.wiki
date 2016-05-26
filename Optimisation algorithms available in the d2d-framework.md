@@ -17,7 +17,7 @@ Currently, seven optimizers are available:
 #!matlab
 >> ar.config.optimizers
 ans = 
-    'lsqnonlin'    'fmincon'    'PSO'    'STRSCNE'    'arNLS'    'fmincon_as_lsq'    'arNLS_SR1'
+    'lsqnonlin'    'fmincon'    'PSO'    'STRSCNE'    'arNLS'    'fmincon_as_lsq'    'arNLS_SR1'    'NL2SOL'    'TRESNEI'    'Ceres'
 ```
 The default optimizer ``lsqnonlin`` is chosen by
 ```
@@ -39,5 +39,9 @@ Custom self-written optimization routines like ``STRSCNE``, ``arNLS``, ``fmincon
 
 
 ``ar.config.optim`` coincides with Matlab's optimization struct which is specified by the standard Matlab function ``optimset`` or returned by ``optimget``.
+
+Third party optimization routines with self-written interfaces include  ``NL2SOL``,  ``TRESNEI``, and  ``Ceres``. They can be chosen by setting ``ar.config.optimizer`` to ``8``,``9``, and ``10``.
+
+The optimization struct for Googles Ceres non-linear solver is specified in ``ar.config.optimceres``.
 
 [1] Raue A., et al. Lessons Learned from Quantitative Dynamical Modeling in Systems Biology. PLOS ONE, 8(9), e74335, 2013.
