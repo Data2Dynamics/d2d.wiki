@@ -8,7 +8,9 @@ ar.config.optimizer = 10;
 Ceres will be locally compiled when running arFit for the first time with Ceres. This compilation works an all platforms (Mac, Windows, Linux), but requires a compiler with support for variadic templates:
 
 Visual Studio C++   supported from version 2013
+
 GCC                 supported from version 4.4
+
 Clang C++           supported from version 2.9
 
 
