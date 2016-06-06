@@ -89,7 +89,7 @@ Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
 * ***Bolus_Injection_Test***
 
 * The ***Dream6_NonSloppy*** model provides a model as well as a set of experiments which are not *sloppy*. 
-The term *sloppiness* was introduced for the observation that the eigenvalue spectrum of the Hessian for typical models in systems biology cover more than 6 orders of magnitudes. The example invalidates the claim, that sloppyness is a universal property of ODE models representing biochemical interaction networks.
+The term *sloppiness* was introduced for the observation that the eigenvalue spectrum of the Hessian for typical models in systems biology cover more than 6 orders of magnitudes. The example invalidates the claim, that sloppiness is a universal property of ODE models representing biochemical interaction networks.
 
 * ***Event_Test*** is a basic example for testing and illustrating the implementation of events.
 
