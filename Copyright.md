@@ -8,7 +8,7 @@ The Data 2 Dynamics (D2D) software is based on software developed by Andreas Rau
 
 # Third party license information
 
-[TOC]
+[[_TOC_]]
 
 ## SUNDIALS (SUite of Nonlinear and DIfferential/ALgebraic equation Solvers)
 
