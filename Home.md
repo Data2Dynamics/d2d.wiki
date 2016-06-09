@@ -28,7 +28,7 @@ The Data2Dynamics software package is a collection of numerical methods for quan
 
 ## Example Applications
 
-[Brief summary of all available example models.](https://bitbucket.org/d2d-development/d2d-software/wiki/Example%20models%20in%20D2D)
+[Brief summary of all available example models.](Example models in D2D)
 
 The software and the theoretical concepts implemented therein were developed based on Systems Biology applications. Some of the applications are provided as examples and blue prints for new applications:
 
@@ -55,11 +55,11 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
-* [What are the most important fields of the global variable ar?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
-* [What are the most important functions?](https://bitbucket.org/d2d-development/d2d-software/wiki/What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
+* [What are the most important fields of the global variable ar?](What are the most important fields of the variable ar%3F)
+* [What are the most important functions?](What are the most important functions in d2d%3F)
 * [Optimization algorithms available in the d2d-framework](Optimization algorithms available in the d2d-framework)
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
-* [How to set up priors?](https://bitbucket.org/d2d-development/d2d-software/wiki/Priors%20in%20the%20d2d%20framework)
+* [How to set up priors?](Priors in the d2d framework)
 * [How to set up steady state constraints?](How to set up steady state constraints) 
 * [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
 * [How to deal with integrator tolerances?](Integration tolerances and modification possibilities)
@@ -68,4 +68,4 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [How to implement a moment ODE model?](How to implement a moment ODE model) 
 
 ## Copyright notice
-Copyright © 2013 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright)
+Copyright © 2016 D2D development team. All rights reserved. [Copyright text and third party software license information.](Copyright)
