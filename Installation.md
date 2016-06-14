@@ -31,7 +31,7 @@ The initial steps to fetch the D2D software repository are
 1. Install [SourceTree](http://www.sourcetreeapp.com)
 2. Set user name and email
 3. Click in "add repository" button in the upper left conner of the window
-4. Source URL: [(ssh://git@github.com:Data2Dynamics/d2d.git]((ssh://git@github.com:Data2Dynamics/d2d.git) or [https://github.com/Data2Dynamics/d2d.git](https://github.com/Data2Dynamics/d2d.git) without the use of a public key-chain file
+4. Source URL: [(ssh://git@github.com:Data2Dynamics/d2d.git](ssh://git@github.com:Data2Dynamics/d2d.git) or [https://github.com/Data2Dynamics/d2d.git](https://github.com/Data2Dynamics/d2d.git) without the use of a public key-chain file
 5. Destination Path: select our local path for the D2D software repository
 6. SourceTree will fetch the most recent version of the software from the server
 
