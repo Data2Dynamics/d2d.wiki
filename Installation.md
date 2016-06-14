@@ -24,14 +24,14 @@ The parallelization uses the `pthread` package.
 
 ## Using the SourceTree software
 
-The source code of our community based software is stored on a [Mercurial](http://mercurial.selenic.com) server on BitBucket [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac & Windows) or [TortoiseHG](http://tortoisehg.bitbucket.org) (Linux) software for managing the repository and for contribution to the software. 
+The source code of our community based software is stored on a [Git](https://git-scm.com/) server on github [ssh://git@github.com:Data2Dynamics/d2d.git](ssh://git@github.com:Data2Dynamics/d2d.git) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac & Windows) software for managing the repository and for contribution to the software. 
 
 The initial steps to fetch the D2D software repository are
 
 1. Install [SourceTree](http://www.sourcetreeapp.com)
 2. Set user name and email
 3. Click in "add repository" button in the upper left conner of the window
-4. Source URL: [ssh://hg@bitbucket.org/d2d-development/d2d-software](ssh://hg@bitbucket.org/d2d-development/d2d-software) or [https://YOURBITBUCKETUSERNAME@bitbucket.org/d2d-development/d2d-software](https://YOURBITBUCKETUSERNAME@bitbucket.org/d2d-development/d2d-software) without the use of a public key-chain file
+4. Source URL: [(ssh://git@github.com:Data2Dynamics/d2d.git]((ssh://git@github.com:Data2Dynamics/d2d.git) or [https://github.com/Data2Dynamics/d2d.git](https://github.com/Data2Dynamics/d2d.git) without the use of a public key-chain file
 5. Destination Path: select our local path for the D2D software repository
 6. SourceTree will fetch the most recent version of the software from the server
 
