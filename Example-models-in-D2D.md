@@ -95,6 +95,8 @@ The term *sloppiness* was introduced for the observation that the eigenvalue spe
 
 * ***Input_Tests*** is a basic example for testing and illustrating the implementation of input functions.
 
+* ***Merkle_ToyModel_PCB2016*** is a basic example for detecting differences between cell types using l1 regularization.
+
 * ***Splines*** is an example for illustrating the application of splines for estimating observed inputs.
 
 * ***Step_Estimation*** tests optimization of models with complex step functions.
