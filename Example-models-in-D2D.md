@@ -27,6 +27,15 @@ Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over
 Mol Syst Biol. 2011 Jul 19;7:516. doi: 10.1038/msb.2011.50.
 ](http://msb.embopress.org/content/7/1/516.short)
 
+* [***Merkle_PCB2016***](Merkle_PCB2016) shows how to identify parameter differences in the JAK2/STAT5 pathway in EPO-treated CFU-E and H838 cells.
+
+More details are provided in the following publication: 
+
+[Merkle R, Steiert B, Salopiata F, Depner S, Raue A, Iwamoto N, Schelker M, Hass H, Wäsch M, Böhm ME, Mücke O, Lipka DB, Plass C, Lehmann WD, Kreutz C, Timmer J, Schilling M, Klingmüller U.
+Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.
+PLOS Comp Biol. 2016.
+](http://journals.plos.org/ploscompbiol/)
+
 * [***Boehm_JProteomeRes2014***](Boehm_JProteomeRes2014) describes STAT5 activation model in BaF3-EpoR cells.
 
 More details are provided in the following publication: 
