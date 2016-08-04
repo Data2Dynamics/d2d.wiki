@@ -1,4 +1,4 @@
-The software can be downloaded from the [overview](https://www.data2dynamics.org) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
+The software can be downloaded from the [overview](https://data2dynamics.github.io/d2d/) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
 
 ## System requirements
 
