@@ -1,5 +1,3 @@
-# Installation
-
 The software can be downloaded from the box on the right hand side of the [overview](https://bitbucket.org/d2d-development/d2d-software/overview) webpage. Afterwards add the code folder `/arFramework3` to your MATLAB search path.
 
 ## System requirements
