@@ -34,7 +34,7 @@ More details are provided in the following publication:
 [Merkle R, Steiert B, Salopiata F, Depner S, Raue A, Iwamoto N, Schelker M, Hass H, Wäsch M, Böhm ME, Mücke O, Lipka DB, Plass C, Lehmann WD, Kreutz C, Timmer J, Schilling M, Klingmüller U.
 Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.
 PLOS Comp Biol. 2016.
-](http://journals.plos.org/ploscompbiol/)
+](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005049)
 
 * [***Boehm_JProteomeRes2014***](Boehm_JProteomeRes2014) describes STAT5 activation model in BaF3-EpoR cells.
 
