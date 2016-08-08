@@ -1,6 +1,6 @@
 # Epo induced JAK2/STAT5 signaling model in CFU-E and H838 cells
 
-**Reference:** Merkle et al. [Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.](http://journals.plos.org/ploscompbiol/) PLOS Computational Biology, 2016. 
+**Reference:** Merkle et al. [Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005049) PLoS Computational Biology 12(8): e1005049, 2016. 
 
 **Folder:** `/Examples/Merkle_JAK2STAT5_PCB2016`. 
 
