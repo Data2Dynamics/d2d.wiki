@@ -39,4 +39,4 @@ ar.std(jp)
 ```
 Utilizing priors as described enables Bayesian parameter estimation by maximizing the posterior.
 
-For information on how priors enter the objective function of the parameter estimation process, consider the wiki-section about [Objective function, likelihood and chi-square.](https://bitbucket.org/d2d-development/d2d-software/wiki/Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+For information on how priors enter the objective function of the parameter estimation process, consider the wiki-section about [Objective function, likelihood and chi-square.](https://github.com/Data2Dynamics/d2d/wiki/Objective-function,-likelhood-and-chi-square-in-the-d2d-framework)

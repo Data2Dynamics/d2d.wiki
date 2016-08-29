@@ -6,4 +6,4 @@
 
 **Facts:** The model contains 48 data points, 9 free parameters and 1 experimental conditions.
 
-![Alt text](https://bitbucket.org/repo/p9RB59/images/4286943494-Boehm_JProteomeRes2014.png "Boehm et al., Journal of proteome research 2014")
+![Alt text](figures/4286943494-Boehm_JProteomeRes2014.png "Boehm et al., Journal of proteome research 2014")

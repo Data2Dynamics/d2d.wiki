@@ -34,7 +34,7 @@ arAddEvent(1, 1, 120, 'stateB', 0.5 );
 ```
 If we now simulate the system, we can see the effect of our events:
 
-![adv_events1.png](https://bitbucket.org/repo/p9RB59/images/777607324-adv_events1.png)
+![adv_events1.png](figures/777607324-adv_events1.png)
 
 ## Caution: Conditions versus data sets ##
 In D2D, a condition is defined as a model in combination with a specific set of parameter transformations and initial condition. One condition typically results in one simulation. Quite often, one data set gives rise to several conditions (e.g. dose response data). Conversely however, conditions may be shared among multiple data sets. This saves simulation time when many datasets make use of the same conditions. However, if one wishes to set an event for one specific dataset and not the other; but the two share conditions, then this is a problem. When this happens, it is important to invoke ``arSplitDataConditions`` with the appropriate parameters, **before** assigning events. ``arSplitConditions`` splits the conditions corresponding to a list of data indices; such that these datasets get their own unique conditions. These data indices can be found by issuing the command ``arFindData`` with a string that (partially) matches the dataset's filename.
@@ -57,7 +57,7 @@ arSteadyState(1,1,1);
 ```
 Here we add a steady state pre-equilibration for model 1 (first argument), where we use condition 1 as the source condition (second argument) and condition 1 as the target condition. If we now rerun the simulation, we observe that the system does start in steady state:
 
-![adv_events2.png](https://bitbucket.org/repo/p9RB59/images/394754400-adv_events2.png)
+![adv_events2.png](figures/394754400-adv_events2.png)
 
 One important thing to note is that **all** the properties of a condition are copied. If a condition has an input, the steady state condition will also use that input. It is therefore practical to use a condition without input as source condition. Also note that the event system does *not* work during equilibration. Therefore, event based steps will be ignored for the equilibration condition.
 
@@ -120,7 +120,7 @@ arSteadyState(1, arFindCondition(ar,'steady', 'input_A', 0, 'input_B', 5), 'all'
 
 To select a specific condition when the reference dataset contains multiple conditions. Please see the help for `arFindCondition` for more optional flags and options. If we now simulate and plot the model (using `arPlot`), we see that the appropriate steady states have been taken into account.
 
-![adv_events3.png](https://bitbucket.org/repo/p9RB59/images/3469565560-adv_events3.png)
+![adv_events3.png](figures/3469565560-adv_events3.png)
 
 By default, all values of a steady state equilibration are copied into the destination initial condition. In some cases, this is undesirable. If you wish to omit states; supply a cell array of state names that are to be omitted from the equilibration. Note however, that this can lead to the system initially not being in equilibrium in the target condition.
  

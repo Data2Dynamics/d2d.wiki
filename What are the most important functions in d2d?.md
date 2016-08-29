@@ -1,3 +1,3 @@
-![d2d_ImportantFunctions2.JPG](https://bitbucket.org/repo/p9RB59/images/581798848-d2d_ImportantFunctions2.JPG)
+![d2d_ImportantFunctions2.JPG](figures/581798848-d2d_ImportantFunctions2.JPG)
 
 Summary of the most frequently used methods, functions and configuration options. For full description of the available functionality as well as for further configuration options, we refer to the comments in the matlab functions as well to the configuration struct ``ar.config``. Options for the profile likelihood calculation can be checked and altered in ``global pleGlobals``. The functions of optional configuration steps are printed in brown color.

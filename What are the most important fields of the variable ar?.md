@@ -1,4 +1,4 @@
-![global_ar2.JPG](https://bitbucket.org/repo/p9RB59/images/1663584093-global_ar2.JPG)
+![global_ar2.JPG](figures/1663584093-global_ar2.JPG)
 
 Graphical summary of some important informations stored in the global variable ``ar``. The variable ``ar`` comprehensively contains the model equations, data, configuration options and fitting results generated in the d2d framework. The only exception is the profile likelihood calculation which is stored in the global variable ``pleGlobals``.
 

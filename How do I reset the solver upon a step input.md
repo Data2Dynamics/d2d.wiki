@@ -43,7 +43,7 @@ arCompileAll;
 arPlot;
 ```
 
-![without.png](https://bitbucket.org/repo/p9RB59/images/2571684113-without.png)
+![without.png](figures/2571684113-without.png)
 
 From the plot it can be concluded that the simulation completely skips over the simulation. To avoid this, add events at the points of discontinuity. In order to automatically scan for events in the inputs, invoke ``arFindInputs``. This command will scan the model inputs for step1 and step2 commands and add events at these points.
 
@@ -52,6 +52,6 @@ arFindInputs;
 arPlot;
 ```
 
-![with.png](https://bitbucket.org/repo/p9RB59/images/4172696548-with.png)
+![with.png](figures/4172696548-with.png)
 
 From the plot, it can be concluded that the events are now properly taken into account. Note that this approach only accounts for discontinuities due to step functions in the inputs. Other types of discontinuities are not covered by ``arFindInputs`` and require use of the actual event system described in [Advanced events and pre-equilibration](Advanced events and pre-equilibration).
