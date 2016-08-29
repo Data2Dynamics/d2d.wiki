@@ -13,7 +13,7 @@ Advantages: No additional term in optimization. Reduction in the number of param
 
 Disadvantages: Pre-simulation required. Integration failure when steady state does not exist.
 
-This method is described [here](https://bitbucket.org/d2d-development/d2d-software/wiki/Advanced%20events%20and%20pre-equilibration)
+This method is described [here](https://github.com/Data2Dynamics/d2d/wiki/Advanced-events-and-pre-equilibration)
 
 **Constraint based steady states**: Steady state imposition by means of penalized optimization.
 
