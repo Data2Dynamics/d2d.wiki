@@ -2,7 +2,6 @@ Similar to the [bolus injection example](How to implement a bolus injection), so
 
 Such event can be modeled by an additional input function:
 ```
-#!matlab
 INPUTS
 Washing   C  nM  conc.  "wash_strength * (1/sqrt(2*pi*wash_duration^2)) * exp(-(t - wash_timepoint)^2/(2*wash_duration^2))"
 ```
@@ -10,7 +9,6 @@ The function is a scaled normal distribution (given that `t` indicates the indep
 
 Additionally, one has to specify a reaction that removes the respective state variable (here `Ligand`) proportional to the `Washing` signal:
 ```
-#!matlab
 REACTIONS
 Ligand      ->      CUSTOM "Ligand * Washing"
 ```

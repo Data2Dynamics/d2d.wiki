@@ -1,14 +1,12 @@
 Prior knowledge about parameters can be considered as well. If knowledge is available, it is used as a penalisation term for individual parameters by setting
 
-```
-#!matlab
+```matlab
 
 ar.type(jp)=1;
 ```
 for a quadratic penalty which corresponds to a normal distributed prior. 
 
-```
-#!matlab
+```matlab
 
 ar.type(jp)=2;
 ```
@@ -16,8 +14,7 @@ can be used to switch from hard lower and upper boundaries to quadratic penaliza
 
 The third possibility is
 
-```
-#!matlab
+```matlab
 
 ar.type(jp)=3;
 ```
@@ -25,15 +22,13 @@ for a L1 penalisation term. L1-penalization is frequently applied for model disc
 
 For type 1 and 3, one needs to further specify the mean and the standard deviation of the required distribution. These parameters can be set at
 
-```
-#!matlab
+```matlab
 
 ar.mean(jp)
 ```
 and
 
-```
-#!matlab
+```matlab
 
 ar.std(jp)
 ```

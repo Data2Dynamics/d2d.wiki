@@ -15,13 +15,11 @@ The crucial values for the model optimisation, chi2 and its sensitivities, are c
 To adjust these in order to reach a desired accuracy for the observations, the absolute tolerances can be scaled by ```1/max( sum_i( sum_j( dy_i/dx_j )))``` with observation i and internal state j.
 
 In the d2d-framework, adjustment of ATOL can be set on for internal states with 
-```
-#!matlab
+```matlab
 ar.config.atolV = 1;
 ```
 for internal states and 
-```
-#!matlab
+```matlab
 ar.config.atolV_sens = 1;
 ```
 for sensitivities. The range of the rescaled tolerances are hereby bounded to ```[1.e-4, 1.e-12]``` to preserve a good integration feasibility.

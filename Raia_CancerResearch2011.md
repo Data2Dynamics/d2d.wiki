@@ -49,7 +49,6 @@ reaction schemes. A model definition file is divided in several sections that ar
 in detail at the [Setting up models](https://github.com/Data2Dynamics/d2d/wiki/Setting-up-models) page. Most prominently the differential equation system is 
 defined in the REACTIONS section as conversion scheme.
 ```
-#!matlab
 ...
 REACTIONS
 Rec             ->  IL13_Rec        CUSTOM "il13_level * Kon_IL13Rec * 2.265 * Rec"
@@ -74,7 +73,6 @@ the default connection between dynamic variables and experimental data. In parti
 observation functions are defined in the OBSERVABLES section and the associated error 
 model after the keyword ERRORS.
 ```
-#!matlab
 ...
 OBSERVABLES
 RecSurf_obs			C   au  conc.   0   0   "Rec + IL13_Rec + p_IL13_Rec"
@@ -98,8 +96,6 @@ hence the observables defined in the model definition above are not altered.
 The associated file `MedB1_real_data.xls` contains the experimental data.
 
 ```
-#!
-
 time	il13_level	pIL4Ra_obs	pJAK2_obs	IL13_cell_obs	RecSurf_obs		...
 0.0		0			NaN			NaN			0.616			1.289752779
 5.0		0			NaN			NaN			NaN				NaN
@@ -128,8 +124,6 @@ upper bound (ub) and lower bound (lb), if the values are given on a log10-scale 
 respective non-log10 parameter value (10^value), if the parameter is free for fitting (fitted, 
 0=fix, 1=fitted, 2=constant), and the prior distribution for this parameter (prior).
 ```
-#!matlab
-
 Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error model
 
            name                       lb       value       ub          10^value        fitted   prior
@@ -224,8 +218,7 @@ The second parameter examined for identifiability is the initial concentration o
 receptor `init_Rec_i`. Here, the default settings only calculate a part of the profile of 
 interest. The following commands quickly provide the whole profile likelihood.
 
-```
-#!matlab
+```matlab
 k = arPrint('init_Rec_i');			% Find index of parameter init_Rec_i
 global ar; global pleGlobals;		% Get access to global variables
 ar.ub(k) = 5;						% Set upper boundary of init_Rec_i to 10^5 for MLE
@@ -247,8 +240,7 @@ its lower boundary as indicated by the circles in the lower panel. To check this
 the profile is recalculated with a less stringent lower boundary for the receptor recycling 
 parameter.
 
-```
-#!matlab
+```matlab
 j = arPrint('Rec_recycle');		% Find index of Rec_recycle
 ar.lb(j) = -8;					% Set lower boundary of Rec_recycle to 10^-8 for MLE
 pleGlobals.lb(j) = -8;			% Set lower boundary of Rec_recycle to 10^-8 for PLE

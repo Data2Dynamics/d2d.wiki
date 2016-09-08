@@ -10,7 +10,6 @@ To calibrate such models, for instance FACS data can be used.
 
 The mathematical formulation of those model consists of ODEs for the mean of each species, of the covariance components between each species and higher order terms if desired. It can be encoded in the Data 2 Dynamics software as follows:
 ```
-#!matlab
 STATES
 mu_1        C   "nmol/l"      "conc."
 mu_2        C   "nmol/l"      "conc."
@@ -22,7 +21,6 @@ cov_2_2     C   "nmol/l^2"    "conc.^2"
 ```
 Please note that component `cov_1_2` and `cov_2_1` will be identical.
 ```
-#!matlab
 ODES
 "mathematical expression for mu_1"
 "mathematical expression for mu_2"
@@ -35,7 +33,6 @@ ODES
 
 The `OBSERABLES` and `ERRORS` section, for instance for FACS measurements of `mu_1` and `mu_2`, can be defined as follows
 ```
-#!matlab
 OBSERVABLES
 obs_mu_1    C   "au"  "conc."   1   1   "scale_obs_mu_1 * (mu_1)"
 obs_mu_2    C   "au"  "conc."   1   1   "scale_obs_mu_2 * (mu_2)"

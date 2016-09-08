@@ -10,7 +10,6 @@ Please note that the software make heavy use of identifiers for all model and da
 
 A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder: `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
 ```
-#!matlab
 
 DESCRIPTION
 ...
@@ -51,7 +50,6 @@ Each section will be explained in the following. Lines in the model definition f
 
 Can be used to store meta information about the model as quoted lines of text, e.g.
 ```
-#!matlab
 
 DESCRIPTION
 "Model of Epo receptor internalization"
@@ -63,7 +61,6 @@ DESCRIPTION
 ## 1.2 PREDICTOR section
 Is used to define the independent variable / the predictor. For dynamics model, this is usually time, e.g.
 ```
-#!matlab
 
 PREDICTOR
 t               T   "min"     "time"	0	100
@@ -75,7 +72,6 @@ t               T   "min"     "time"	0	100
 ## 1.3 Defining COMPARTMENTS
 Can be used to define compartments in a model, for instance cytosol and nuclear compartment in the cell
 ```
-#!matlab
 
 COMPARTMENTS
 cyt             V   "pl"      "vol."        0.4
@@ -93,7 +89,6 @@ If no compartments are required, this section should be left empty. Note that in
 ## 1.4 Defining the dynamic STATES of the model
 This section describes the dynamic variables / states that evolve over time as will be specified in the REACTIONS / ODES section later.
 ```
-#!matlab
 
 STATES
 STAT5           C   "nM"      "conc."       cyt 1 "STAT5"                 1
@@ -111,7 +106,6 @@ npSTAT5         C   "nM"      "conc."       nuc 1 "nuclear phospho STAT5" 1
 ## 1.5 Defining the INPUTS
 In this section input function, usually depending on the independent variable, can be specified. The input function can be used in the mathematical expression later, such as the reaction rate equations or the observables. Please note that the input do not belong to a specific compartment. The user has to ensure plausibility of the usage of the input function himself.
 ```
-#!matlab
 INPUTS
 Epo             C   "units/cell"   "conc."   "k1*exp(-k2*t)"
 SAv             C   "units/cell"   "conc."   "k3"
@@ -165,7 +159,6 @@ Monotonic are splines which are monotonic between knots. Their syntax is similar
 ### 1.5.2 A general input function
 Often, an input consists of transient and sustained parts. Such behaviour can be implemented by the following expression:
 ```
-#!matlab
 "gif_amp_trans*(1-exp(-t/gif_timescale_sust))*exp(-t/(gif_timescale_trans)) + gif_amp_sust*(1-exp(-t/gif_timescale_sust))"
 ```
 The function has three parameters, two amplitudes (`gif_amp_trans` and `gif_amp_sust`) and two time scales (`gif_timescale_trans` and `gif_timescale_sust`), that encode the transient and sustained parts.
@@ -176,7 +169,6 @@ This section describes the ODE system that determines the time evolution of the 
 ### 1.6.1 Using REACTIONS
 The ODE system can be specified as biochemical reaction network. 
 ```
-#!matlab
 REACTIONS
 Epo + EpoR      ->  Epo_EpoR    CUSTOM "k1 * Epo * EpoR"    "label1"
 STAT5           ->  pSTAT5      CUSTOM "k2 * STAT5"         "label2"
@@ -191,7 +183,6 @@ pSTAT5          ->  npSTAT5     CUSTOM "k3 * pSTAT5"        "label3"
 ### 1.6.2 Using ODES
 In contrast to the REACTIONS notation, the ordinary differential equations can be specified directly:
 ```
-#!matlab
 ODES
 "mathematical expression 1"
 "mathematical expression 2"
@@ -204,7 +195,6 @@ where these mathematical expressions define the right-hand sides of the ODEs. Ta
 In this section variable that are derived from the dynamic and input variables can be defined. Derived variables can be used in the OBSERVABLES and REACTIONS sections.
 
 ```
-#!matlab
 DERIVED
 Epo_ext         C   "pM"   "conc."   "Epo + dEpo_e"
 Epo_int         C   "pM"   "conc."   "Epo_EpoR_i + dEpo_i"
@@ -217,7 +207,6 @@ Epo_int         C   "pM"   "conc."   "Epo_EpoR_i + dEpo_i"
 ## 1.8 Defining the OBSERVABLES
 At this point of the model definition files one can specify the default model observables and their corresponding error model (Section 1.9). While the section in the model definition file are optional the corresponding sections in the data definition file (see Section 2.3) are mandatory and override the default specifications given here. 
 ```
-#!matlab
 OBSERVABLES
 tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)"
 pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5"
@@ -232,7 +221,6 @@ pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * 
 ## 1.9 Defining the magnitude of the measurement noise in the ERRORS section
 In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
 ```
-#!matlab
 ERRORS
 tSTAT5_au		"sd_STAT5_au"
 pSTAT5_au		"sd_STAT5_au"
@@ -255,7 +243,6 @@ In order to use multiple modes, set `ar.config.useFitErrorMatrix = 1` and specif
 In this section identifiers can be specified which can subsequently be used in model conditions. They will be iteratively substituted in the expressions in the CONDITIONS sections.
 
 ```
-#!matlab
 SUBSTITUTIONS
 mySteadyState    "kpro/myDegradation"
 myDegradation    "2*kdeg"
@@ -267,7 +254,6 @@ myDegradation    "2*kdeg"
 ## 1.11 CONDITIONS section
 In this section conditions in term of the model parameters can be specified. All expression that are not uniquely defined above as either compartments, states or inputs will be treated as free parameters. 
 ```
-#!matlab
 CONDITIONS
 kD               "koff/kon"
 init_Epo_EpoR    "0"
@@ -281,7 +267,6 @@ STAT5ActJAK2     "STAT5ActJAK2/init_EpoRJAK2"
 In this optional section the default settings for parameter can be specified. Please note that the intension of this section is to save final parameter values for documentation purpose. During work in progress parameter values should be manipulate "soft" in the MATLAB workspace variables.
 
 ```
-#!matlab
 PARAMETERS
 #ar.pExternLabels   ar.pExtern    ar.qFitExtern    ar.qLog10Extern    ar.lbExtern    ar.ubExtern
 init_PX             0             1                0                  0              1000
@@ -294,7 +279,6 @@ init_PX             0             1                0                  0         
 # 2. Data Definition File #
 Similar to the model definition file experiments have data definition files that contain experiment specific information. A data definition file is a plain text file with the ending `.def` located in the subfolder `/Data` of the current MATLAB working directory. Each data set, stored in the subfolder `/Data` as `.xls` or `.csv` file, must have its own data definition file with the same name but the suffix `.def`. The data definition files are structured in various section:
 ```
-#!matlab
 
 DESCRIPTION
 ...
@@ -323,7 +307,6 @@ Sections `DESCRIPTION` and `INVARIANTS` are same as in the model definition file
 ## 2.1 PREDICTOR and PREDICTOR-DOSERESPONSE sections
 Is used to define the independent variable / the predictor. For the data definition file there are two modes available, `PREDICTOR` and `PREDICTOR-DOSERESPONSE`. For using the `PREDICTOR` mode see description in Section 1.2, the independent variable in this case is usually time. In the `PREDICTOR-DOSERESPONSE` mode one can use an existing `parameter` as additional independent variable
 ```
-#!matlab
 
 PREDICTOR-DOSERESPONSE parameter
 t               T   "min"     "time"	0	100
@@ -333,7 +316,6 @@ In this mode, there has to be a column named `parameter` in the data sheet, besi
 ## 2.2 Defining the INPUTS
 Each experiment can have a different input function, e.g. instance implementing a different treatment scheme. Therefore, in the data definition file the input can be redefined for this specific experiment. 
 ```
-#!matlab
 INPUTS
 Epo             "10 + sin(k1*t)"
 SAv             "1 + 0.1*t"
@@ -351,7 +333,6 @@ Like in the model definition file, see 1.10 for detailed explanation, experiment
 ## 2.5 Defining the CONDITIONS for the specific experiment
 Like in the model definition file, see 1.11 for detailed explanation, experiment specific conditions can be specified.
 ```
-#!matlab
 CONDITIONS
 init_Epo_EpoR    "10"
 ...

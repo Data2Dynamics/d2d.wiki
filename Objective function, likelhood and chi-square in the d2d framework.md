@@ -15,28 +15,23 @@ At this page, the following aspects and their relationships are explained:
 
 ## Helpful commands ##
 1) Evaluation of the objective function used in optimization:
-```
-#!matlab
+```matlab
 sum([ar.res,ar.constr].^2)
 ```
 2) Goodnes-of-Fit, i.e. -2\*log(L): 
-```
-#!matlab
+```matlab
 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
 or output of
-```
-#!matlab
+```matlab
 arChi2
 ```
 or if ple has been performed
-```
-#!matlab
+```matlab
 feval(pleGlobals.merit_fkt)
 ```
 3) Standard chi-square:
-```
-#!matlab
+```matlab
 ar.config.fiterrors = 0;
 arChi2
 ar.chi2
@@ -48,8 +43,7 @@ The objective function, also called merit function, is defined in arFit.m.
 The optimizer calls the merit-function which, in turn, calls arChi2 to update the model and the residuals.
 
 By default, @lsqnonlin is used for optimization. Lsqnonlin works with residuals res which are internally squared and summed up, i.e. lsqnonlin minimizes ``sum(res.^2)`` where 
-```
-#!matlab
+```matlab
 res = [ar.res ar.constr] .
 ```
 
@@ -60,8 +54,7 @@ In d2d, the residual vector of the whole model (``ar.res``) consists of
 
 If steady-state constraints are used, ar.constr is added to ``ar.res`` for optimization.
 The comprehensive objective function can be calculated by hand via 
-```
-#!matlab
+```matlab
 sum([ar.res,ar.constr].^2).
 ```
 
@@ -74,8 +67,7 @@ The following variables are calculated for assessing the goodness-of-fit:
 
 * ``ar.ndata``, i.e. the number of data points used for fitting
 * ``ar.config.fiterrors_correction`` which is the Bessel correction given by 
-```
-#!matlab
+```matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
 ```
 * ``ar.chi2`` contains the contribution of data and prior. It is the sum of ``ar.model(m).data(d).chi2`` for all models m and all data sets d which are used for fitting (ar.model.data.qFit) plus potential terms originating from parameter priors.
@@ -99,16 +91,14 @@ The output written by arChi2.m at the command line is
 -2 log(L) = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit
 ```
 and looks the following:
-```
-#!matlab
+```matlab
 >> arChi2
 -2*log(L) = -130.824, 46 data points, 16 free parameters, first order optimality criterion 0.340897 (0) 
 ```
 
 Negative values for -2\*log(L) only occur if error parameters are fitted, i.e. if ``ar.config.fiterrors==1``. The standard chi-square is obtained by 
 
-```
-#!matlab
+```matlab
 >> ar.config.fiterrors=0;
 
 >> arChi2
@@ -123,8 +113,7 @@ Therefore, when ar.config.fiterrors is altered, the minimum changes.
 In the case of fitted error parameters, there is a mismatch between the objective function used for optimization which is based on ar.res and ar.model.data.reserr and all the chi2\* fields in the global ar struct which are based on ``ar.model.data.chi2err``.
 
 The magnitude of ``ar.model.data.reserr`` should be proportional to the square root of the contribution of the standard deviation parameters in the log-likelihood. To omit negative arguments in the square root, i.e. negative values for ``2*log(ystd)``, an additive constant add_c=50 is added in arSimuCalc.c. 
-```
-#!c
+```c
    double add_c = 50.0;
 (...)
    reserr[it + (iy*nt)] = 2.0*log(ystd[it + (iy*nt)]);
@@ -150,8 +139,7 @@ It is calculated in the following manner:
 the profile likelihood calculation and coincides with ``pleGlobals.chi2`` for a single parameter vector.
 
 ``pleGlobals.chi2`` is calculated by evaluating ``pleGlobal.merit_fkt`` which in turn is defined in arPLEInit.m as ``arPLEMerit``. In ``arPLEMerit``, the following formulas are used:
-```
-#!matlabT
+```matlab
 if(ar.config.fiterrors == 1)
     chi2 = 2*ar.ndata*log(sqrt(2*pi)) + ar.chi2fit;
 else
@@ -174,8 +162,7 @@ and enter ``ar.chi2prior``, ``ar.chi2`` and ``ar.chi2fit``.
 In addition ``ar.res`` is augmented in ``arChi2`` by additional entries for the penalties.
 
 If priors are used, the contribution of the priors is printed at the command line
-```
-#!matlab
+```matlab
 >> arChi2
 global chi^2 = 21.9374, 47 data points, 16 free parameters, 1.254 violation of 1 prior assumptions, ...
 ```
@@ -185,8 +172,7 @@ In this context, the number of parameters corresponds to the number of fitted pa
 
 If the Bessel correction is active, the outcome of ``arChi2`` depends on the number of parameters
 because the residuals of the data depend on the fiterrors_correction (arSimuCalc.c):
-```
-#!
+```matlab
 res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
 
 ```
@@ -213,26 +199,22 @@ Maximum likelihood estimation yields biased estimates for error parameters in th
 
 The well-known formula
 
-```
-#!matlab
+```matlab
 SD = 1/(n-1) * sum (yexp-mean).^2
 ```
 is the Bessel correction of the Maximum Likelihood estimator
-```
-#!matlab
+```matlab
 SD_MLE = 1/n * sum (yexp-mean).^2
 ```
 
 This example illustrates the general principle: The number of data points is replaced by the degrees of freedom, i.e. the number of data points minus the number of location parameters.
 
 In d2d
-```
-#!matlab
+```matlab
 ar.config.fiterrors_correction = ar.ndata/(ar.ndata-sum(ar.qError~=1 & ar.qFit==1));
 ```
 is used for the Bessel correction and it enters into the residuals in arSimuCalc.c by
-```
-#!matlab
+```matlab
 res[it + (iy*nt)] = (yexp[it + (iy*nt)] - y[it + (iy*nt)]) / ystd[it + (iy*nt)] * sqrt(fiterrors_correction);
 ```
 

@@ -5,8 +5,7 @@ The basic functionality of the software that loads, links, plots and fits model 
 In the folder `/Examples` we provide some showcase applications that can be used as a starting point for new modeling projects.
 
 Once models and data have been implemented in the current working directory (in subfolders `/models` and `/data`) models and data can be loaded, compiled and linked. A typical MATLAB script would look like this
-```
-#!matlab
+```matlab
 arInit;
 
 arLoadModel('model1', 1);
@@ -23,13 +22,10 @@ After the setup script finished successfully full functionality can be used. All
 
 **Basic commands / functions**
 
-[TOC]
-
 ## 1. arPrint
 Displays the list of all model parameters, their current values, upper bound (ub) and lower bound (lb), ... in the MATLAB command window.
-```
-#!matlab
 
+```
 Parameters: # = free, C = constant, D = dynamic, I = initial value, E = error model
 
            name                       lb       value       ub          10^value        fitted   prior
