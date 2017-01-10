@@ -46,11 +46,8 @@ The code qualitatively looks the following:
     `systd = zeros(size(ar.model(m).data(d).systdExpSimu));`    
 
 `elseif ar.config.fiterrors == 1 % only error model is used`
-
     `ystd = ar.model(m).data(d).ystdExpSimu;`
-
     `systd = ar.model(m).data(d).systdExpSimu;`
-
 `end`
 
 
