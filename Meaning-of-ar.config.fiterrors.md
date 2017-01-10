@@ -15,4 +15,4 @@ Again, fitting of error parameters is exclusively controlled via `ar.qFit`.
 In this case, only experimental errors are used and the error model is ignored. If no experimental error is available, the residual is `NaN`. If error parameters are fitted (`ar.qFit==1`), then they are not identifiable since they do not enter the objective function.
 
 ## Where is `ar.config.fiterrors` evaluated?
-Residuals of the individual data sets are calculated in arCalcRes. In this function, ar.config.fiterrors is evaluated to decide which error residuals are added. 
+Residuals of the individual data sets are calculated in `arCalcRes`. In this function, `ar.config.fiterrors` is evaluated to decide which error residuals are added. 
