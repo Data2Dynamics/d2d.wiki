@@ -4,6 +4,8 @@ ar.config.ploterrors can be used to control how plots are displayed. The default
 
 Since the lenghty boolean operations should be in the code at one place, the plotting option is determined in `arWhichYplot.m`
 
+The `Examples/ToyModels` folder contains an example `ErrorPlotOptions` which illustrates the different plotting options.
+
 ## ar.config.fiterror = -2
 This options does not plot any error bars nor error model.
 
