@@ -26,6 +26,8 @@ The Data2Dynamics software package is a collection of numerical methods for quan
 
 * For identification of cell type-specific parameters, L1 regularization of parameter fold-changes can be used ([read more](L1 regularization)).
 
+* Identification of informative experimental designs
+
 * The software is open source and free for non-commercial usage.
 
 ## Example Applications
