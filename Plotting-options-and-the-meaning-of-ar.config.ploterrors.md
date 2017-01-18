@@ -25,7 +25,7 @@ Only the error model is used for fitting. Exp. errors (if available) are ignored
 ## ar.config.ploterrors = 1
 Data uncertainty is plotted as error bar. Depending on `ar.config.fiterrors`, the error can either originate from exp. errors or from the error model. In any case, it is plotted as errorbar.
 
-### ar.config.ploterrors = 2
+## ar.config.ploterrors = 2
 Only error bands are plotted.
 
 
