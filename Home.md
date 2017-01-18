@@ -66,6 +66,7 @@ The software was awarded twice as **best performer** in the *Dialogue for Revers
 * [Optimization algorithms available in the d2d-framework](Optimization algorithms available in the d2d-framework)
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
 * [What's the meaning of ar.config.fiterrors?](Meaning of ar.config.fiterrors)
+* [What's the meaning of ar.config.ploterrors?](https://github.com/Data2Dynamics/d2d/wiki/Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 * [How to set up priors?](Priors in the d2d framework)
 * [How to set up steady state constraints?](How to set up steady state constraints) 
 * [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
