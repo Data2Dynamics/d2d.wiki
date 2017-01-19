@@ -1,4 +1,4 @@
-### Example Applications
+### Example Applications Summary
 
 [Brief summary of some available example models.](Example models in D2D)
 
