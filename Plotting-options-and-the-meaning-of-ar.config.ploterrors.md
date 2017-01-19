@@ -33,3 +33,4 @@ Only error bands are plotted.
 ### Overview
 The following figure provides an overview about the different plot options. The code for producing these figures as well as further details are found in Examples/ToyModels/ErrorPlotOptions.
 
+![https://github.com/Data2Dynamics/d2d/blob/master/arFramework3/Examples/ToyModels/ErrorPlotOptions/ErrorPlotOptions.png](https://github.com/Data2Dynamics/d2d/blob/master/arFramework3/Examples/ToyModels/ErrorPlotOptions/ErrorPlotOptions.png)
