@@ -9,6 +9,15 @@
 
 [Features](https://github.com/Data2Dynamics/d2d/wiki/Features)
 
+[Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
+[Brief summary of some application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
+[Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
+[Becker model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Becker_Science2010)
+[Beer model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Beer_MolBioSyst2014)
+[Boehm model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Boehm_JProteomeRes2014)
+[Merkle model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Merkle_PCB2016)
+[Raia model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Raia_CancerResearch2011)
+[Swameye model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Swameye_PNAS2003)
 
 ## Further topics
 * [Installation and system requirements](Installation)
