@@ -30,4 +30,6 @@ Data uncertainty is plotted as error bar. Depending on `ar.config.fiterrors`, th
 ## ar.config.ploterrors = 2
 Only error bands are plotted.
 
+### Overview
+The following figure provides an overview about the different plot options. The code for producing these figures as well as further details are found in Examples/ToyModels/ErrorPlotOptions.
 
