@@ -15,6 +15,10 @@
 * [First steps](First steps)
 * [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
 * [Computation of integration-based prediction bands](Computation of integration-based prediction bands)
+* [Distributed computing](https://github.com/Data2Dynamics/d2d/wiki/Distributed-Computing)
+* [L1 regularization](https://github.com/Data2Dynamics/d2d/wiki/L1-regularization)
+* [Input estimation](https://github.com/Data2Dynamics/d2d/wiki/Input-estimation)
+* [Uncertainty analysis](https://github.com/Data2Dynamics/d2d/wiki/Uncertainty-analysis)
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
