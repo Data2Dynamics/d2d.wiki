@@ -11,8 +11,8 @@
 
 ## Further topics
 * [Installation and system requirements](Installation)
-* [Setting up models](Setting up models)
-* [First steps](First steps)
+* [Setting up models](Setting%20up%20models)
+* [First steps](First%20steps)
 * [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
 * [Computation of integration-based prediction bands](Computation of integration-based prediction bands)
 * [Distributed computing](https://github.com/Data2Dynamics/d2d/wiki/Distributed-Computing)
