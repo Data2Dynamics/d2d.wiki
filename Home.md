@@ -1,4 +1,4 @@
-# Data2Dynamics Software
+#%20Data2Dynamics%20Software
 
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
@@ -24,18 +24,18 @@
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
 * [What are the most important fields of the global variable ar?](What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
 * [What are the most important functions?](What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
-* [Optimization algorithms available in the d2d-framework](Optimization algorithms available in the d2d-framework)
-* [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
-* [What's the meaning of ar.config.fiterrors?](Meaning of ar.config.fiterrors)
-* [What's the meaning of ar.config.ploterrors?](https://github.com/Data2Dynamics/d2d/wiki/Plotting-options-and-the-meaning-of-ar.config.ploterrors)
-* [How to set up priors?](Priors in the d2d framework)
-* [How to set up steady state constraints?](How to set up steady state constraints) 
-* [How do I restart the solver upon a step input?](How do I reset the solver upon a step input)
-* [How to deal with integrator tolerances?](Integration tolerances and modification possibilities)
-* [How to implement a bolus injection?](How to implement a bolus injection) 
-* [How to implement washing and an injection?](How to implement washing and bolus injection) 
-* [How to implement a moment ODE model?](How to implement a moment ODE model) 
-* [How to run PLE calculations on a Cluster?](How to run PLE calculations on a Cluster)
+* [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
+* [Objective function, likelhood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+* [What's the meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
+* [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
+* [How to set up priors?](Priors%20in%20the%20d2d%20framework)
+* [How to set up steady state constraints?](How%20to%20set%20up%20steady%20state%20constraints) 
+* [How do I restart the solver upon a step input?](How%20do%20I%20reset%20the%20solver%20upon%20a%20step%20input)
+* [How to deal with integrator tolerances?](Integration%20tolerances%20and%20modification%20possibilities)
+* [How to implement a bolus injection?](How%20to%20implement%20a%20bolus%20injection) 
+* [How to implement washing and an injection?](How%20to%20implement%20washing%20and%20bolus%20injection) 
+* [How to implement a moment ODE model?](How%20to%20implement%20a%20moment%20ODE%20model) 
+* [How to run PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
 
 ## Applications
 [Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
