@@ -13,12 +13,12 @@
 * [Installation and system requirements](Installation)
 * [Setting up models](Setting%20up%20models)
 * [First steps](First%20steps)
-* [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
-* [Computation of integration-based prediction bands](Computation of integration-based prediction bands)
-* [Distributed computing](https://github.com/Data2Dynamics/d2d/wiki/Distributed-Computing)
-* [L1 regularization](https://github.com/Data2Dynamics/d2d/wiki/L1-regularization)
-* [Input estimation](https://github.com/Data2Dynamics/d2d/wiki/Input-estimation)
-* [Uncertainty analysis](https://github.com/Data2Dynamics/d2d/wiki/Uncertainty-analysis)
+* [Advanced events and pre-equilibration](Advanced%20events%20and%20pre-equilibration)
+* [Computation of integration-based prediction bands](Computation%20of%20integration-based%20prediction%20bands)
+* [Distributed computing](Distributed-Computing)
+* [L1 regularization](L1-regularization)
+* [Input estimation](Input-estimation)
+* [Uncertainty analysis](Uncertainty-analysis)
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
