@@ -25,7 +25,7 @@
 #### Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
 * [What are the most important fields of the global variable ar?](What_are_the_most_important_fields_of_the_variable_ar%3F)
-* [What are the most important functions?](What are the most important functions in d2d?)
+* [What are the most important functions?](What_are_the_most_important_functions_in_d2d%3F)
 * [Optimization algorithms available in the d2d-framework](Optimization_algorithms_available_in_the_d2d-framework)
 * [Objective function, likelhood and chi-square in the d2d framework](Objective function, likelhood and chi-square in the d2d framework)
 * [How to set up priors?](Priors in the d2d framework)
