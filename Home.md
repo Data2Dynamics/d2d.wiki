@@ -1,4 +1,4 @@
-#%20Data2Dynamics%20Software
+# Data2Dynamics Software
 
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
