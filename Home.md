@@ -2,7 +2,7 @@
 
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 
-(https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
+[How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
 
 
 [Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
