@@ -15,7 +15,7 @@
 
 #### Further topics
 * [Installation and system requirements](Installation)
-* [Setting up models](Setting up models)
+* [Setting up models](Setting_up_models)
 * [First steps](First steps)
 * [Advanced events and pre-equilibration](Advanced events and pre-equilibration)
 * [Computation of integration-based prediction bands](Computation of integration-based prediction bands)
