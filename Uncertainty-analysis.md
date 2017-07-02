@@ -28,5 +28,3 @@ The profile likelihood approach was extended to cover arbitrary model prediction
 A general overview about the profile likelihood methodology is given in:
 
 * Kreutz C., et al. [Profile Likelihood in Systems Biology.](http://onlinelibrary.wiley.com/doi/10.1111/febs.12276/full) FEBS Journal 280(11), 2564-2571, 2013.
-
-See also [Profile Likelihood Approach](http://www.fdmold.uni-freiburg.de/~araue/pmwiki.php/Projects/ProfileLikelihoodApproach) for questions concerning the profile likelihood approach.
