@@ -275,7 +275,38 @@ init_PX             0             1                0                  0         
 ...
 ```
 
+### 1.13 The pre-processor
+In some cases, you may want to experiment with including different aspects in a single model. It is trivial to set up multiple `.def` files, which in some cases may be an appropriate approach. Sometimes however, it can be nice to maintain a single model file and selectively comment / uncomment sections of the model. For this, a pre-processor was included in the model parser. The preprocessor can be used to incorporate basic compile time logic by defining or un-defining labels using #define and #undefine. Code blocks can then be bracketed by #ifdef, #else, #endif statements in order to selectively activate/deactivate specific parts of the model. An example use:
 
+```
+#define HAS_HILL
+
+#ifdef HAS_HILL
+    // This code will be evaluated
+#else
+    // This code will not be evaluated
+#end
+
+#undefine HAS_HILL
+
+#ifdef HAS_HILL
+    // This code will not be evaluated
+#else
+    // This code will be evaluated
+#end
+
+#ifndef HAS_HILL
+    // This code will be evaluated
+#else
+    // This code will not be evaluated
+#end
+
+//#define TEST
+#ifdef TEST
+    // This code will not be evaluated
+#end
+
+```
 
 
 # 2. Data Definition File #
