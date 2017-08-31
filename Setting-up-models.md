@@ -156,6 +156,9 @@ Monotonic are splines which are monotonic between knots. Their syntax is similar
 
 For an example comparing the spline types see `Examples/Splines` and `Examples/LongSplines` (using splines > 10 knots). Note, when the splines are slow, invoke `ar.config.turboSplines = 1`, to use a more performant spline implementation.
 
+* `"inputspline(t, N, [t_knot1, t_knot2, ... t_knotN], [p_knot1, p_knot2, ... p_knotN])"`
+The ``inputspline`` is a special version of the monotonic spline. It allows for a spline of arbitrary length, but cannot be fitted (no parameters are allowed in the time or parameter series).
+
 **Custom input function** can be defined in the c-files `arInputFunctionsC.c` and `arInputFunctionsC.h`.
 
 ### 1.5.2 A general input function
