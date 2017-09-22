@@ -220,9 +220,8 @@ interest. The following commands quickly provide the whole profile likelihood.
 
 ```matlab
 k = arPrint('init_Rec_i');			% Find index of parameter init_Rec_i
-global ar; global pleGlobals;		% Get access to global variables
+global ar; 		% Get access to global variables
 ar.ub(k) = 5;						% Set upper boundary of init_Rec_i to 10^5 for MLE
-pleGlobals.ub(k) = 5;				% Set upper boundary of init_Rec_i to 10^5 for PLE
 ple('init_Rec_i',[],[],.1,.1)		% Calculate profile with fixed stepsize of 0.1
 ```
 
@@ -243,7 +242,6 @@ parameter.
 ```matlab
 j = arPrint('Rec_recycle');		% Find index of Rec_recycle
 ar.lb(j) = -8;					% Set lower boundary of Rec_recycle to 10^-8 for MLE
-pleGlobals.lb(j) = -8;			% Set lower boundary of Rec_recycle to 10^-8 for PLE
 ple(k,[],[],.1,.1)				% Re-calculate profile of init_Rec_i
 ```
 The resulting profile likelihood is flat in upper direction, which demonstrates that the 
