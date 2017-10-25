@@ -36,7 +36,7 @@
 * [How to implement washing and an injection?](How%20to%20implement%20washing%20and%20bolus%20injection) 
 * [How to implement a moment ODE model?](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [How to run PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
-* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](I%20get%20the%20error%20"Error%20C2011%20'timespec':%20'struct'%20type%20redefinition"%20while%20compiling)
+* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 
 ## Applications
 [Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
