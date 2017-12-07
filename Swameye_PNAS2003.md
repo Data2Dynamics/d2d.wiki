@@ -6,7 +6,7 @@
 
 **Facts:** The model contains 46 data points, 16 free parameters and 1 experimental condition.
 
-In this example application we demonstrate the use of cubic splines are input functions and the use of the fixed measurment noise instead of the parameterized measurement noise function.
+In this example application we demonstrate the use of cubic splines are input functions and the use of the fixed measurement noise instead of the parameterized measurement noise function.
 
 ## Cubic splines
 
@@ -22,7 +22,7 @@ pEpoR   C   "au"   "conc."   "spline_pos5(t, 0.0, sp1, 5.0, sp2, 10.0, sp3, 20.0
 
 The spline parameters `sp1-5` are estimated together with the model dynamics and the measurement noise.
 
-## Using fixed measurment noise
+## Using fixed measurement noise
 
 In the `Setup.m` script we can switch the flag 
 ```matlab
