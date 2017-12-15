@@ -47,6 +47,7 @@
 * [Beer model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Beer_MolBioSyst2014)
 * [Boehm model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Boehm_JProteomeRes2014)
 * [Merkle model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Merkle_PCB2016)
+* [Lucarelli model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Lucarelli_TGFb_2017)
 * [Raia model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Raia_CancerResearch2011)
 * [Swameye model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Swameye_PNAS2003)
 
