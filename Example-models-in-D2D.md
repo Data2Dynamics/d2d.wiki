@@ -27,14 +27,15 @@ Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over
 Mol Syst Biol. 2011 Jul 19;7:516. doi: 10.1038/msb.2011.50.
 ](http://msb.embopress.org/content/7/1/516.short)
 
-* [***Merkle_PCB2016***](Merkle_PCB2016) shows how to identify parameter differences in the JAK2/STAT5 pathway in EPO-treated CFU-E and H838 cells.
+
+* [***Beer_MolBioSyst2014***](Beer_MolBioSyst2014) is a model of Indigoidine synthesis in *E. coli*.
 
 More details are provided in the following publication: 
 
-[Merkle R, Steiert B, Salopiata F, Depner S, Raue A, Iwamoto N, Schelker M, Hass H, Wäsch M, Böhm ME, Mücke O, Lipka DB, Plass C, Lehmann WD, Kreutz C, Timmer J, Schilling M, Klingmüller U.
-Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.
-PLOS Comp Biol. 2016.
-](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005049)
+[Beer R, Herbst K, Ignatiadis N, Kats I, Adlung L, Meyer H, Niopek D, Christiansen T, Georgi F, Kurzawa N, Meichsner J, Rabe S, Riedel A, Sachs J, Schessner J, Schmidt F, Walch P, Niopek K, Heinemann T, Eils R, Di Ventura B.
+Creating functional engineered variants of the single-module non-ribosomal peptide synthetase IndC by T domain exchange.
+Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
+](http://pubs.rsc.org/en/Content/ArticleLanding/2014/MB/c3mb70594c#!divAbstract)
 
 * [***Boehm_JProteomeRes2014***](Boehm_JProteomeRes2014) describes STAT5 activation model in BaF3-EpoR cells.
 
@@ -45,6 +46,22 @@ Identification of isoform-specific dynamics in phosphorylation-dependent STAT5 d
 J Proteome Res. 2014 Dec 5;13(12):5685-94. doi: 10.1021/pr5006923.
 ](http://pubs.acs.org/doi/abs/10.1021/pr5006923)
 
+* [***Lucareliil_CellSystems2011***](https://github.com/Data2Dynamics/d2d/wiki/Lucarelli_TGFb_2017) utilized L1-penalization based on CoIP Mass Spec measurements to identify the relevant complexes of TGFb signalling in Hepa1.6. In addition, the impact of these complexes on gene expression of TGFb target genes has been investigated.
+
+More details are provided in the following publication: 
+
+[Philippe Lucarelli, Marcel Schilling, Clemens Kreutz, Artyom Vlasov, Martin E. Boehm, Nao Iwamoto, Bernhard Steiert, Susen Lattermann, Marvin Wasch, Markus Stepath, Matthias S. Matter, Mathias Heikenwalder, Katrin Hoffmann, Daniela Deharde, Georg Damm, Daniel Seehofer, Maria Muciek, Norbert Gretz, Wolf D. Lehmann, Jens Timmer and Ursula Klingmueller Resolving the Combinatorial Complexity of Smad Protein Complex Formation and Its Link to Gene Expression, Cell Systems, 2017](https://doi.org/10.1016/j.cels.2017.11.010)
+
+* [***Merkle_PCB2016***](Merkle_PCB2016) shows how to identify parameter differences in the JAK2/STAT5 pathway in EPO-treated CFU-E and H838 cells.
+
+More details are provided in the following publication: 
+
+[Merkle R, Steiert B, Salopiata F, Depner S, Raue A, Iwamoto N, Schelker M, Hass H, Wäsch M, Böhm ME, Mücke O, Lipka DB, Plass C, Lehmann WD, Kreutz C, Timmer J, Schilling M, Klingmüller U.
+Identification of cell type-specific differences in erythropoietin receptor signaling in primary erythroid and lung cancer cells.
+PLOS Comp Biol. 2016.
+](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005049)
+
+
 * [***Swameye_PNAS2003***](Swameye_PNAS2003) is an early model of JAK/STAT signaling in BaF3 cells. The model has been used to predict recycling of STAT dimers from the nucleaus back to the cytosol. It is one of the first models combining experimental data and mathematical modelling in the field of molecular biology. It is one of the first applications of statistical parameter estimation techniques in the field of systems biology. The model was also used in the paper to design an informative validation experiment.
 
 
@@ -54,15 +71,6 @@ More details are provided in the following publication:
 Identification of nucleocytoplasmic cycling as a remote sensor in cellular signaling by databased modeling.
 Swameye I, Muller TG, Timmer J, Sandra O, Klingmuller U.
 ](http://www.pnas.org/content/100/3/1028.long)
-
-* [***Beer_MolBioSyst2014***](Beer_MolBioSyst2014) is a model of Indigoidine synthesis in *E. coli*.
-
-More details are provided in the following publication: 
-
-[Beer R, Herbst K, Ignatiadis N, Kats I, Adlung L, Meyer H, Niopek D, Christiansen T, Georgi F, Kurzawa N, Meichsner J, Rabe S, Riedel A, Sachs J, Schessner J, Schmidt F, Walch P, Niopek K, Heinemann T, Eils R, Di Ventura B.
-Creating functional engineered variants of the single-module non-ribosomal peptide synthetase IndC by T domain exchange.
-Mol Biosyst. 2014 Jul;10(7):1709-18. doi: 10.1039/c3mb70594c.
-](http://pubs.rsc.org/en/Content/ArticleLanding/2014/MB/c3mb70594c#!divAbstract)
 
 
 # Benchmark Examples #
