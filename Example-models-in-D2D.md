@@ -9,15 +9,6 @@ Covering a broad dynamic range: information processing at the erythropoietin rec
 Science. 2010 Jun 11;328(5984):1404-8. doi: 10.1126/science.1184913
 ](http://science.sciencemag.org/content/328/5984/1404)
 
-* [***Raia_CancerResearch2011***](Raia_CancerResearch2011) is a model of the JAK2/STAT5 signalling after IL13 stimulation in two lymphoma-derived cell lines.  
-
-More details are provided in the following publication: 
-
-[Raia V, Schilling M, Böhm M, Hahn B, Kowarsch A, Raue A, Sticht C, Bohl S, Saile M, Möller P, Gretz N, Timmer J, Theis F, Lehmann WD, Lichter P, Klingmüller U.
-Dynamic mathematical modeling of IL13-induced signaling in Hodgkin and primary mediastinal B-cell lymphoma allows prediction of therapeutic targets.
-Cancer Res. 2011 Feb 1;71(3):693-704. doi: 10.1158/0008-5472.CAN-10-2987. 
-](http://cancerres.aacrjournals.org/content/71/3/693.full)
-
 * [***Bachmann_MSB2011***](Bachmann_MSB2011) provides a systemic interpretation of the function of the two transcriptional negative feedbacks in the JAK2/STAT5 pathway in EPO-treated CFU-E cells.
 
 More details are provided in the following publication: 
@@ -46,7 +37,7 @@ Identification of isoform-specific dynamics in phosphorylation-dependent STAT5 d
 J Proteome Res. 2014 Dec 5;13(12):5685-94. doi: 10.1021/pr5006923.
 ](http://pubs.acs.org/doi/abs/10.1021/pr5006923)
 
-* [***Lucareliil_CellSystems2011***](https://github.com/Data2Dynamics/d2d/wiki/Lucarelli_TGFb_2017) utilized L1-penalization based on CoIP Mass Spec measurements to identify the relevant complexes of TGFb signalling in Hepa1.6. In addition, the impact of these complexes on gene expression of TGFb target genes has been investigated.
+* [***Lucarelli_CellSystems2011***](https://github.com/Data2Dynamics/d2d/wiki/Lucarelli_TGFb_2017) utilized L1-penalization based on CoIP Mass Spec measurements to identify the relevant complexes of TGFb signalling in Hepa1.6. In addition, the impact of these complexes on gene expression of TGFb target genes has been investigated.
 
 More details are provided in the following publication: 
 
@@ -61,6 +52,14 @@ Identification of cell type-specific differences in erythropoietin receptor sign
 PLOS Comp Biol. 2016.
 ](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005049)
 
+* [***Raia_CancerResearch2011***](Raia_CancerResearch2011) is a model of the JAK2/STAT5 signalling after IL13 stimulation in two lymphoma-derived cell lines.  
+
+More details are provided in the following publication: 
+
+[Raia V, Schilling M, Böhm M, Hahn B, Kowarsch A, Raue A, Sticht C, Bohl S, Saile M, Möller P, Gretz N, Timmer J, Theis F, Lehmann WD, Lichter P, Klingmüller U.
+Dynamic mathematical modeling of IL13-induced signaling in Hodgkin and primary mediastinal B-cell lymphoma allows prediction of therapeutic targets.
+Cancer Res. 2011 Feb 1;71(3):693-704. doi: 10.1158/0008-5472.CAN-10-2987. 
+](http://cancerres.aacrjournals.org/content/71/3/693.full)
 
 * [***Swameye_PNAS2003***](Swameye_PNAS2003) is an early model of JAK/STAT signaling in BaF3 cells. The model has been used to predict recycling of STAT dimers from the nucleaus back to the cytosol. It is one of the first models combining experimental data and mathematical modelling in the field of molecular biology. It is one of the first applications of statistical parameter estimation techniques in the field of systems biology. The model was also used in the paper to design an informative validation experiment.
 
