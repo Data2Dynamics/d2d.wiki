@@ -32,4 +32,5 @@ If you refit the data using another software, please consider fitting of errors 
 The model has been published in [1]. Further details can be found there.
 
 [1] Philippe Lucarelli, Marcel Schilling, Clemens Kreutz, Artyom Vlasov, Martin E. Boehm, Nao Iwamoto, Bernhard Steiert, Susen Lattermann, Marvin Wasch,  Markus Stepath, Matthias S. Matter, Mathias Heikenwalder, Katrin Hoffmann, Daniela Deharde, Georg Damm, Daniel Seehofer, Maria Muciek, Norbert Gretz, Wolf D. Lehmann, Jens Timmer and Ursula Klingmuller 
-Resolving the Combinatorial Complexity of Smad Protein Complex Formation and Its Link to Gene Expression, Cell Systems, 2017, https://doi.org/10.1016/j.cels.2017.11.010
+
+**Resolving the Combinatorial Complexity of Smad Protein Complex Formation and Its Link to Gene Expression**, _Cell Systems_, 2017, https://doi.org/10.1016/j.cels.2017.11.010
