@@ -3,7 +3,7 @@ Here, a basic introduction to the integration-based computation of prediction ba
 The integration framework is located in the folder `/PPL`.
 It allows to compute prediction bands on the whole time-course of model dynamics of the model components (internal states) as well as for the observations. In addition, new observations like ratios or sums of the internal states or observations can be added to the model and their prediction band can be calculated.
 At the beginning, a validation profile likelihood is computed (see [Likelihood based observability analysis and confidence intervals for predictions of dynamic models.](http://www.biomedcentral.com/1752-0509/6/120) ). Thereof, the auxiliary data point and parameter set to a specified confidence level is taken as starting point for the integration.
-Based on the penalised likelihood-function, a system of ODEs is obtained through the implicit function theorem, which is executed to establish the prediction band.
+Based on the penalized likelihood-function, a system of ODEs is obtained and executed to establish the prediction band.
 
 To run the ABC toy model in the Examples folder, at first the D2D framework is initialised and the model and data is loaded, followed by a compilation of them.
 ```
@@ -32,14 +32,14 @@ The first time point stated will be used as starting point of the integration.
 
 The doPPL statement in the Setup.m of the ABC toy example is given by
 ```
-doPPL(1,1,1:3,linspace(0,100,11),0,1,0.25);
+PPL_options('onlyProfile',0)
+doPPL(1,1,1:3,linspace(0,100,11),1);
 ```
-where the initial correction factor and the integrator step size (0.25) is added.
+where integration is turned on in the options before the PPL script is executed.
 
-As the normal arPlot2-function plots the data points, best fit and the corresponding (estimated) error of the data points, the plotting of PBs has to be stated in the config struct:
+The integrated prediction bands can be plotted via
 
 ```
-ar.config.ploterrors = -1;
 arPlot2
 ```
 
@@ -47,4 +47,4 @@ The plot then shows the data points as dots, the best fit as solid line and the 
 
 ![ABC.png](figures/4073693051-ABC.png)
 
-Prediction bands in a Systems Biology application can be computed by commenting out the last line in the Setup.m file within the Swameye example at `/Examples/PPL`, or including an appropriate line in the other examples of the D2D framework.
+Prediction bands in a Systems Biology application can be computed for the Swameye example at `/Examples/Swameye_PNAS2003` (by commenting out the doPPL command in its Setup.m).
