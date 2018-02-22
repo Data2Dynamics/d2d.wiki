@@ -32,7 +32,7 @@ The first time point stated will be used as starting point of the integration.
 
 The doPPL statement in the Setup.m of the ABC toy example is given by
 ```
-PPL_options('onlyProfile',0)
+PPL_options('integrate',true)
 doPPL(1,1,1:3,linspace(0,100,11),1);
 ```
 where integration is turned on in the options before the PPL script is executed.
