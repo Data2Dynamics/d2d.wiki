@@ -51,13 +51,11 @@ optogenetic triple-gene control in Mammalian cells. ACS Synthetic Biology,
 3(11):796-801, 2014.
 
 [12] P. Verbruggen, T. Heinemann, E. Manders, G. von Bornstaedt, R. van Driel, and
-T. Hofer. Robustness of DNA repair through collective rate control. PLoS Compu-
-tational Biology, 10(1):e1003438, 2014.
+T. Hofer. Robustness of DNA repair through collective rate control. PLoS Computational Biology, 10(1):e1003438, 2014.
 
 [13] L. A. D'Alessandro, R. Samaga, T. Maiwald, S.-H. Rho, S. Bonefas, A. Raue,
 N. Iwamoto, A. Kienast, K. Waldow, R. Meyer, et al. Disentangling the complexity
-of hgf signaling by combining qualitative and quantitative modeling. PLoS compu-
-tational biology, 11(4):e1004192, 2015.
+of hgf signaling by combining qualitative and quantitative modeling. PLoS computational biology, 11(4):e1004192, 2015.
 
 [14] Y. Guan, M. Meurer, S. Raghavan, A. Rebane, J. R. Lindquist, S. Santos, I. Kats,
 M. W. Davidson, R. Mazitschek, T. E. Hughes, et al. Live-cell multiphoton 
@@ -83,8 +81,7 @@ A20 mRNA and modulates the activity of the IKK/NF-B pathway. Nature
 Communications, 6:7367, 2015.
 
 [18] N. Iwamoto, L. A. D'Alessandro, S. Depner, B. Hahn, B. A. Kramer, P. Lucarelli,
-A. Vlasov, M. Stepath, M. E. Bohm, D. Deharde, et al. Context-specic 
-ow
+A. Vlasov, M. Stepath, M. E. Bohm, D. Deharde, et al. Context-specic flow
 through the MEK/ERK module produces cell-and ligand-specic patterns of ERK
 single and double phosphorylation. Science Signaling, 9(413):ra13, 2016.
 
