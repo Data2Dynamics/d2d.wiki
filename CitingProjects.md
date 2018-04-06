@@ -179,3 +179,70 @@ induction of the lac operon in the natural lactose uptake system. Biophysical
 Journal, 112(9):1984-1996, 2017.
 
 ## Methodological studies and enhancements of Data2Dynamics
+
+[1] H. Hass, C. Kreutz, J. Timmer, and D. Kaschek. Fast integration-based prediction
+bands for ordinary dierential equation models. Bioinformatics, 32(8):1204-1210,
+2015.
+
+[2] S. Hug, A. Raue, J. Hasenauer, J. Bachmann, U. Klingmuller, J. Timmer, and
+F. Theis. High-dimensional Bayesian parameter estimation: Case study for a model
+of JAK2/STAT5 signaling. Mathematical Biosciences, 246(2):293-304, 2013.
+
+[3] A. Kazeroonian, F. Frohlich, A. Raue, F. J. Theis, and J. Hasenauer. CERENA:
+ChEmical REaction Network Analyzer|a toolbox for the simulation and analysis
+of stochastic chemical kinetics. PloS ONE, 11(1):e0146732, 2016.
+
+[4] C. Kreutz. An easy and ecient approach for testing identiability. Bioinformatics,
+1:9, 2018.
+
+[5] C. Kreutz, A. Raue, D. Kaschek, and J. Timmer. Prole likelihood in systems
+biology. FEBS Journal, 280(11):2564-2571, 2013.
+
+[6] C. Kreutz, A. Raue, and J. Timmer. Likelihood based observability analysis and
+condence intervals for predictions of dynamic models. BMC Systems Biology,
+6:120, 2012.
+
+[7] C. Kreutz, A. Raue, and J. Timmer. Statistics for model calibration. In Multiple
+Shooting and Time Domain Decomposition Methods, pages 355-375. Springer, 2015.
+
+[8] T. Maiwald, H. Hass, B. Steiert, J. Vanlier, R. Engesser, A. Raue, F. Kipkeew,
+H. H. Bock, D. Kaschek, C. Kreutz, et al. Driving the model to its limit: Prole
+likelihood based model reduction. PloS ONE, 11(9):e0162366, 2016.
+
+[9] A. Raue, V. Becker, U. Klingmuller, and J. Timmer. Identiability and observability
+analysis for experimental design in non-linear dynamical models. Chaos,
+20(4):045105, 2010.
+
+[10] A. Raue, J. Karlsson, M. Saccomani, M. Jirstrand, and J. Timmer. Comparison
+of approaches for parameter identiability analysis of biological systems. Bioinfor-
+matics, 30(10):1440-1448, 2014.
+
+[11] A. Raue, C. Kreutz, T. Maiwald, U. Klingmuller, and J. Timmer. Addressing
+parameter identiability by model-based experimentation. IET Systems Biology,
+5(2):120-130, 2011.
+
+[12] A. Raue, C. Kreutz, F. Theis, and J. Timmer. Joining forces of Bayesian and
+frequentist methodology: A study for inference in the presence of non-identiability.
+Philosophical Transactions of the Royal Society A, 371:20110544, 2013.
+
+[13] A. Raue, M. Schilling, J. Bachmann, A. Matteson, M. Schelker, D. Kaschek, S. Hug,
+C. Kreutz, B. Harms, F. Theis, U. Klingmuller, and J. Timmer. Lessons learned
+from quantitative dynamical modeling in systems biology. PLoS ONE, 8(9):e74335,
+2013.
+
+[14] A. Raue, B. Steiert, M. Schelker, C. Kreutz, T. Maiwald, H. Hass, J. Vanlier,
+C. Tonsing, L. Adlung, R. Engesser, W. Mader, T. Heinemann, J. Hasenauer,
+M. Schilling, T. Hofer, E. Klipp, F. Theis, U. Klingmuller, B. Schoeberl, and J. Timmer.
+Data2Dynamics: A modeling environment tailored to parameter estimation
+in dynamical systems. Bioinformatics, 31(21):3558-3560, 2015.
+
+[15] M. Schelker, A. Raue, J. Timmer, and C. Kreutz. Comprehensive estimation of
+input signals and dynamical parameters in biochemical reaction networks. Bioin-
+formatics, 28(18):i522-i528, 2012.
+
+[16] B. Steiert, J. Timmer, and C. Kreutz. L1 regularization facilitates detection of cell
+type-specic parameters in dynamical systems. Bioinformatics, 32(17):i718-i726,
+2016.
+
+[17] C. Toensing, J. Timmer, and C. Kreutz. Cause and cure of sloppiness in ordinary
+dierential equation models. Physical Review E, 90:023303, 2014.
