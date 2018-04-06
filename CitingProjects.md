@@ -12,16 +12,16 @@ estimation of gene regulatory networks. PLoS ONE, 7(7):e40052, 2012.
 VIVID exerts negative and positive control on light sensing to achieve
 adaptation. Molecular Systems Biology, 9(667):667, 2013.
 
-[4] K. Muller, R. Engesser, S. Metzger, S. Schulz, M. M. Kampf, M. Busacker, T. Steinberg,
-P. Tomakidi, M. Ehrbar, F. Nagy, J. Timmer, M. D. Zubriggen, and W.Weber.
+[4] K. Müller, R. Engesser, S. Metzger, S. Schulz, M. M. Kämpf, M. Busacker, T. Steinberg,
+P. Tomakidi, M. Ehrbar, F. Nagy, J. Timmer, M. D. Zubriggen, and W. Weber.
 A red/far-red light-responsive bi-stable toggle switch to control gene expression in
 mammalian cells. Nucleic Acids Research, 41(7):e77, 2013.
 
-[5] K. Muller, R. Engesser, S. Schulz, T. Steinberg, P. Tomakidi, C. C. Weber, R. Ulm,
+[5] K. Müller, R. Engesser, S. Schulz, T. Steinberg, P. Tomakidi, C. C. Weber, R. Ulm,
 J. Timmer, M. D. Zurbriggen, and W. Weber. Multi-chromatic control of mammalian
 gene expression and signaling. Nucleic Acids Research, 41(12):e124, 2013.
 
-[6] K. Muller, R. Engesser, J. Timmer, F. Nagy, M. D. Zurbriggen, and W. Weber.
+[6] K. Müller, R. Engesser, J. Timmer, F. Nagy, M. D. Zurbriggen, and W. Weber.
 Synthesis of phycocyanobilin in mammalian cells. Chemical Communications,
 49(79):8970-8972, 2013.
 
@@ -38,15 +38,15 @@ STAT5 dimerization by quantitative mass spectrometry and mathematical modeling.
 Journal of Proteome Research, 13(12):5685-94, 2014.
 
 [9] J. Kanodia, D. Chai, J. Vollmer, J. Kim, A. Raue, G. Finn, and B. Schoeberl.
-Deciphering the mechanism behind broblast growth factor (FGF) induced biphasic
-signal-response proles. Cell Communication and Signaling, 12:34, 2014.
+Deciphering the mechanism behind Fibroblast growth factor (FGF) induced biphasic
+signal-response profiles. Cell Communication and Signaling, 12:34, 2014.
 
 [10] P. Meyer, T. Cokelaer, D. Chandran, K. H. Kim, P.-R. Loh, G. Tucker, M. Lipson,
 B. Berger, C. Kreutz, A. Raue, et al. Network topology and parameter estimation:
 From experimental design methods to gene regulatory network kinetics using a
 community based approach. BMC Systems Biology, 8(1):13, 2014.
 
-[11] K. Muller, R. Engesser, J. Timmer, M. D. Zurbriggen, and W. Weber. Orthogonal
+[11] K. Müller, R. Engesser, J. Timmer, M. D. Zurbriggen, and W. Weber. Orthogonal
 optogenetic triple-gene control in Mammalian cells. ACS Synthetic Biology,
 3(11):796-801, 2014.
 
@@ -59,14 +59,11 @@ of hgf signaling by combining qualitative and quantitative modeling. PLoS comput
 
 [14] Y. Guan, M. Meurer, S. Raghavan, A. Rebane, J. R. Lindquist, S. Santos, I. Kats,
 M. W. Davidson, R. Mazitschek, T. E. Hughes, et al. Live-cell multiphoton 
-uorescence
-correlation spectroscopy with an improved large Stokes shift 
-uorescent
+fluorescence correlation spectroscopy with an improved large Stokes shift fluorescent
 protein. Molecular Biology of the Cell, 26(11):2054-2066, 2015.
 
 [15] H. Klett, M. Rodriguez-Fernandez, S. Dineen, L. R. Leon, J. Timmer, and F. J.
-Doyle. Modeling the in
-ammatory response in the hypothalamus ensuing heat
+Doyle. Modeling the inflammatory response in the hypothalamus ensuing heat
 stroke: Iterative cycle of model calibration, identiability analysis, experimental
 design and data collection. Mathematical Biosciences, 260:35-46, 2015.
 
@@ -105,8 +102,7 @@ M. Reisert, T. Lange, E. Fischer, and M. Bock. Initial investigation of glucose
 metabolism in mouse brain using enriched 17O-glucose and dynamic 17O-MRS.
 NMR in Biomedicine, 30(8), 2017.
 
-[23] P. Dutta, V. Devaraj, and B. Bose. A negative feedback regulates the 
-ow of signal
+[23] P. Dutta, V. Devaraj, and B. Bose. A negative feedback regulates the flow of signal
 through akt/mtorc1/s6k1 pathway. bioRxiv, page 147710, 2017.
 
 [24] H. Hass, F. Kipkeew, A. Gauhar, E. Bouche, P. May, J. Timmer, and H. H. Bock.
@@ -127,7 +123,7 @@ concentration-independent signal amplication. Journal of Biological Chemistry,
 
 [27] D. Kurzhunov, R. Borowiak, H. Hass, P. Wagner, A. J. Krat, J. Timmer, and
 M. Bock. Quantication of oxygen metabolic rates in Human brain with dynamic
-17O MRI: Prole likelihood analysis. Magnetic Resonance in Medicine, 78(3):1157-
+17O MRI: Profile likelihood analysis. Magnetic Resonance in Medicine, 78(3):1157-
 1167, 2017.
 
 [28] D. Kurzhunov, R. Borowiak, M. Reisert, A. J. Krat, A. C.  Ozen, and M. Bock. 3D
@@ -152,7 +148,7 @@ Proceedings of the National Academy of Sciences, 114(14):201620560, 2017.
 induction of the lac operon in the natural lactose uptake system. Biophysical
 Journal, 112(9):1984-1996, 2017.
 
-[33] C. Tönsing, J. Timmer, and C. Kreutz. Prole likelihood-based analyses of infectious
+[33] C. Tönsing, J. Timmer, and C. Kreutz. Profile likelihood-based analyses of infectious
 disease models. Statistical Methods in Medical Res., OnlineFirst/in press, 2018.
 
 [34] H. M. Beyer, R. Engesser, M. Horner, J. Koschmieder, P. Beyer, J. Timmer, M. D.
@@ -193,8 +189,7 @@ condence intervals for predictions of dynamic models. BMC Systems Biology,
 6:120, 2012.
 
 [4] M. Schelker, A. Raue, J. Timmer, and C. Kreutz. Comprehensive estimation of
-input signals and dynamical parameters in biochemical reaction networks. Bioin-
-formatics, 28(18):i522-i528, 2012.
+input signals and dynamical parameters in biochemical reaction networks. Bioinformatics, 28(18):i522-i528, 2012.
 
 [5] S. Hug, A. Raue, J. Hasenauer, J. Bachmann, U. Klingmuller, J. Timmer, and
 F. Theis. High-dimensional Bayesian parameter estimation: Case study for a model
@@ -213,8 +208,7 @@ frequentist methodology: A study for inference in the presence of non-identiabi
 Philosophical Transactions of the Royal Society A, 371:20110544, 2013.
 
 [9] A. Raue, J. Karlsson, M. Saccomani, M. Jirstrand, and J. Timmer. Comparison
-of approaches for parameter identiability analysis of biological systems. Bioinfor-
-matics, 30(10):1440-1448, 2014.
+of approaches for parameter identiability analysis of biological systems. Bioinformatics, 30(10):1440-1448, 2014.
 
 [10] C. Tönsing, J. Timmer, and C. Kreutz. Cause and cure of sloppiness in ordinary
 differential equation models. Physical Review E, 90:023303, 2014.
@@ -237,7 +231,7 @@ ChEmical REaction Network Analyzer|a toolbox for the simulation and analysis
 of stochastic chemical kinetics. PloS ONE, 11(1):e0146732, 2016.
 
 [15] T. Maiwald, H. Hass, B. Steiert, J. Vanlier, R. Engesser, A. Raue, F. Kipkeew,
-H. H. Bock, D. Kaschek, C. Kreutz, et al. Driving the model to its limit: Prole
+H. H. Bock, D. Kaschek, C. Kreutz, et al. Driving the model to its limit: Profile
 likelihood based model reduction. PloS ONE, 11(9):e0162366, 2016.
 
 [16] B. Steiert, J. Timmer, and C. Kreutz. L1 regularization facilitates detection of cell
