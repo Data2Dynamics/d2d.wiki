@@ -4,10 +4,11 @@
 
 [How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
 
-
 [Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
 
 [Features](https://github.com/Data2Dynamics/d2d/wiki/Features)
+
+[D2D in research projects](https://github.com/Data2Dynamics/d2d/wiki/CitingProjects)
 
 ## Further topics
 * [Installation and system requirements](Installation)
