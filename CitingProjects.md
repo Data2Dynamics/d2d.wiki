@@ -92,10 +92,10 @@ single and double phosphorylation. Science Signaling, 9(413):ra13, 2016.
 H. Hass, M. Wasch, M. E. Bohm, et al. Identication of cell type-specic dierences
 in erythropoietin receptor signaling in primary erythroid and lung cancer cells. PLoS
 Computational Biology, 12(8):e1005049, 2016.
+
 [20] M. Schelker, C. M. Mair, F. Jolmes, R.-W. Welke, E. Klipp, A. Herrmann,
 M. Flottmann, and C. Sieben. Viral RNA degradation and diusion act as a bottleneck
-for the in
-uenza A virus infection eciency. PLoS Computational Biology,
+for the influenza A virus infection eciency. PLoS Computational Biology,
 12(10):e1005075, 2016.
 
 [21] L. Adlung, S. Kar, M.-C. Wagner, B. She, S. Chakraborty, J. Bao, S. Lattermann,
@@ -147,16 +147,16 @@ Hahnel, S. Wolf, N. S. Mueller, et al. Model based targeting of IL-6-Induced in-
 ammatory responses in cultured primary hepatocytes to improve application of
 the JAK inhibitor ruxolitinib. Frontiers in Physiology, 8:775, 2017.
 
-[31] C. Tonsing, J. Timmer, and C. Kreutz. Prole likelihood based analyses of infectious
-disease models. Statistical Methods in Medical Res., to appear, 2017.
-
-[32] S. Vullo, G. Bonifacio, S. Roy, N. Johner, S. Berneche, and S. Kellenberger. Conformational
+[31] S. Vullo, G. Bonifacio, S. Roy, N. Johner, S. Berneche, and S. Kellenberger. Conformational
 dynamics and role of the acidic pocket in ASIC pH-dependent gating.
 Proceedings of the National Academy of Sciences, 114(14):201620560, 2017.
 
-[33] D. Zander, D. Samaga, R. Straube, and K. Bettenbrock. Bistability and nonmonotonic
+[32] D. Zander, D. Samaga, R. Straube, and K. Bettenbrock. Bistability and nonmonotonic
 induction of the lac operon in the natural lactose uptake system. Biophysical
 Journal, 112(9):1984-1996, 2017.
+
+[33] C. Tönsing, J. Timmer, and C. Kreutz. Prole likelihood-based analyses of infectious
+disease models. Statistical Methods in Medical Res., OnlineFirst/in press, 2018.
 
 [34] H. M. Beyer, R. Engesser, M. Horner, J. Koschmieder, P. Beyer, J. Timmer, M. D.
 Zurbriggen, and W. Weber. Synthetic biology makes polymer materials count.
@@ -219,11 +219,11 @@ Philosophical Transactions of the Royal Society A, 371:20110544, 2013.
 of approaches for parameter identiability analysis of biological systems. Bioinfor-
 matics, 30(10):1440-1448, 2014.
 
-[10] C. Toensing, J. Timmer, and C. Kreutz. Cause and cure of sloppiness in ordinary
-dierential equation models. Physical Review E, 90:023303, 2014.
+[10] C. Tönsing, J. Timmer, and C. Kreutz. Cause and cure of sloppiness in ordinary
+differential equation models. Physical Review E, 90:023303, 2014.
 
 [11] H. Hass, C. Kreutz, J. Timmer, and D. Kaschek. Fast integration-based prediction
-bands for ordinary dierential equation models. Bioinformatics, 32(8):1204-1210,
+bands for ordinary differential equation models. Bioinformatics, 32(8):1204-1210,
 2015.
 
 [12] C. Kreutz, A. Raue, and J. Timmer. Statistics for model calibration. In Multiple
