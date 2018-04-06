@@ -14,16 +14,16 @@ T. Christiansen, F. Georgi, N. Kurzawa, J. Meichsner, S. Rabe, A. Riedel, J. Sac
 J. Schessner, F. Schmidt, P. Walch, K. Niopek, T. Heinemann, R. Eils, and
 B. Di Ventura. Creating functional engineered variants of the single-module nonribosomal
 peptide synthetase IndC by T domain exchange. Molecular bioSystems,
-10(7):1709{18, 2014.
+10(7):1709-18, 2014.
 
 [4] H. M. Beyer, R. Engesser, M. Horner, J. Koschmieder, P. Beyer, J. Timmer, M. D.
 Zurbriggen, and W. Weber. Synthetic biology makes polymer materials count.
-Advanced Materials, 0(0):1800472, 2018.
+Advanced Materials, 1800472, 2018.
 
 [5] M. E. Boehm, L. Adlung, M. Schilling, S. Roth, U. Klingmuller, and W. D.
 Lehmann. Identication of isoform-specic dynamics in phosphorylation-dependent
 STAT5 dimerization by quantitative mass spectrometry and mathematical modeling.
-Journal of Proteome Research, 13(12):5685{94, 2014.
+Journal of Proteome Research, 13(12):5685-94, 2014.
 
 [6] R. Borowiak, W. Reichardt, D. Kurzhunov, C. Schuch, J. Leupold, A. J. Krat,
 M. Reisert, T. Lange, E. Fischer, and M. Bock. Initial investigation of glucose
@@ -48,7 +48,7 @@ M. W. Davidson, R. Mazitschek, T. E. Hughes, et al. Live-cell multiphoton
 uorescence
 correlation spectroscopy with an improved large Stokes shift 
 uorescent
-protein. Molecular Biology of the Cell, 26(11):2054{2066, 2015.
+protein. Molecular Biology of the Cell, 26(11):2054-2066, 2015.
 
 [11] H. Hass, F. Kipkeew, A. Gauhar, E. Bouche, P. May, J. Timmer, and H. H. Bock.
 Mathematical model of early Reelin-induced Src family kinase-mediated signaling.
@@ -73,23 +73,23 @@ signal-response proles. Cell Communication and Signaling, 12:34, 2014.
 Doyle. Modeling the in
 ammatory response in the hypothalamus ensuing heat
 stroke: Iterative cycle of model calibration, identiability analysis, experimental
-design and data collection. Mathematical Biosciences, 260:35{46, 2015.
+design and data collection. Mathematical Biosciences, 260:35-46, 2015.
 
 [16] A. Kulawik, R. Engesser, C. Ehlting, A. Raue, U. Albrecht, B. Hahn, W.-D.
 Lehmann, M. Gaestel, U. Klingmuller, D. Haussinger, et al. IL-1-induced and
 p38MAPK-dependent activation of the mitogen-activated protein kinase-activated
 protein kinase 2 (MK2) in hepatocytes: Signal transduction with robust and
 concentration-independent signal amplication. Journal of Biological Chemistry,
-292(15):6291{6302, 2017.
+292(15):6291-6302, 2017.
 
 [17] D. Kurzhunov, R. Borowiak, H. Hass, P. Wagner, A. J. Krat, J. Timmer, and
 M. Bock. Quantication of oxygen metabolic rates in Human brain with dynamic
-17O MRI: Prole likelihood analysis. Magnetic Resonance in Medicine, 78(3):1157{
+17O MRI: Prole likelihood analysis. Magnetic Resonance in Medicine, 78(3):1157-
 1167, 2017.
 
 [18] D. Kurzhunov, R. Borowiak, M. Reisert, A. J. Krat, A. C.  Ozen, and M. Bock. 3D
 CMRO2 mapping in human brain with direct 17O MRI: Comparison of conventional
-and proton-constrained reconstructions. Neuroimage, 155:612{624, 2017.
+and proton-constrained reconstructions. Neuroimage, 155:612-624, 2017.
 
 [19] C. Li, F. Cesbron, M. Oehler, M. Brunner, and T. Hofer. Frequency modulation of
 transcriptional bursting enables sensitive and rapid gene regulation. Cell Systems,
@@ -100,10 +100,10 @@ B. Steiert, S. Lattermann, M. Wasch, M. Stepath, M. S. Matter, M. Heikenwalder,
 K. Homann, D. Deharde, G. Damm, D. Seehofer, M. Muciek, N. Gretz, W. D.
 Lehmann, J. Timmer, and U. Klingmuller. Resolving the combinatorial complexity
 of Smad protein complex formation and its link to gene expression. Cell Systems,
-6(1):75{89, 2018.
+6(1):75-89, 2018.
 
 [21] N. Mende, E. E. Kuchen, M. Lesche, T. Grinenko, K. D. Kokkaliaris, H. Hanenberg,
-D. Lindemann, A. Dahl, A. Platz, T. Hofer, et al. CCND1{CDK4{mediated cell
+D. Lindemann, A. Dahl, A. Platz, T. Hofer, et al. CCND1-CDK4-mediated cell
 cycle progression provides a competitive advantage for human hematopoietic stem
 cells in vivo. Journal of Experimental Medicine, page 20150308, 2015.
 
@@ -128,11 +128,11 @@ gene expression and signaling. Nucleic Acids Research, 41(12):e124, 2013.
 
 [26] K. Muller, R. Engesser, J. Timmer, F. Nagy, M. D. Zurbriggen, and W. Weber.
 Synthesis of phycocyanobilin in mammalian cells. Chemical Communications,
-49(79):8970{8972, 2013.
+49(79):8970-8972, 2013.
 
 [27] K. Muller, R. Engesser, J. Timmer, M. D. Zurbriggen, and W. Weber. Orthogonal
 optogenetic triple-gene control in Mammalian cells. ACS Synthetic Biology,
-3(11):796{801, 2014.
+3(11):796-801, 2014.
 
 [28] Y. Murakawa, M. Hinz, J. Mothes, A. Schuetz, M. Uhl, E. Wyler, T. Yasuda,
 G. Mastrobuoni, C. C. Friedel, L. Dolken, et al. RC3H1 post-transcriptionally regulates
@@ -141,7 +141,7 @@ Communications, 6:7367, 2015.
 [29] T. Ryl, E. E. Kuchen, E. Bell, C. Shao, A. F. Florez, G. Monke, S. Gogolin,
 M. Friedrich, F. Lamprecht, F. Westermann, et al. Cell-cycle position of single
 MYC-driven cancer cells dictates their susceptibility to a chemotherapeutic drug.
-Cell Systems, 5(3):237{250, 2017.
+Cell Systems, 5(3):237-250, 2017.
 [30] M. Schelker, C. M. Mair, F. Jolmes, R.-W. Welke, E. Klipp, A. Herrmann,
 M. Flottmann, and C. Sieben. Viral RNA degradation and diusion act as a bottleneck
 for the in
@@ -176,6 +176,6 @@ Proceedings of the National Academy of Sciences, 114(14):201620560, 2017.
 
 [38] D. Zander, D. Samaga, R. Straube, and K. Bettenbrock. Bistability and nonmonotonic
 induction of the lac operon in the natural lactose uptake system. Biophysical
-Journal, 112(9):1984{1996, 2017.
+Journal, 112(9):1984-1996, 2017.
 
 ## Methodological studies and enhancements of Data2Dynamics
