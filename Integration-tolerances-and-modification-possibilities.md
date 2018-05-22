@@ -9,6 +9,8 @@ RTOL * |x_i| + ATOL , with internal state x_i.
 
 Changing tolerance values can help improve the speed or convergence of the optimiser by setting looser or tighter tolerances, respectively. Hence, there is a trade-off between fast integration and better chi2 estimates and sensitivities which can improve the optimisation.
 On the other hand, a tight tolerance (e.g. 1e-12) can lead to large integration times or even failures in the integration, since the tolerances can't be met with the lowest step size available.
+A typcial strategy is: the accuracy of numerical integration of the ODEs should be primarily controlled by reasonably setting the relative tolerance. Only in if some states are very close to zero, this might become too costly. In this case, absolute tolerance can/should take over. Absolute and relative error tolerance are connected via "OR" statements, i.e. only one of the two has to be satisfied. Absolute error tolerances are application-specific and can be chosen rather small since relative tolerances take over if states are large enough.
+
 The sensitivities of the ODE system, integrated simultaneous with the internal states, get the same relative tolerance whereas the absolute tolerance is set to ```ATOL/|p_i|``` for a sensitivity with parameter i.
 
 The crucial values for the model optimisation, chi2 and its sensitivities, are computed on the observations given in the model. Thus, a high scaling factor in the observation function can lead to loose tolerances of the optimisation.
@@ -23,3 +25,5 @@ for internal states and
 ar.config.atolV_sens = 1;
 ```
 for sensitivities. The range of the rescaled tolerances are hereby bounded to ```[1.e-4, 1.e-12]``` to preserve a good integration feasibility.
+
+Further details can be found in the documentation of SUNIDIALS CVODES.
