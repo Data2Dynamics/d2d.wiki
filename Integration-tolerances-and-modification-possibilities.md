@@ -26,4 +26,6 @@ ar.config.atolV_sens = 1;
 ```
 for sensitivities. The range of the rescaled tolerances are hereby bounded to ```[1.e-4, 1.e-12]``` to preserve a good integration feasibility.
 
-Further details can be found in the documentation of SUNIDIALS CVODES. Note that the tolerances only control the numerical error in a single integration step, i.e. between consecutive integration time points. The global error along a time course is usually much larger. A rough rule of thumb is to decrease the tolerances by a factor 1/100 to have a similar accuracy at the level of the whole time course.
+Note that the tolerances only control the numerical error in a single integration step, i.e. between consecutive integration time points. The global error along a time course is usually much larger. A rough rule of thumb is to decrease the tolerances by a factor 1/100 to have a similar accuracy at the level of the whole time course.
+
+Further details can be found in the documentation of SUNIDIALS CVODES. 
