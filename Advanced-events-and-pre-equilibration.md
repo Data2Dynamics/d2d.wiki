@@ -96,7 +96,7 @@ In order to find the appropriate condition for adding the event, we can invoke t
 	input_bas_inh = 1	
 ```
 
-Here, condition 2 and 3 have a different value for `input_bas_inh`, which represents an inhibition of basal activation and therefore correspond to a different steady state than condition 1. Also note that the model contains a step function; which requires us to invoke `arFindInputs`, to make sure that we reset the solver on the step function location.
+Here, condition 2 and 3 have a non-zero value for `input_bas_inh`, which represents an inhibition of basal activation and therefore correspond to a different steady state than condition 1. Also note that the model contains a step function; which requires us to invoke `arFindInputs`, to make sure that we reset the solver on the step function location.
 ```
 arFindInputs;
 ```
