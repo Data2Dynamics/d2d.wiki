@@ -32,7 +32,7 @@
 * [How to set up priors?](Priors_in_the_d2d_framework)
 * [How to set up steady state constraints?](How-to-set-up-steady-state-constraints) 
 * [How do I restart the solver upon a step input?](How_do_I_reset_the_solver_upon_a_step_input)
-* [How to deal with integrator tolerances?](Integration_tolerances_and_modification_possibilities)
+* [How to deal with integrator tolerances?](Integration%20tolerances%20and%20modification%20possibilities)
 * [How to implement a bolus injection?](How_to_implement_a_bolus_injection) 
 * [How to implement washing and an injection?](How_to_implement_washing_and_bolus_injection) 
 * [How to implement a moment ODE model?](How_to_implement_a_moment_ODE_model) 
