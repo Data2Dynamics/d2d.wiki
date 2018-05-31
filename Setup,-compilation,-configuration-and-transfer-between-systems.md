@@ -29,7 +29,7 @@ In addition to defining and compiling a model, there might be addional steps for
 
 Moreover, the **numerical algorithms might be configured** via serval options which are stored in `ar.config`.
 
-To be able to compare model, fits, parameter setting and numerical configurations, several **checksums **have been implemented:
+To be able to compare model, fits, parameter setting and numerical configurations, several **checksums** have been implemented:
 1. The model structure as used during compilation generates a unique checksum stored in `ar.checksum`. It is also part of the name of the compiled model stored in `ar.fkt`.
 2. The parameter configuration (`qLog10,qFit,lb,ub,type,mean,std`) is calculated in `arChecksumPara `and stored for every fit in `ar.fit.checksums.checkstr_parameters`.
 3. The numerical configuration (several fields below ar.config) is calculated in `arChecksumFitting `and stored for every fit in `ar.fit.checksums.checkstr_fitting`.
