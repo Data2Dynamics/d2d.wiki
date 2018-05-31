@@ -17,7 +17,7 @@ Definition and initialization of a model comprises the following steps:
 
 All these commands are stored including their arguments in `ar.setup`. This enables re-compilation, i.e. if a model is loaded and the binary compiled files are not available, they can be created in the same manner. To ensure that the data and model files were not changed in the meantime, backup files are created in the folders _Models/Backup/..._ and _Data/Backup/..._ The folder names conicide with the `ar.checksum` which uniquely labels model versions.
 
-arRecompile also enables transfer of models between computers and operating systems. Just copy a Results folder, load the model via `arLoad `and then call `arRecompile`.
+arRecompile also enables transfer of models between computers and operating systems. Just copy a Results folder, load the model via `arLoad `and then call `arRecompile`. Intermediate compilation steps which are available (folder _Compiled_) are reused to speed up compilation times.
 
 In addition to defining and compiling a model, there might be addional steps for setting up a model, e.g.
 * Defining lower and upper bounds via `arSetPars `or directly by changing `ar.lb` and/or `ar.ub`
