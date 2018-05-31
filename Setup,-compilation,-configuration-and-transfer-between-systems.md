@@ -1,11 +1,19 @@
 # Setup, compilation, configuration and transfer between systems
 
 Definition and initialization of a model comprises the following steps:
+
 `arInit`
+
 `arLoadModel(...) % one or serval calls`
+
 `...`
+
 `arLoadData(...) % one or several calls`
+
+`...`
+
 `arCompileAll`
+
 
 All these commands are stored including their arguments in `ar.setup`. This enables re-compilation, i.e. if a model is loaded and the binary compiled files are not available, they can be created in the same manner. To ensure that the data and model files were not changed in the meantime, backup files are created in the folders _Models/Backup/..._ and _Data/Backup/..._ The folder names conicide with the ar.checksum which uniquely labels model versions.
 
