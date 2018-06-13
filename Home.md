@@ -20,7 +20,7 @@
 * [L1 regularization](L1-regularization)
 * [Input estimation](Input-estimation)
 * [Uncertainty analysis](Uncertainty-analysis)
-* [MCMC]
+* [MCMC](MCMC Methods and Functions)
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
