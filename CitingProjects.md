@@ -1,6 +1,6 @@
-## Biological projects conducted with Data2Dynamics
+The following publications list biological and methodological projects, status of April 2018:
 
-Status of April 2018:
+## Biological projects conducted with Data2Dynamics
 
 [1] J. Bachmann, A. Raue, M. Schilling, M. Bohm, C. Kreutz, D. Kaschek, H. Busch,
 N. Gretz, W. Lehmann, J. Timmer, and U. Klingmuller. Division of labor by
