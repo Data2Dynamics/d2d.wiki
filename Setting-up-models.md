@@ -237,9 +237,29 @@ pSTAT5_au		"sd_STAT5_au"
 ### 1.9.1 Defining the measurement noise in the data sheet
 Sometimes, instead of using a parametrized function for the measurement noise, one like to directly specify the amount of noise calculated from replicates in the data sheet. Put these value in the data sheet with column header same as the observable name but with the addition `_std` (here e.g. `tSTAT5_au_std` and `pSTAT5_au_std`). Please note that these values will be interpreted as standard deviation of the data not as variance! An example for this usage can be found in the example application `/Example/Swameye_PNAS2003`.
 
-To activate this mode set the value `ar.config.fiterrors = -1`. `ar.config.fiterrors = 1` indicates the standard mode where the error model is used and estimated together with the dynamics. `ar.config.fiterrors = 0` indicates that the error model is used but not estimated, i.e. its parameters are fixed.
+The value of `ar.config.fiterrors ` controls how experimental error enter the calculations: 
 
-For the visual output, an alternative mode is available that shows the measurement noise as error bars on the data (set `ar.config.ploterrors = 1`) rather than noise model around the trajectories (default `ar.config.ploterrors = 0`).
+`ar.config.fiterrors = -1`:     Only experimental error bars used for fitting.
+
+`ar.config.fiterrors = 0`:      Use experimental errors by default and revert to the error model for data points that have no experimental error specified (This is the default).
+
+`ar.config.fiterrors = 1`:      Only the error model is used for fitting. Experimental errors specified in the data sheet are ignored.
+
+The visual output is controlled by the following flags:
+
+`ar.config.fiterror = 0`: Data is plotted as fitted.
+
+`ar.config.fiterror = -1`: Plot prediction bands as calculated by PPL.
+
+`ar.config.fiterror = -2`: Do not plot errors
+
+and
+
+`ar.config.ploterrors = 0`: Observables are plotted as fitted.
+`ar.config.ploterrors = 1`: Data uncertainty is plotted as error bar.
+`ar.config.ploterrors = 2`: Only error bands are plotted.
+
+
 
 In order to use multiple modes, set `ar.config.useFitErrorMatrix = 1` and specify the different modes in `ar.config.fiterrors_matrix(model index, data index)`. Accordingly, the different plotting modes can be specified in `ar.config.ploterrors_matrix(model index, data index)`. 
 
