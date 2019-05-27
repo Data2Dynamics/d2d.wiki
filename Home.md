@@ -39,6 +39,7 @@
 * [How to implement a moment ODE model?](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [How to run PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
 * [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
+* [How to implement parallelization of multi-start optimization?](Parallelization%20of%20multi%20start%20optimization)
 
 ## Applications
 [Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
