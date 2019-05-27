@@ -1,4 +1,6 @@
-In it's current state, Data2Dynamics only supports parallelization over experimental conditions but not over multi-start optimization runs. An easy way to implement such a parallelization is by starting multiple instances of MATLAB on one machine and have each of them run a small batch of the full number of multi-start optimization runs. In this article, we want to introduce you to this straightforward way of parallelization with a small example.
+In it's current state, Data2Dynamics only supports parallelization over experimental conditions, but not over multi-start optimization runs. An easy way to implement such a parallelization is by starting multiple instances of MATLAB on one machine and have each of them run a small batch of the full number of multi-start optimization runs. In this article, we want to introduce you to a straightforward way of implementing such a parallelization.
+
+For this, we need two additional files: A bash script `startup.sh` that opens a new MATLAB instance using screen, and a MATLAB script `doWork.m` that does the actual fitting. Examples for both these scripts are provided below.
 
 Let's first initialize D2D, load model and data, compile and save the workspace:
 ```matlab
@@ -17,7 +19,8 @@ multistart_runs = 15;
 parallel_instances = 4;
 ```
 
-The basic idea now is to have a bash script `startup.sh` that does start multiple instances of MATLAB that call a function `doWork.m`. For the latter, we need to store some variables in a configuration struct:
+We can extend the number of multi-start optimization runs to the next larger multiple of `parallel_instances = 4` without increasing the computation time. Store this and some other variables in a configuration struct `conf` that is later loaded by `doWork.m`:
+
 ```matlab
 conf.pwd = pwd;
 conf.d2dpath = fileparts(which('arInit.m'));
@@ -36,11 +39,13 @@ for icall = 1:parallel_instances
 end
 ```
 
-`startup.sh` now has to open multiple instances of matlab which can be realized using the `screen` command:
+I provided an example for `startup.sh` below. Since it contains the paths of MATLAB and D2D, make sure you put in the correct locations on your machine and that you have screen installed:
 ```bash
 screen -d -m /Applications/MATLAB_R2019a.app/bin/matlab -nodisplay -r "addpath('~/Projekte/d2d/arFramework3'); doWork('$1'); exit;"
 ```
-Make sure you put in the correct MATLAB and d2d path. The function `doWork.m` can look like this:
+
+The function `doWork.m` does the actual optimization. Keep in mind that optimization in `arFitLHS` is implemented parallelized over the experimental conditions. You may want to turn this off to reduce computational overhead. To do so, uncomment the lines `ar.config.useParallel = 0;`and `maxNumCompThreads(1);`:
+
 ```matlab
 function y = doWork(icall)
     icall = str2num(icall);
@@ -64,11 +69,4 @@ function y = doWork(icall)
     arSave(['par_result_' num2str(icall) '.mat'], 'ar');
 end
 ```
-Keep in mind that optimization is implemented parallelized over the experimental conditions. If you want to turn this parallelization off to reduce computational overhead, uncomment the lines `ar.config.useParallel = 0;`and `maxNumCompThreads(1);` in the function above.
-
 After all the calculation is finished, there should be `parallel_instances = 4` folders named `*_par_result_*` in `Results/`, each containing the results of `ceil(multistart_runs/parallel_instances) = 4` multi-start runs. These can be conveniently collected by using `arMergeFitsCluster('par_result')`. You can access the collected results in the folder named `Results/ClusterMerge_par_results_*`.
-
-
-
-
-
