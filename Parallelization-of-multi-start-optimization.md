@@ -53,6 +53,9 @@ function y = doWork(icall)
     arInit;
     arLoad(conf.workspace);
 
+    % ar.config.useParallel = 0;
+    % maxNumCompThreads(1);
+
     arFitLHS(conf.totNum/conf.parIn , icall); 
     % conf.totNum/conf.parIn is the number of fits each instance of MATLAB has to do
     % use icall as a random seed to make sure every instance fits for
@@ -61,9 +64,9 @@ function y = doWork(icall)
     arSave(['par_result_' num2str(icall) '.mat'], 'ar');
 end
 ```
+Keep in mind that optimization is implemented parallelized over the experimental conditions. If you want to turn this parallelization off to reduce computational overhead, uncomment the lines `ar.config.useParallel = 0;`and `maxNumCompThreads(1);` in the function above.
 
-After all the calculation is finished, there should be `parallel_instances = 4` folders named `*_par_result_*` in `Results/`, each containing the results of `ceil(multistart_runs/parallel_instances) = 4` multi-start runs. These can be conveniently collected by using `arMergeFitsCluster('par_result')`.
-
+After all the calculation is finished, there should be `parallel_instances = 4` folders named `*_par_result_*` in `Results/`, each containing the results of `ceil(multistart_runs/parallel_instances) = 4` multi-start runs. These can be conveniently collected by using `arMergeFitsCluster('par_result')`. You can access the collected results in the folder named `Results/ClusterMerge_par_results_*`.
 
 
 
