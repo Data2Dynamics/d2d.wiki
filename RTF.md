@@ -10,4 +10,5 @@ The transient functions have a sustained and a transient fraction and can descri
 
 For using `arFitLHS`, `arFits `had to be adapted in order to call `arFitTransient` instead of `arFit`. Moreover, reasonable bounds are required especially for the time-scales. This is done in `DefaultLbUbTransient*`. The meaning of the parameters is determined in `Initialize_FitTransient`. All these functions are in folder `arFramework3\Examples\ToyModels\TransientFunction_library`.
 
-
+## Examples:
+![Four fits of the RTF to data](https://github.com/Data2Dynamics/d2d/blob/master/arFramework3/Examples/ToyModels/TransientFunction/ExamplesRTF.PNG)
