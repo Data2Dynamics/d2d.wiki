@@ -21,6 +21,7 @@
 * [Input estimation](Input-estimation)
 * [Uncertainty analysis](Uncertainty-analysis)
 * [MCMC methods and functions](MCMC-Methods-and-Functions)
+* [Adapting the PLE Settings](Adapting-the-PLE-Settings)
 
 ## Frequently asked questions
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
