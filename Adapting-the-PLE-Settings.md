@@ -23,7 +23,7 @@ is met. Since $\chi^2(P_{Trial})$ certainly decreases after fitting, $\Delta$ ac
 In the current implementation, the default *step choice algorithm* proposes steps only in the profile parameter, leaving all other parameters unchanged.
 
 <p align="center">
-<img width="587" height="694" src="https://user-images.githubusercontent.com/60781115/74450061-ccad2800-4e7d-11ea-810f-16bac088108c.png">
+<img width="587" height="694" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/flowchartdirect.png" title="Direct Step Choice Flowchart">
 </p>
 
 ## Inert Step Choice
@@ -31,7 +31,7 @@ In the current implementation, the default *step choice algorithm* proposes step
 From theoretical considerations it seems promising to use prior information on the trajectory of the profile through parameter space to propose the next step. Such an alternative step choice is implemented simply by using the direction of the previously made step.
 
 <p align="center">
-<img width="660" height="750" src="https://user-images.githubusercontent.com/60781115/74450218-0aaa4c00-4e7e-11ea-9818-0cc99190f04d.png">
+<img width="660" height="750" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/flowchartinert.png" title="Inert Step Choice Flowchart">
 </p>
 
 The fact that this flowchart looks more involved than the last one is due to stability issues arising from changing many parameters at once in each step. Hence, although in theory such a step choice is simple, the implementation gets messy and this is bound to happen to any other algorithm proposing steps in various directions. 
@@ -56,7 +56,7 @@ Extensive testing of the inert step choice in comparison to the direct choice re
 * Due to optimization after each step being local, the existance of local optima may lead to *peaks* or *jumps* in the sampled profile, although a profile should always be continuous by definition. This can be fixed by use of the function `pleSmooth`, which *smoothens* these peaks to the true profile form.
 
 <p align="center">
-<img width="547" height="385" src="https://user-images.githubusercontent.com/60781115/74449898-8952b980-4e7d-11ea-8c4b-4f51f3bcdf7e.png">
+<img width="547" height="385" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/profilejumps.png" title="Occurence of Profile Discontinuities">
 </p>
 
 * In order to recover plots for individual profiles after they have already been calculated, use the function `plePlot`.
