@@ -31,7 +31,7 @@ In the current implementation, the default *step choice algorithm* proposes step
 From theoretical considerations it seems promising to use prior information on the trajectory of the profile through parameter space to propose the next step. Such an alternative step choice is implemented simply by using the direction of the previously made step.
 
 <p align="center">
-<img width="713" height="820" src="https://user-images.githubusercontent.com/60781115/74450218-0aaa4c00-4e7e-11ea-9818-0cc99190f04d.png">
+<img width="660" height="750" src="https://user-images.githubusercontent.com/60781115/74450218-0aaa4c00-4e7e-11ea-9818-0cc99190f04d.png">
 </p>
 
 The fact that this flowchart looks more involved than the last one is due to stability issues arising from changing many parameters at once in each step. Hence, although in theory such a step choice is simple, the implementation gets messy and this is bound to happen to any other algorithm proposing steps in various directions. 
