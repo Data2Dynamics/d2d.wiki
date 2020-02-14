@@ -26,12 +26,14 @@ In the current implementation, the default *step choice algorithm* proposes step
 <img width="587" height="694" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/flowchartdirect.png" title="Direct Step Choice Flowchart">
 </p>
 
+$dP_{new}$ becomes the dP_{last} for the next iteration, determining which parameter step is used as a first trial.
+
 ## Inert Step Choice
 
 From theoretical considerations it seems promising to use prior information on the trajectory of the profile through parameter space to propose the next step. Such an alternative step choice is implemented simply by using the direction of the previously made step.
 
 <p align="center">
-<img width="660" height="750" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/flowchartinert.png" title="Inert Step Choice Flowchart">
+<img width="570" height="690" src="https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/flowchartinert.png" title="Inert Step Choice Flowchart">
 </p>
 
 The fact that this flowchart looks more involved than the last one is due to stability issues arising from changing many parameters at once in each step. Hence, although in theory such a step choice is simple, the implementation gets messy and this is bound to happen to any other algorithm proposing steps in various directions. 
@@ -62,6 +64,8 @@ Extensive testing of the inert step choice in comparison to the direct choice re
 * In order to recover plots for individual profiles after they have already been calculated, use the function `plePlot`.
 
 * To suppress the plotting which happens in parallel to the profile sampling, set the flag `ar.ple.showCalculation = 0` . Especially for less time intensive models the relative difference in run time is appreciable.
+
+* In order to get a feeling of how parameter changes along the profile influence predicted model trajectories, use `arPLETrajectories`.
 
 * By setting the flag `ar.ple.allowbetteroptimum = 1` the profile calculation sets a new optimum if an optimum with smaller objective function value is found while scanning the parameter space by virtue of the profile calculation. In this context, *setting the new optimum* means that the corresponding parameters ar stored in `ar.p` and automatically used as the initials for the following profiles. Caution: A new optimum is only recognized if decreases the objective function by `ar.ple.optimset_tol`, which takes the value 0.1 by default.
 
