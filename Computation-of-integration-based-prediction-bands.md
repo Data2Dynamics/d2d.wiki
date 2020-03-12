@@ -24,16 +24,16 @@ arSetPars('sd_C_au',[],2);
 arFit();
 ```
 
-Subsequently, to obtain the prediction bands on all three states A, B and C, the function `doPPL` is used.
+Subsequently, to obtain the prediction bands on all three states A, B and C, the function `arPPL` is used.
 It takes the desired model as first input and the condition or data, dependent on the fifth flag (takeY).
 Also, the desired internal states for which PBs should be computed have to be stated as third input (in this case 1:3).
 In addition, a vector t can be added for which the complete validation profile should be calculated. In the final plot, black stars indicate the alpha thresholds of the hereby obtained prediction intervals.
 The first time point stated will be used as starting point of the integration.
 
-The doPPL statement in the Setup.m of the ABC toy example is given by
+The arPPL statement in the Setup.m of the ABC toy example is given by
 ```
 PPL_options('integrate',true)
-doPPL(1,1,1:3,linspace(0,100,11),1);
+arPPL(1,1,1:3,linspace(0,100,11),1);
 ```
 where integration is turned on in the options before the PPL script is executed.
 
