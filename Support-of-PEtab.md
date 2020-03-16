@@ -4,14 +4,9 @@ The SBML model definition is an established standard in the systems biology comm
 
 To make parameter optimization problems interchangeable between different toolboxes and programming languages, the  format **PEtab** (Parameter Estimation Tabulars, [Publication](tbd)). In general, the format consists of (exactly) one SBML-file describing the model, that is accompanied by several tab separated files (*.tsv) which describe the observation functions, the measurement values, condition specific settings, and the parameter settings for optimization. The standards of this data format are specified in full detail [here](https://petab.readthedocs.io/en/latest/).
 
-## Import PEtab
+## Importing PEtab files
 
-There are two different ways to utilize the import functionality of d2d:
-
-### 1. Fully automated
-
-The function `arImportPETab` by default gets specified following the naming conventions. For the given (or automatically detected) files, this function does the following in a automated manner:
-
+Import of a parameter estimation problem specified in PEtab is done via the function `arImportPEtab`. This replaces the calls of `arLoadModel`, `arLoadData`, `arCompileAll` contrary to the usual D2D workflow. The steps performed by `arImportPEtab` are the following: 
 * Read in the model.sbml file via `arParseSBML` and write a model.def file
 * Call `arLoadModel('model.def')`
 * Construct adequate `data` structs that are appended to the `ar.model`-struct via `arCreateDataStruct` and `arAddDataStruct`
@@ -20,9 +15,13 @@ The function `arImportPETab` by default gets specified following the naming conv
 * Call `arLoadParsPEtab` to load correct parameter values, bounds, etc..
 * perform preEquilibration (via `arSteadyState`) if specified
 
-### 2. Manually importing PEtab
 
-Of course, you can do the above steps also in an adequate script yourself. This might be required when your model has specific features that are (not yet) covered by `arImportPEtab`. A good understanding of d2d and the respective functions is therefore necessary.
+A script that loads the set of PEtab files `my_model.xml`, `my_observables.tsv`, `my_measurements.tsv`, `my_conditions.tsv`, `my_parameters.tsv` may look like this:
+
+```
+arInit
+arImportPEtab({'my_model','my_observables','my_measurements','my_conditions','my_parameters'}) % note the order of input arguments!
+```
 
 ## Tests
 
@@ -30,6 +29,6 @@ In the folder `Examples/ToyModels/PEtab_Tests` some small test scenarios describ
 
 ## Export PEtab
 
-_Warning! Exporting functionality is currently in beta state._
+_Export functionality is currently in beta state._
 
 For standard modeling projects, the goal is to automatically export your d2d modeling project into PEtab using `arExportPEtab`. This allows for compatibility with other modeling frameworks in a straightforward manner. 
