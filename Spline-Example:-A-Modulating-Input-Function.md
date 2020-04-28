@@ -1,5 +1,5 @@
 ## Summary ##
-In this example, it is demonstrated how a continuous input function can be estimated that modulates the right-hand side of an ODE in a time-dependent manner. The model used for demonstration purpose is an SEIR model. These models are frequently applied for modelling of the dynamics of diseases in a population. The example shows how the modulation of the infection rate can be estimated. Such a modulation might originate from political actions that aim containment, i.e. reduction of the infection rate.
+In this example, it is demonstrated how a continuous input function that modulates the right-hand side of an ODE in a time-dependent manner can be estimated without direct observations. The model used for demonstration purpose is an SEIR model. These models are frequently applied for describing the dynamics of infection diseases. In this context, the time-dependent modulation originates from political containment actions that reduces the infection rate.
 
 In particular, instead of a commont rate or reaction
 
