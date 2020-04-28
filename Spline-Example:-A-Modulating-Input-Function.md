@@ -3,8 +3,9 @@ In this example, it is demonstrated how a continuous input function can be estim
 
 In particular, instead of a commont rate or reaction
 
-` Susceptibles -> Exposed         	   CUSTOM "b * Infectious * Susceptibles"	"description"
-`
+```
+Susceptibles -> Exposed         	   CUSTOM "b * Infectious * Susceptibles"	"description"
+```
 
 it might be desired to have time dependent b, e.g. 
 
