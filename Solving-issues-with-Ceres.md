@@ -1,4 +1,5 @@
-D2D includes the Ceres solver from Google[ [1] ](http://ceres-solver.org/index.html). It can be chosen with
+D2D includes the Ceres solver from Google[ [1] ](http://ceres-solver.org/index.html). 
+Ceres is a toolbox of non-linear optimization algorithms. It can be chosen with
 ```matlab
 ar.config.optimizer = 10;
 ```
