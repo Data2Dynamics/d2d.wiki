@@ -126,6 +126,7 @@ Step functions, splines and user defined functions can be used as mathematical e
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable `t`.
+
 Discontinuous input require events for proper integration, [see here](https://github.com/Data2Dynamics/d2d/wiki/How-do-I-reset-the-solver-upon-a-step-input) and [here](https://github.com/Data2Dynamics/d2d/wiki/Advanced-events-and-pre-equilibration)
 
 
