@@ -35,6 +35,8 @@ This section contains a list of many advanced functionalities implemented in **D
 * [Moment ODE model](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [Priors](Priors%20in%20the%20d2d%20framework)
 * [Objective function, likelihood and chi-square in the D2D framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+* [Time delay modelling using the linear chain trick](Modeling-time-delays-using-the-linear-chain-trick)
+
 
 ### Computational methods
 
@@ -46,6 +48,8 @@ This section contains a list of many advanced functionalities implemented in **D
 * [PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
 * [Parallelization](Parallelization)
 * [Parallelization of multi start optimization](Parallelization-of-multi-start-optimization)
+* [bwCluster Calculations](Using-the-bwCluster)
+* [Optimization Guidelines](How-to-check-and-improve-optimization)
 
 ### Other Advanced Functionalities
 
@@ -58,6 +62,7 @@ This section contains a list of many advanced functionalities implemented in **D
 * [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 * [Solving issues with Ceres](Solving-issues-with-Ceres)
 * [Setup, compilation, configuration and transfer between systems](Setup,-compilation,-configuration-and-transfer-between-systems)
+* [Spline Example: A Modulating Input Function](https://github.com/Data2Dynamics/d2d/wiki/Spline-Example:-A-Modulating-Input-Function)
 * [Utilizing Example Collection](Utilizing-Example-Collection)
 * [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 
