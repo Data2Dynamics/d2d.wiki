@@ -8,7 +8,7 @@ There also is a [github page](https://github.com/Benchmarking-Initiative/Benchma
 
 ## Utilizing the example collection
 
-Arbitrary subsets of the Benchmark collection (or other subsets of the example folder) can be used to perform method comparisons and performance assessments regarding parameter estimation and uncertainty quantification across different models. Here, we give a showcase example in how such an analysis could be implemented using d2d functionality:
+Arbitrary subsets of the Benchmark collection (or other subsets of the example folder) can be used to perform method comparisons and performance assessments regarding parameter estimation and uncertainty quantification across different models. Here, we give a showcase example in how such an analysis could be implemented using D2D functionality:
 
 First, a copy of the chosen subset (here, the ten fastest) of the benchmark collection is moved to a new folder:
 ```
