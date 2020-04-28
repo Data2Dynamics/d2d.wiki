@@ -1,7 +1,7 @@
 ## Preface ##
 Often, the dynamics of the model should be in a steady state at the beginning of a simulation. This reflects the biological situation of cells being in a resting (i.e. unstimulated) state. D2D offers three approaches to deal with steady states; each of which have their own advantages and drawbacks:
 
-**Analytical steady states**: Analytical steady states via parameter transformations in the CONDITIONS field
+**Analytical steady states**: Analytical steady states via parameter transformations in the `CONDITIONS` section
 
 The steady state of an ODE system `\dot{x} = f(x)` can be calculated analytically by solving `0 = f(x)`. The solution can be implemented by specyfing the respective constrains the `CONDITIONS` section of the model or data `.def` file. When the analytical steady state is known, its usage is superior to pre-equiblibrating the system as it reduces the simulation workload. However, solving the ODE system by hand is only feasible for very simple systems. 
 
