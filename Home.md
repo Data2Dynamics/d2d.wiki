@@ -56,7 +56,6 @@
 
 ## Application Examples
 
-* [Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
 * [Brief summary of some application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
 * [Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
 * [Becker model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Becker_Science2010)
