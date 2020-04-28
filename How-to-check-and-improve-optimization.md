@@ -26,7 +26,7 @@ It is therefore essential to ensure that optimization works reliably.
 * Convergence problems can be seen usually in likelihood profiles, i.e. it should be checked whether the profiles are suffiently smooth
 * Look at the output of the optimization algorithm during a fit. This can be done by the option `ar.config.optim.Display = 'iter'`. Convergence problems are indicated by several iterations without improvement and then sudden large improvements. Similary, small improvements over many (>100) interations indicate convergence issues.
 
-## Where can optimization problems come from?
+## Cause and cure of optimization problems
 * Michalis-Menten and Hill-equations at the right hand side of the ODEs are difficult to be optimized because the derivative is close to zero if the dynamics (x) if far from K_D. The K_D constants can be put manually in the same range as x.
 * Integration over long time intervals can cause problems. If the data convers a time interval [t1,t2] with t1>>0 then consider shifting the times to t1=0.
 * Think about the integration tolerances `ar.config.atol` and `ar.config.rtol`. Both tolerances are usually linked with an OR, i.e. integration is performed in a way that either the absolute or relative tolerance is satisfied. `arCheckODETolerances `indicates how the residuals, the objective function etc changes if the tolerances are altered. Too small tolerances cause integration problems, to large tolerance decrease the performance of optimization.
