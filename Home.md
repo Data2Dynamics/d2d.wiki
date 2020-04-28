@@ -27,7 +27,7 @@
 * [L1 regularization](L1-regularization)
 * [Input estimation](Input-estimation)
 * [MCMC methods and functions](MCMC-Methods-and-Functions)
- * [Retarded Transient Function](RTF)
+* [Retarded Transient Function](RTF)
 
 ## Advanced Functionalities
 
@@ -51,6 +51,7 @@
 * [Parallelization of multi start optimization](Parallelization-of-multi-start-optimization)
 * [Solving issues with Ceres](Solving-issues-with-Ceres)
 * [Setup, compilation, configuration and transfer between systems](Setup,-compilation,-configuration-and-transfer-between-systems)
+* [Utilizing Example Collection](Utilizing-Example-Collection)
 * [What's the meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
 * [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 
