@@ -31,6 +31,7 @@ It is therefore essential to ensure that optimization works reliably.
 * Think about the integration tolerances `ar.config.atol` and `ar.config.rtol`. Both tolerances are usually linked with an OR, i.e. integration is performed in a way that either the absolute or relative tolerance is satisfied. `arCheckODETolerances `indicates how the residuals, the objective function etc changes if the tolerances are altered. Too small tolerances cause integration problems, to large tolerance decrease the performance of optimization.
 * Because of the course of dimensionality, parameters spaces can only be very sparsely sampled. Thus, for models with many parameters arFitLHS might require large sample sizes. Hence, it might be inefficient to run global multi-start optimization e.g. via arFitLHS "every time". Try to combine it with `arLocalLHS`.
 * `pleIterativeUntilConvergence` performs profile likelihood calculation until no better optimum is found during calculation of the profiles.
+* If error parameters are fitted, try to prevent that an error is fitted close to zero.
 
 ## Literature
 [Lessons Learned from Quantitative Dynamical Modeling in Systems Biology](https://doi.org/10.1371/journal.pone.0074335)
