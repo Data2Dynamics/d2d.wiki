@@ -35,6 +35,7 @@ It is therefore essential to ensure that optimization works reliably.
 * `pleIterativeUntilConvergence` performs profile likelihood calculation until no better optimum is found during calculation of the profiles.
 * If error parameters are fitted, try to prevent that an error is fitted close to zero.
 * Check initial conditions and exploit steady state equations where it is possible.
+* Consider using `arLoadPars` to not loose your last best fit.
 
 
 ## Literature
