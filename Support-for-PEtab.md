@@ -27,7 +27,7 @@ arImportPEtab({'my_model','my_observables','my_measurements','my_conditions','my
 
 In the folder `Examples/ToyModels/PEtab_Tests` some small test scenarios describing parameter optimization problems are defined. The script `TestFeature.m` will perform the tests and checks for agreement with provided values of likelihood and chi2 as well as some simulation results. The [test suite](https://github.com/PEtab-dev/petab_test_suite) was proposed in the publication to resemble a sequence of minimal examples to check the support of the PETab format.
 
-## Export PEtab
+## Exporting PEtab files
 
 _Export functionality is currently in beta state._
 
