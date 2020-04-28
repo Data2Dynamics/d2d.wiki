@@ -57,7 +57,7 @@
 
 ## Application Examples
 
-* [Brief summary of some application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
+* [Overview of application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
 * [Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
 * [Becker model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Becker_Science2010)
 * [Beer model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Beer_MolBioSyst2014)
