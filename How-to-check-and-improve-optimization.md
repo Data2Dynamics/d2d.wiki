@@ -24,7 +24,7 @@ It is therefore essential to ensure that optimization works reliably.
 ## Checks for reliable optimization
 * Convergence can be checked by multi-start optimization e.g. by `arFitLHS` or `arLocalLHS`.
 * Convergence problems can be seen usually in likelihood profiles, i.e. it should be checked whether the profiles are suffiently smooth
-* Look at the output of the optimization algorithm during a fit. This can be done by the option `ar.config.optim.Display = 'iter'`. Convergence problems 
+* Look at the output of the optimization algorithm during a fit. This can be done by the option `ar.config.optim.Display = 'iter'`. Convergence problems are indicated by several iterations without improvement and then sudden large improvements. Similary, small improvements over many (>100) interations indicate convergence issues.
 
 ## Where can optimization problems come from?
 * Michalis-Menten and Hill-equations at the right hand side of the ODEs are difficult to be optimized because the derivative is close to zero if the dynamics (x) if far from K_D. The K_D constants can be put manually in the same range as x.
@@ -36,6 +36,7 @@ It is therefore essential to ensure that optimization works reliably.
 * If error parameters are fitted, try to prevent that an error is fitted close to zero.
 * Check initial conditions and exploit steady state equations where it is possible.
 * Consider using `arLoadPars` to not loose your last best fit.
+* Sometime the model trajectory has an extremly fast dynamic that looks like steps or peaks. Such systems are difficult to be intergrated numerically. Is this behavior intended? If the time points of such immediate changes are known, adding events might be an option (see `arAddEvent`). Restricting the parameters to reasonable ranges or adding weak priors (for parameters or derived variables) might be an option. If the time point is only roughly known, one can add an auxilliary state that oscillates or has a sigmoidal shape and indirectly prevents too large steps of the integrator at the problematic time interval.
 
 
 ## Literature
