@@ -7,7 +7,7 @@ X3 -> X4   CUSTOM "k_delay * X3"
 X4 -> B    CUSTOM "k_out * X4"
 ```
 
-For an infinite number of chain states, this technique is equivalent to a delay differential equations. The shorter the chain, the more smeared out the time course of `B` becomes with respect to `A`. However, a large number of chain states can unnecessarily increase model complexity and introduce large degrees of stiffness which increases computational cost. It is therefore desirable to not use overly long chains. To find the optimal size of the number of states (the chain length), one can apply the iterative algorithm described in [Hauber et al., 2019](https://doi.org/10.1093/bioinformatics/btz838): 
+For an infinite number of chain states, this technique is equivalent to a delay differential equations. The shorter the chain, the more smeared out the time course of `B` becomes with respect to `A`. However, a large number of chain states can unnecessarily increase model complexity and introduce large degrees of stiffness which increases computational cost. It is therefore desirable to not use overly long chains. To find the optimal size of the number of states (the chain length), one can apply the iterative algorithm described in [Hauber et al., 2020](https://doi.org/10.1093/bioinformatics/btz838): 
 
 Chose a arbitrary (not too low) chain length and introduce the auxiliary parameter ´k_skip´ that replaces ´k_delay´ in one of the equations:
 ```
