@@ -2,7 +2,6 @@
 
 ## General Information
 
-**Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
 * [Features](https://github.com/Data2Dynamics/d2d/wiki/Features)
 * [How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
 * [D2D in research projects](https://github.com/Data2Dynamics/d2d/wiki/CitingProjects)
