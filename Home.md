@@ -7,8 +7,9 @@
 * [How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
 * [D2D in research projects](https://github.com/Data2Dynamics/d2d/wiki/CitingProjects)
 
-
 ## Basic Introduction
+
+This section contains articles which facilitate getting started with **d2d**.
 
 * [Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
 * [Installation and system requirements](Installation)
@@ -19,7 +20,11 @@
 * [What are the most important functions?](What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
 * [Uncertainty analysis](Uncertainty-analysis)
 
-## Methods
+## Advanced Functionalities
+
+This section contains a list of many advanced functionalities implemented in **d2d**.
+
+### Statistical Methods
 
 * [Estimating Prediction Uncertainty](Estimating-Prediction-Uncertainty)
 * [Computation of integration-based prediction bands](Computation%20of%20integration-based%20prediction%20bands)
@@ -28,33 +33,38 @@
 * [Input estimation](Input-estimation)
 * [MCMC methods and functions](MCMC-Methods-and-Functions)
 * [Retarded Transient Function](RTF)
+* [Moment ODE model](How%20to%20implement%20a%20moment%20ODE%20model) 
+* [Priors](Priors%20in%20the%20d2d%20framework)
+* [Objective function, likelihood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
 
-## Advanced Functionalities
+### Computational methods
 
 * [Adapting the PLE Settings](Adapting-the-PLE-Settings)
-* [Advanced events and pre-equilibration](Advanced%20events%20and%20pre-equilibration)
-* [Distributed computing](Distributed-Computing)
-* [Priors](Priors%20in%20the%20d2d%20framework)
-* [Steady state constraints](How%20to%20set%20up%20steady%20state%20constraints) 
 * [Resetting the solver upon step input](How%20do%20I%20reset%20the%20solver%20upon%20a%20step%20input)
 * [Integrator Tolerances](Integration%20tolerances%20and%20modification%20possibilities)
-* [Bolus injection](How%20to%20implement%20a%20bolus%20injection) 
-* [Bolus injection and washing](How%20to%20implement%20washing%20and%20bolus%20injection) 
-* [Moment ODE model](How%20to%20implement%20a%20moment%20ODE%20model) 
-* [PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
-* [PEtab support](https://github.com/Data2Dynamics/d2d/wiki/Support-for-PEtab)
-* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
+* [Meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
 * [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
-* [Objective function, likelhood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+* [PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
 * [Parallelization](Parallelization)
 * [Parallelization of multi start optimization](Parallelization-of-multi-start-optimization)
+
+### Other Advanced Functionalities
+
+* [Advanced events and pre-equilibration](Advanced%20events%20and%20pre-equilibration)
+* [Distributed computing](Distributed-Computing)
+* [Steady state constraints](How%20to%20set%20up%20steady%20state%20constraints) 
+* [Bolus injection](How%20to%20implement%20a%20bolus%20injection) 
+* [Bolus injection and washing](How%20to%20implement%20washing%20and%20bolus%20injection) 
+* [PEtab support](https://github.com/Data2Dynamics/d2d/wiki/Support-for-PEtab)
+* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 * [Solving issues with Ceres](Solving-issues-with-Ceres)
 * [Setup, compilation, configuration and transfer between systems](Setup,-compilation,-configuration-and-transfer-between-systems)
 * [Utilizing Example Collection](Utilizing-Example-Collection)
-* [What's the meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
 * [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 
 ## Application Examples
+
+This section contains some examples of models for which **d2d** was or can be utilized. 
 
 * [Overview of application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
 * [Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
