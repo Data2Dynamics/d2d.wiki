@@ -1,37 +1,39 @@
 # Data2Dynamics Software
 
+## General Information
+
 **Contact:** Andreas Raue - <andreas.raue@fdm.uni-freiburg.de>
+* [Features](https://github.com/Data2Dynamics/d2d/wiki/Features)
+* [How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
+* [D2D in research projects](https://github.com/Data2Dynamics/d2d/wiki/CitingProjects)
 
-[How to cite D2D?](https://github.com/Data2Dynamics/d2d/wiki/Citating-Data2Dynamics)
 
-[Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
+## Basic Introduction
 
-[Features](https://github.com/Data2Dynamics/d2d/wiki/Features)
-
-[D2D in research projects](https://github.com/Data2Dynamics/d2d/wiki/CitingProjects)
-
-## Further topics
+* [Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
 * [Installation and system requirements](Installation)
-* [Setting up models](Setting%20up%20models)
 * [First steps](First%20steps)
-* [Advanced events and pre-equilibration](Advanced%20events%20and%20pre-equilibration)
-* [Computation of integration-based prediction bands](Computation%20of%20integration-based%20prediction%20bands)
-* [Distributed computing](Distributed-Computing)
-* [L1 regularization](L1-regularization)
-* [Input estimation](Input-estimation)
-* [Uncertainty analysis](Uncertainty-analysis)
-* [MCMC methods and functions](MCMC-Methods-and-Functions)
-* [Adapting the PLE Settings](Adapting-the-PLE-Settings)
-* [Estimating Prediction Uncertainty](Estimating-Prediction-Uncertainty)
-
-## Frequently asked questions
+* [Setting up models](Setting%20up%20models)
 * [How is the architecture of the code and the most important commands?](CodeArchitecture)
 * [What are the most important fields of the global variable ar?](What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
 * [What are the most important functions?](What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
-* [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
-* [Objective function, likelhood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
-* [What's the meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
-* [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
+* [Uncertainty analysis](Uncertainty-analysis)
+
+## Methods
+
+* [Estimating Prediction Uncertainty](Estimating-Prediction-Uncertainty)
+* [Computation of integration-based prediction bands](Computation%20of%20integration-based%20prediction%20bands)
+* [Discrete Sampling of True Prediction Bands](Discrete-Sampling-of-True-Prediction-Bands)
+* [L1 regularization](L1-regularization)
+* [Input estimation](Input-estimation)
+* [MCMC methods and functions](MCMC-Methods-and-Functions)
+ * [Retarded Transient Function](RTF)
+
+## Advanced Functionalities
+
+* [Adapting the PLE Settings](Adapting-the-PLE-Settings)
+* [Advanced events and pre-equilibration](Advanced%20events%20and%20pre-equilibration)
+* [Distributed computing](Distributed-Computing)
 * [How to set up priors?](Priors%20in%20the%20d2d%20framework)
 * [How to set up steady state constraints?](How%20to%20set%20up%20steady%20state%20constraints) 
 * [How do I restart the solver upon a step input?](How%20do%20I%20reset%20the%20solver%20upon%20a%20step%20input)
@@ -40,14 +42,22 @@
 * [How to implement washing and an injection?](How%20to%20implement%20washing%20and%20bolus%20injection) 
 * [How to implement a moment ODE model?](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [How to run PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
-* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 * [How to implement parallelization of multi-start optimization?](Parallelization%20of%20multi%20start%20optimization)
 * [How to read in PEtab files?](https://github.com/Data2Dynamics/d2d/wiki/Support-for-PEtab)
+* [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
+* [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
+* [Objective function, likelhood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+* [Parallelization](Parallelization)
+* [Parallelization of multi start optimization](Parallelization-of-multi-start-optimization)
+* [Solving issues with Ceres](Solving-issues-with-Ceres)
+* [Setup, compilation, configuration and transfer between systems](Setup,-compilation,-configuration-and-transfer-between-systems)
+* [What's the meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
+* [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 
-## Applications
-[Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
+## Application Examples
 
-[Brief summary of some application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
+* [Application examples overview](https://github.com/Data2Dynamics/d2d/wiki/Application-Examples-Overview)
+* [Brief summary of some application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
 * [Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
 * [Becker model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Becker_Science2010)
 * [Beer model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Beer_MolBioSyst2014)
