@@ -116,6 +116,8 @@ SAv             C   "units/cell"   "conc."   "k3"
 * The 5th argument specify the mathematical expression of the input function (here `"k1*exp(-k2*t)"` is an exponential decay and `"k3"` is a constant with unknown value).
 
 Sometimes the input function should account for a change in the value of a dynamic variable, see the [bolus injection example](https://github.com/Data2Dynamics/d2d/wiki/How-to-implement-a-bolus-injection).
+Input estimation is described [here](https://github.com/Data2Dynamics/d2d/wiki/Input-estimation)
+
 
 ### 1.5.1 Step functions, cubic splines and user defined functions
 Step functions, splines and user defined functions can be used as mathematical expression of the input function.
@@ -124,6 +126,8 @@ Step functions, splines and user defined functions can be used as mathematical e
 
 * `"step1(t, level1, switch_time, level2)"` giving a simple step function at the value `switch_time` of the independent variable (usually time).
 * `"step2(t, level1, switch_time1, level2, switch_time2, level3)"` giving a double step function at the values `switch_time1/2` of the independent variable `t`.
+Discontinuous input require events for proper integration, [see here](https://github.com/Data2Dynamics/d2d/wiki/How-do-I-reset-the-solver-upon-a-step-input) and [here](https://github.com/Data2Dynamics/d2d/wiki/Advanced-events-and-pre-equilibration)
+
 
 **Smooth step functions** can be defined by:
 
