@@ -8,7 +8,7 @@
 
 ## Basic Introduction
 
-This section contains articles which facilitate getting started with **d2d**.
+This section contains articles which facilitate getting started with **D2D**.
 
 * [Video illustrating fitting](https://github.com/Data2Dynamics/d2d/wiki/Introduction-Video)
 * [Installation and system requirements](Installation)
@@ -21,7 +21,7 @@ This section contains articles which facilitate getting started with **d2d**.
 
 ## Advanced Functionalities
 
-This section contains a list of many advanced functionalities implemented in **d2d**.
+This section contains a list of many advanced functionalities implemented in **D2D**.
 
 ### Statistical Methods
 
@@ -34,7 +34,7 @@ This section contains a list of many advanced functionalities implemented in **d
 * [Retarded Transient Function](RTF)
 * [Moment ODE model](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [Priors](Priors%20in%20the%20d2d%20framework)
-* [Objective function, likelihood and chi-square in the d2d framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
+* [Objective function, likelihood and chi-square in the D2D framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
 
 ### Computational methods
 
@@ -42,7 +42,7 @@ This section contains a list of many advanced functionalities implemented in **d
 * [Resetting the solver upon step input](How%20do%20I%20reset%20the%20solver%20upon%20a%20step%20input)
 * [Integrator Tolerances](Integration%20tolerances%20and%20modification%20possibilities)
 * [Meaning of ar.config.fiterrors?](Meaning%20of%20ar.config.fiterrors)
-* [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
+* [Optimization algorithms available in the D2D-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
 * [PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
 * [Parallelization](Parallelization)
 * [Parallelization of multi start optimization](Parallelization-of-multi-start-optimization)
@@ -63,7 +63,7 @@ This section contains a list of many advanced functionalities implemented in **d
 
 ## Application Examples
 
-This section contains some examples of models for which **d2d** was or can be utilized. 
+This section contains some examples of models for which **D2D** was or can be utilized. 
 
 * [Overview of application examples](https://github.com/Data2Dynamics/d2d/wiki/Example%20models%20in%20D2D)
 * [Bachmann model in more detail](https://github.com/Data2Dynamics/d2d/wiki/Bachmann_MSB2011)
