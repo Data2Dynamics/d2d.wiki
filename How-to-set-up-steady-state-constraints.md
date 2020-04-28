@@ -5,7 +5,7 @@ Often, the dynamics of the model should be in a steady state at the beginning of
 
 The steady state of an ODE system `\dot{x} = f(x)` can be calculated analytically by solving `0 = f(x)`. The solution can be implemented by specyfing the respective constrains the `CONDITIONS` section of the model or data `.def` file. When the analytical steady state is known, its usage is superior to pre-equiblibrating the system as it reduces the simulation workload. However, solving the ODE system by hand is only feasible for very simple systems. 
 
-The python tool [ODESS](http://sysbio.uni-freiburg.de/mrosen/) ([Rosenblatt et al., 2016](https://doi.org/10.3389/fcell.2016.00041)) is available to analytically determine steady states of ODE systems. To use it from d2d, the model must be exported as a stochiometric matrix in `csv` format, which can be achieved by running `arExportModelToDmod` after compilation.  
+The python tool [ODESS](http://sysbio.uni-freiburg.de/mrosen/) ([Rosenblatt et al., 2016](https://doi.org/10.3389/fcell.2016.00041)) is available to analytically determine steady states of ODE systems. To use it from d2d, the model must be exported as a stochiometric matrix in `csv` format, which can be achieved by running `arExportModelToDmod` after compilation. A file with the name ´[model name]_model.csv´ will be written that contains the stoichiometric matrix and can be used as the input argument for ODESS. 
 
 **Pre-equilibration based steady states**: Steady state imposition by equilibrating the system to steady state.
 
