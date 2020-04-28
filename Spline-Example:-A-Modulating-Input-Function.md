@@ -40,16 +40,12 @@ In the model definition file, the implementation reads
 
 ```
 INPUTS
-
 InputSpline    C   1	1  "spline10(t, 0.0, 5, 10.0, sp2, 20.0, sp3, 30.0, sp4, 40.0, sp5, 50.0, sp6, 60.0, sp7, 80.0, sp8, 150.0, sp9, 400.0, 5, 0, 0.0)"
-
 ...
 
 DERIVED
-
 b_time_dependence      C   "N"   "N"   "0.5*(1+(1-exp(-InputSpline))/(1+exp(-InputSpline)))"
 ```
-
 Note, that the spline has ten knots, at t=0, 10, 20, 30, 40, 50, 60, 80, 150, 400 but only 8 free parameters. The first and the last spline parameters are set to 5 because f(5) is close to one. This was a further intended constaint of the model.
 
 ### Switch to constant input
