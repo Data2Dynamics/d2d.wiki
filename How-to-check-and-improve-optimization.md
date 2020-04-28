@@ -10,6 +10,13 @@ Parameter optimization of ODE models is challenging because
 
 It is therefore essential to ensure that optimization works reliably.
 
+## Guidelines for reliable optimization
+* Apply multistart-optimization (e.g. `arFitLHS`)  in order to guarantee that 
+** the optimization algorithms converges (at least locally), i.e. an optimum is found repeatedly
+** a found optimum is indeed (likeli) the global one
+
+
+
 ## Checks for reliable optimization
 
 
