@@ -18,6 +18,8 @@ where `b_time_dependence` denotes a cumstom function of time.
 The aim of this example is not having a realistic model and a common parametrization from literature. 
 Instead, the model is rather simple for demonstrating capabilities of D2D in input estimation.
 
+The implementation is available in folder > Examples/ToyModels/SplineExample_InputModulation
+
 ## The illustration problem
 In the example, the infection rate is known to be time dependent due to containmenta actions but the functional form is unknown. Moreover, the infection rate is not observed directly. Only the infected people termed "Infectious" are observed. 
 
