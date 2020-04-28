@@ -42,7 +42,6 @@
 * [How to implement washing and an injection?](How%20to%20implement%20washing%20and%20bolus%20injection) 
 * [How to implement a moment ODE model?](How%20to%20implement%20a%20moment%20ODE%20model) 
 * [How to run PLE calculations on a Cluster?](How%20to%20run%20PLE%20calculations%20on%20a%20Cluster)
-* [How to implement parallelization of multi-start optimization?](Parallelization%20of%20multi%20start%20optimization)
 * [How to read in PEtab files?](https://github.com/Data2Dynamics/d2d/wiki/Support-for-PEtab)
 * [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 * [Optimization algorithms available in the d2d-framework](Optimization%20algorithms%20available%20in%20the%20d2d-framework)
