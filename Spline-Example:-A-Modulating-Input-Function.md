@@ -1,3 +1,5 @@
+![Illustration Figure](https://raw.githubusercontent.com/wiki/Data2Dynamics/d2d/figures/Figure_ModulatingInputSpline_Example.PNG)
+
 ## Summary ##
 In this example, it is demonstrated how a continuous input function that modulates the right-hand side of an ODE in a time-dependent manner can be estimated without direct observations. The model used for demonstration purpose is an SEIR model. These models are frequently applied for describing the dynamics of infection diseases. In this context, the time-dependent modulation originates from political containment actions that reduces the infection rate.
 
