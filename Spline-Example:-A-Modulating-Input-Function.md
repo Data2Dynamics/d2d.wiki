@@ -3,12 +3,12 @@ In this example, it is demonstrated how a continuous input function can be estim
 
 In particular, instead of a commont rate or reaction
 
-` Susceptibles -> Exposed         	   CUSTOM "b * Infectious * Susceptibles"	"Susceptibles are infected"
+` Susceptibles -> Exposed         	   CUSTOM "b * Infectious * Susceptibles"	"description"
 `
 
 it might be desired to have time dependent b, e.g. 
 
-` Susceptibles -> Exposed         	   CUSTOM "b * b_time_dependence * Infectious * Susceptibles"	"Susceptibles are infected"
+` Susceptibles -> Exposed         	   CUSTOM "b * b_time_dependence * Infectious * Susceptibles"	"description"
 `
 
 The aim of this example is not having a realistic model and a common parametrization from literature. 
