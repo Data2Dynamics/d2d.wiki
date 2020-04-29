@@ -58,6 +58,7 @@ This section contains a list of many advanced functionalities implemented in **D
 * [Steady state constraints](How%20to%20set%20up%20steady%20state%20constraints) 
 * [Bolus injection](How%20to%20implement%20a%20bolus%20injection) 
 * [Bolus injection and washing](How%20to%20implement%20washing%20and%20bolus%20injection) 
+* [Partial differential equations](https://github.com/Data2Dynamics/d2d/wiki/Partial-differential-equations)
 * [PEtab support](https://github.com/Data2Dynamics/d2d/wiki/Support-for-PEtab)
 * [I get the error "Error C2011 'timespec': 'struct' type redefinition" while compiling](https://github.com/Data2Dynamics/d2d/wiki/I-get-the-error-"Error-C2011-'timespec':-'struct'-type-redefinition"-while-compiling)
 * [Solving issues with Ceres](Solving-issues-with-Ceres)
