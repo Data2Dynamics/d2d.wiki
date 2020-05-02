@@ -2,18 +2,6 @@
 
 ***
 
-#### Example Applications
-* [Epo receptor model in BaF3 cells](Becker_Science2010) - Becker et al., Science 2010
-* [IL-13 induced JAK2/STAT5 signaling model in MedB-1 cells](Raia_CancerResearch2011) - Raia et al., Cancer Research 2010
-* [Epo induced JAK2/STAT5 signaling model in CFU-E cells](Bachmann_MSB2011) - Bachmann et al., Molecular Systems Biology 2011
-* [Epo induced JAK2/STAT5 signaling model in CFU-E and H838 cells](Merkle_PCB2016) - Merkle et al., PLOS Computational Biology 2016
-* [Smad complex formation model after TGFb treatment of Hepa1.6 cells](https://github.com/Data2Dynamics/d2d/wiki/Lucarelli_TGFb_2017) - Lucarelli et al., Cell Systems 2017
-* [STAT5 activation model in BaF3-EpoR cells](Boehm_JProteomeRes2014) - Boehm et al., Journal of proteome research 2014
-* [JAK/STAT signaling model](Swameye_PNAS2003) - Swameye et al., PNAS 2003
-* [Indigoidine synthesis in *E. coli*](Beer_MolBioSyst2014) - Beer et al., Molecular BioSystems 2014
-
-***
-
 #### Further topics
 * [Installation and system requirements](Installation)
 * [Setting up models](Setting%20up%20models)
