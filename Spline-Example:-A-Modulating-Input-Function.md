@@ -36,7 +36,7 @@ In the context of ODE-modelling, one typical challenge of using splines is that 
 ### Restricting the range of the spline
 In our implemenation, the smoothing spline s(t) with 10 knots was linked with a sigmoidal function 
 
-> f(s) = 0.5*(1+(1-exp(-s))/(1+exp(-s)))*(1-s)
+> f(s) = exp(s)/(1+exp(s))
 
 This function f is zero for small s and one for large s.
 
@@ -48,7 +48,7 @@ InputSpline    C   1	1  "spline10(t, 0.0, 5, 10.0, sp2, 20.0, sp3, 30.0, sp4, 40
 ...
 
 DERIVED
-b_time_dependence      C   "N"   "N"   "0.5*(1+(1-exp(-InputSpline))/(1+exp(-InputSpline)))"
+b_time_dependence      C   "N"   "N"   "exp(InputSpline)/(1+exp(InputSpline))"
 ```
 Note, that the spline has ten knots, at t=0, 10, 20, 30, 40, 50, 60, 80, 150, 400 but only 8 free parameters. The first and the last spline parameters are set to 5 because f(5) is close to one. This was a further intended constaint of the model.
 
@@ -63,7 +63,7 @@ fixSpline         C  1  1  "step1(t, 0, tLast, 1)"
 ...
 
 DERIVED
-b_time_dependence  C   "N"   "N"   "0.5*(1+(1-exp(-InputSpline))/(1+exp(-InputSpline)))*(1-fixSpline) + fixSpline*0.5*(1+(1-exp(-InputSplineEnd))/(1+exp(-InputSplineEnd)))"
+b_time_dependence  C   "N"   "N"   "exp(InputSpline)/(1+exp(InputSpline))*(1-fixSpline) + fixSpline*exp(InputSplineEnd)/(1+exp(InputSplineEnd))"
 ```
 
 
