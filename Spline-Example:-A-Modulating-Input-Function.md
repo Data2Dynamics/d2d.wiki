@@ -22,14 +22,14 @@ Instead, the model is rather simple for demonstrating capabilities of D2D in inp
 
 The implementation is available in folder `Examples/ToyModels/SplineExample_InputModulation`
 
-## The illustration problem
-In the example, the infection rate is known to be time dependent due to containmenta actions but the functional form is unknown. Moreover, the infection rate is not observed directly. Only the infected people termed "Infectious" are observed. 
+## Illustration problem
+In the example, the infection rate is known to be time dependent due to containment actions but the functional form is unknown. Moreover, the infection rate is not observed directly. Only the infected people termed as "Infectious" are observed. 
 
-Smoothing splines are frequently applied for estimating smooth functional relationships. Splines are polynomials that are define in intervals and connected a the "knots" via boundary conditions that ensure a continuous up to the 2nd derivative.
+Smoothing splines are frequently applied for estimating smooth functional relationships. Splines are polynomials that are defined in intervals and connected at so-called "knots" via boundary conditions that ensure a continuity up to the 2nd derivative.
 
-The shape of a smoothing spline depends on the data and the degrees of freedoms, i.e. the number of knots. In our implementation, one knot corresponds to one parameter. A parametrization is chosen that the parameter depends on the value of the spline at each knot.
+The shape of a smoothing spline depends on the data and the degrees of freedom, i.e. the number of knots. In our implementation, one knot corresponds to one parameter. In D2D, parametrization is chosen that the parameter depends on the value of the spline at each knot.
 
-In the context of ODE-modelling, one typical challenge of using splines is that negative values should be prevented. This can be done by using the the spline as exponent, i.e. the input is given by 10^spline(t). In our context, the restrictions are even stronger because the spline should be within the range (0,1]. Moreover, it was intended for prediction purpose to switch-off the impact of the smoothing spline after the last observation.
+In the context of ODE-modelling, one typical challenge of using splines as input functions is that negative values should be prevented. This can be done by using the spline as exponent, i.e. the input that enters to the right hand side of the ODEs is given by 10^spline(t). In the context of this illustration example, the restrictions are even stronger because the spline should be within the range (0,1]. Moreover, it was intended for prediction purpose to switch-off the impact of the smoothing spline after the last observation.
 
 ## Implementation
 
@@ -50,7 +50,7 @@ InputSpline    C   1	1  "spline10(t, 0.0, 5, 10.0, sp2, 20.0, sp3, 30.0, sp4, 40
 DERIVED
 b_time_dependence      C   "N"   "N"   "exp(InputSpline)/(1+exp(InputSpline))"
 ```
-Note, that the spline has ten knots, at t=0, 10, 20, 30, 40, 50, 60, 80, 150, 400 but only 8 free parameters. The first and the last spline parameters are set to 5 because f(5) is close to one. This was a further intended constaint of the model.
+Note, that the spline has a prespecified number of ten knots, at t=0, 10, 20, 30, 40, 50, 60, 80, 150, 400 but only 8 free parameters. [Alternatively, the time points of the knots could also be implemented as parameters. However, optimization of these knot times is not supported by D2D because it would require intricate derivative computations.] The first and the last spline parameters are set to 5 because f(5) is close to one. This is a further intended constaint of the model.
 
 ### Switch to constant input
 In order to keep the input constant after the last data point, a second spline-input is defined that shares the parameters sp2, ..., sp9. Instead of the model time t, the second spline depends on the argument tLast. This means, that the second spline has the same response as the first for t=tLast. In order to switch from the first to the second spline at t=tLast, both splines are connected with an a step input in the following way:
