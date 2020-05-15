@@ -3,13 +3,13 @@
 ## Summary ##
 In this example, it is demonstrated how a continuous input function that modulates the right-hand side of an ODE in a time-dependent manner can be estimated without direct observations. The model used for demonstration purpose is an SEIR model. These models are frequently applied for describing the dynamics of infection diseases. In this context, the time-dependent modulation originates from political containment actions that reduces the infection rate.
 
-In particular, instead of a commont rate or reaction
+In particular, instead of a common rate or reaction
 
 ```
 Susceptibles -> Exposed   CUSTOM "b * Infectious * Susceptibles"	"description"
 ```
 
-it might be desired to have time dependent b, e.g. 
+it might be desired to have a time dependent b, e.g. 
 
 ```
 Susceptibles -> Exposed     CUSTOM "b * b_time_dependence * Infectious * Susceptibles"	"description"
