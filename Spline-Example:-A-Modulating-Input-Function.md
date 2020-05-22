@@ -66,5 +66,21 @@ DERIVED
 b_time_dependence  C   "N"   "N"   "exp(InputSpline)/(1+exp(InputSpline))*(1-fixSpline) + fixSpline*exp(InputSplineEnd)/(1+exp(InputSplineEnd))"
 ```
 
+### Event times 
+The last measurement time point of the data can be obtained "manually" in the following way:
+`tLast = -Inf;`
+`for d=1:length(ar.model.data)`
+    `iy = contains(ar.model.data(d).y,'confirmed');`
+    `notnan = ~isnan(ar.model.data(d).yExp(:,iy));`
+    `tmax = max(ar.model.data(d).tExp(notnan));`
+    `tLast = max(tmax,tLast);`
+`end`
 
+For reliable optimization, it is essential to treat the time point where the derivative of the spline input is not continuous (i.e. `tLast`) as an event. This can be implemented in the following way:
 
+`arSetPars('tLast',tLast,0,0,1,100,0);`
+`for c=1:length(ar.model.condition)`
+    `arAddEvent(1,c,tLast);`
+`end`
+
+Note: These code lines contain loops over `ar.model.data` and `ar.model.conditions`. In the easy example model, these loops can be omitted because there is only a single `ar.model.data` and a `single ar.model.condition`.
