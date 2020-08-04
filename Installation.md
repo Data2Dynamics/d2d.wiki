@@ -1,8 +1,11 @@
-The software can be downloaded from the [overview](https://data2dynamics.github.io/d2d/) webpage (["Download .zip"](https://github.com/Data2Dynamics/d2d/zipball/master) or ["Download .tar.gz"](https://github.com/Data2Dynamics/d2d/tarball/master)). Afterwards add the code folder `/arFramework3` to your MATLAB search path.
+1. Download the software from the [overview](https://data2dynamics.github.io/d2d/) webpage (["Download .zip"](https://github.com/Data2Dynamics/d2d/zipball/master) or ["Download .tar.gz"](https://github.com/Data2Dynamics/d2d/tarball/master)). 
+2. Start MATLAB and manually add the folder `/arFramework3` to the path. 
+3. Type `arInit` to add all other functions to the path.
 
 ## System requirements
 
-* MATLAB (best R2010 or newer)
+* A recent version of Linux, macOS or Windows
+* MATLAB (best R2018b or newer)
 * MATLAB Symbolic Toolbox
 * MATLAB Optimization Toolbox
 * Optional: MATLAB Statistics Toolbox 
@@ -16,7 +19,7 @@ The parallelization uses the `pthread` package.
 
 * On Windows systems the pthread-w32 package can be installed. Two addition `.dll` files need to be placed in the `C:\Windows\` folder: `pthreadGC2.dll` and `pthreadVC2.dll`. The files can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
 
-## Using the SourceTree software
+## Optional: Using the SourceTree software
 
 The source code of our community based software is stored on a [Git](https://git-scm.com/) server on github [ssh://git@github.com:Data2Dynamics/d2d.git](ssh://git@github.com:Data2Dynamics/d2d.git) and can be reached via SSH. We recommend to use the freely available [SourceTree](http://www.sourcetreeapp.com) (Mac & Windows) software for managing the repository and for contribution to the software. 
 
