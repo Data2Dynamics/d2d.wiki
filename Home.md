@@ -64,6 +64,7 @@ This section contains a list of many advanced functionalities implemented in **D
 * [Solving issues with Ceres](Solving-issues-with-Ceres)
 * [Setup, compilation, configuration and transfer between systems](Setup,-compilation,-configuration-and-transfer-between-systems)
 * [Spline Example: A Modulating Input Function](https://github.com/Data2Dynamics/d2d/wiki/Spline-Example:-A-Modulating-Input-Function)
+* [Using an older release version of D2D](https://github.com/Data2Dynamics/d2d/wiki/Using-an-older-version-revision-of-D2D)
 * [Utilizing Example Collection](Utilizing-Example-Collection)
 * [What's the meaning of ar.config.ploterrors?](Plotting-options-and-the-meaning-of-ar.config.ploterrors)
 
