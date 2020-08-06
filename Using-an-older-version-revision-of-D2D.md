@@ -14,8 +14,11 @@ Fitting with an old revision version.
 
 ## Examples
 `sha = '9ad8de7e82190b8cf4e61e61fa8cef5a257b4a06';  % the old commit `
+
 `revision_path = arGetOldRevision(sha)`
+
 `addpath([revision_path,filesep,'d2d-',sha,filesep,'arFramework3'])`
+
 `which arInit  % check whether the path is set properly`
 
 
