@@ -101,7 +101,7 @@ npSTAT5         C   "nM"      "conc."       nuc 1 "nuclear phospho STAT5" 1
 * The 5th argument specify the compartment where the state lives in (here either `cyt` or `nuc`). This can be left empty if no compartments were specified above. If the latter arguments are to be used but no compartment is present it is possible to create an `default` compartment in the section before in which all state live in.
 * The 6th argument is a flag if the state should be showed in plots (0=no, 1=yes), default is yes.
 * The 7th argument a clear text label for plotting.
-* The 8th argument specifies if the state is strictly positive (0=no, 1=yes), default is yes.
+* The 8th argument specifies if the state is strictly positive (0=no, 1=yes), default is no, but for inherently non-negative states yes is recommended.
 
 ## 1.5 Defining the INPUTS
 In this section input function, usually depending on the independent variable, can be specified. The input function can be used in the mathematical expression later, such as the reaction rate equations or the observables. Please note that the input do not belong to a specific compartment. The user has to ensure plausibility of the usage of the input function himself.
