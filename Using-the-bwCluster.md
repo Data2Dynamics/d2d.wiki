@@ -16,6 +16,47 @@ can be accessed using the RZ (Rechenzentrum) account via `ssh` when the cluster 
 * Cancel a job: `mjobctl -c [jobId]`
 * Cancel all jobs: `mjobctl -c -w user=fr_[yourRzId]`
 
+# D2D cluster suite
+The D2D cluster suite is a collection of functions that allow conveniently using the bwCluster from a local machine 
+without having to copy files and to ssh to the cluster manually. It contains functions for file upload, job submission, 
+review of job status, job killing and file download. An example workflow is described below.
+
+### Preliminaries
+To use the D2D cluster suite, it is necessary to do some preparations on the cluster (once): Cloning the D2D repository
+from GitHub to some directory on the cluster, e.g. `~/d2d`, and creating a folder where all the files generated during
+the computational tasks are stored (the cluster working directory, e.g. `~/d2d_work`. Next, it is necessary to set some 
+configuration options. This can be done interactively byalling `arUserConfigBwCluster` without an argument. 
+It will ask for
+* your ssh username
+* the ssh server (`bwfor.cluster.uni-mannheim.de`)
+* the MATLAB version to use on the cluster (`R2019b`)
+* the path to D2D on the cluster (`~/d2d/arFramework3`)
+* the working directory (`~/d2d_work`)
+
+## Upload and job submission
+For the available cluster functions, see the section below. For this example, a multistart optimization with 20 runs will 
+be conducted. Upload of all necessary files and submission of the cluster jobs is possible via the function 
+
+`arSendJobBwCluster(name, functionString, [cjId], [uploadFiles])`
+
+* `name` specifies a subfolder in the cluster working directory to which all files are being uploaded
+* `functionString` is a string that contains the actual function call on the cluster
+* `cjId` is an identifier for the computing job that will be submitted. It is stored in ar.config.cluster as well as in a backup file
+* `uploadFiles` is a boolean variable indicating whether arSendJobBwCluster should only submit the computing job or also upload the files   
+
+For this example, a suitable function call can look like this:
+
+`arSendJobBwCluster('myProj', 'arFitLhsBwCluster(20,2)', 'myProj_r01', true)`
+
+To submit another computing job for the same workspace but, e.g., different parameter settings, one can now simply do the desired changes and then submit another job with a new `cjId` and without uploading the files again by `arSendJobBwCluster('myProj', 'arFitLhsBwCluster(20,2)', 'myProj_r02', false)`.
+
+## Job status and results download
+The results can be downloaded to the local results folder by calling 
+
+`arDownloadResultsBwCluster('myProj_r01', 'myProj_r01_clusterResults')`. 
+
+Before initiating the download, this function first checks whether all computations have finished by calling `arJobStatusBwCluster('myProj_r01')` internally. This function creates a new folder inside the results directory with the name `'myProj_r01_clusterResults'`. 
+
 # D2D cluster functions
 The D2D workflow on the cluster in similar to that on the knechte/ruprechte. First, upload (or clone) D2D to the cluster and your D2D workspace, e.g. by using the `scp` command. Then log in to one of the login nodes, load the matlab module by 
 ```
