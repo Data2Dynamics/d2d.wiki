@@ -15,6 +15,7 @@ when the cluster entitlement was granted by the Rechenzentrum (RZ). To gain the 
 * Overview of jobs: `squeue`
 * Cancel a job: `scancel [jobId]`
 * Cancel all jobs: `scancel --user=fr_[yourRzId]`
+* View cluster usage: `sinfo_t_idle`
 
 # D2D cluster suite
 The D2D cluster suite is a collection of functions that allow conveniently using the bwCluster from a local machine 
