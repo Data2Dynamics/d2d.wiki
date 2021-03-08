@@ -12,9 +12,9 @@ bwforcluster.bwservices.uni-heidelberg.de
 can be accessed using the RZ (Rechenzentrum) account via `ssh` when the cluster entitlement was granted by the RZ. To gain the entitlement, check the [bwHPC Wiki](https://wiki.bwhpc.de/e/BwForCluster_User_Access) for the point "Become Coworker of an RV". The Kreutz and Timmer group already registered a Rechenvorhaben (RV).
 
 # Some useful commands
-* Overview of jobs: `showq`
-* Cancel a job: `mjobctl -c [jobId]`
-* Cancel all jobs: `mjobctl -c -w user=fr_[yourRzId]`
+* Overview of jobs: `squeue`
+* Cancel a job: `scancel [jobId]`
+* Cancel all jobs: `scancel --user=fr_[yourRzId]`
 
 # D2D cluster suite
 The D2D cluster suite is a collection of functions that allow conveniently using the bwCluster from a local machine 
