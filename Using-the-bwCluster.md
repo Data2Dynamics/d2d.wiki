@@ -4,12 +4,12 @@ Already medium scale dynamical models can require large amounts of computational
 > This article is specific to the high performance computing infrastructure of the state of Baden-Württemberg and the Kreutz & Timmer groups. However, the mentioned functions can probably be adapted to an arbitrary third-party cluster with not too much effort.
 
 # How to get access
-The two login nodes
+The two login nodes can be accessed via
 ```
-bwfor.cluster.uni-mannheim.de
-bwforcluster.bwservices.uni-heidelberg.de
+ssh fr_[RZ-ID]@bwfor.cluster.uni-mannheim.de
+ssh fr_[RZ-ID]@bwforcluster.bwservices.uni-heidelberg.de
 ```
-can be accessed using the RZ (Rechenzentrum) account via `ssh` when the cluster entitlement was granted by the RZ. To gain the entitlement, check the [bwHPC Wiki](https://wiki.bwhpc.de/e/BwForCluster_User_Access) for the point "Become Coworker of an RV". The Kreutz and Timmer group already registered a Rechenvorhaben (RV).
+when the cluster entitlement was granted by the Rechenzentrum (RZ). To gain the entitlement, check the [bwHPC Wiki](https://wiki.bwhpc.de/e/BwForCluster_User_Access) for the point "Become Coworker of an RV". The Kreutz and Timmer group already registered a Rechenvorhaben (RV).
 
 # Some useful commands
 * Overview of jobs: `squeue`
