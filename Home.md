@@ -36,7 +36,7 @@ This section contains a list of many advanced functionalities implemented in **D
 * [Priors](Priors%20in%20the%20d2d%20framework)
 * [Objective function, likelihood and chi-square in the D2D framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
 * [Time delay modelling using the linear chain trick](Modeling-time-delays-using-the-linear-chain-trick)
-* [Structural identifiability and observability analysis for nonlinear dynamic models]
+* [Structural identifiability and observability analysis for nonlinear dynamic models](https://github.com/Data2Dynamics/d2d/wiki/Structural-Identifiability-and-Observability-Analysis-for-Nonlinear-Dynamic-Models)
 
 
 ### Computational methods
