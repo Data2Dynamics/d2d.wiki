@@ -20,9 +20,7 @@ You can also execute ``arSIA`` without initialization. In this case, the default
 
 ## Options
 After initializing the toolbox a new field will be added to ar structure, ``ar.ia``.
-You can change the default setting in ``ar.ia.opts``. for more information concerning the option see the STRIKE-GOLDD user manual.
-
-after changing the options you may execute ``arSIA``.
+You can change the default setting in ``ar.ia.opts``. for more information concerning the option see the STRIKE-GOLDD user manual. After changing the options you may execute ``arSIA``.
 
 
 ## Auto reparametrization
