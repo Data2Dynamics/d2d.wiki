@@ -18,7 +18,6 @@ This section contains articles which facilitate getting started with **D2D**.
 * [What are the most important fields of the global variable ar?](What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
 * [What are the most important functions?](What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
 * [Uncertainty analysis](Uncertainty-analysis)
-* [Structural identifiability and observability analysis for nonlinear dynamic models]
 
 ## Advanced Functionalities
 
@@ -37,6 +36,7 @@ This section contains a list of many advanced functionalities implemented in **D
 * [Priors](Priors%20in%20the%20d2d%20framework)
 * [Objective function, likelihood and chi-square in the D2D framework](Objective%20function,%20likelhood%20and%20chi-square%20in%20the%20d2d%20framework)
 * [Time delay modelling using the linear chain trick](Modeling-time-delays-using-the-linear-chain-trick)
+* [Structural identifiability and observability analysis for nonlinear dynamic models]
 
 
 ### Computational methods
