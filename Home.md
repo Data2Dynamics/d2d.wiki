@@ -18,6 +18,7 @@ This section contains articles which facilitate getting started with **D2D**.
 * [What are the most important fields of the global variable ar?](What%20are%20the%20most%20important%20fields%20of%20the%20variable%20ar%3F)
 * [What are the most important functions?](What%20are%20the%20most%20important%20functions%20in%20d2d%3F)
 * [Uncertainty analysis](Uncertainty-analysis)
+* [Structural identifiability and observability analysis for nonlinear dynamic models]
 
 ## Advanced Functionalities
 
