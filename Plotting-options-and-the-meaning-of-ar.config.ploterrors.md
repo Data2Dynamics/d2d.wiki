@@ -1,3 +1,8 @@
+# Custom style of the plots
+
+One convenient option for changing the default style of the plots (e.g. generated via `arPlot.m`) is to make a local copy of `arSubplotStyle.m` in the working directory and change FontSize etc. in a project-specific manner there.
+
+
 # What's the meaning of ar.config.ploterrors
 
 ar.config.ploterrors can be used to control how plots are displayed. The default is `ar.config.ploterror=0` which chooses plotting of errors like the data and errors are treated in fitting. Other ploterror options overwrite this setting. 
