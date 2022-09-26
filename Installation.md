@@ -17,7 +17,7 @@ The parallelization uses the `pthread` package.
 
 * For Unix type operating system, for instance Linux or Mac OS X, the pthread package is usally installed an can be used immediately.
 
-* On Windows systems the pthread-w32 package can be installed. Two addition `.dll` files need to be placed in the `C:\Windows\` folder: `pthreadGC2.dll` and `pthreadVC2.dll`. The files can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
+* On Windows systems the pthread-w32 package can be installed. The two required `.dll` files `pthreadGC2.dll` and `pthreadVC2.dll` can be found in the code subfolder `arFramework3\pthreads-w32_2.9.1\dll\` for your convenience. D2D automatically copy these dll files in your working directory. The `arCheck.m` function will notify you when these files are not available and will disable multi-threading.
 
 ## Optional: Using the SourceTree software
 
