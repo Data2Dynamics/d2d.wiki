@@ -5,7 +5,7 @@ Please add your experiences on this page:
 ## Wild-type steady state, knockout-parameter accidentially fitted
 
 CV_TOO_MUCH_WORK occured when fitting a model, which had 3 conditions:
-* Wild-type condition for untrated steady state calculation
+* Wild-type condition for steady state calculation with no treatment
 * Wild-type condition after treatment
 * Knockout coundition after treatment
 
