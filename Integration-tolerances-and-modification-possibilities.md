@@ -1,7 +1,7 @@
 In the following, integrator tolerances, their effect and trade-off behaviour is outlined. Also, automatic calibration of tolerances to cover scalings in observation functions is described.
 
 
-Integrations in the d2d-framework are performed via the CVODEs package. Therefore, relative and absolute tolerances, RTOL and ATOL, are set. The default values for both are 1e-6.
+Integrations in the d2d-framework are performed via the CVODEs package. Therefore, relative and absolute tolerances, RTOL and ATOL, are set via `ar.config.atol` and `ar.config.rtol`. The default values for both are 1e-6.
 The integration steps are chosen in a way that the Newton iteration of the implicit backward differentiation formula within CVODEs satisfies the error tolerance given by:
 ```
 RTOL * |x_i| + ATOL , with internal state x_i.
