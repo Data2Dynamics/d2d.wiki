@@ -11,22 +11,22 @@ Since the lenghty boolean operations should be in the code at one place, the plo
 
 The `Examples/ToyModels` folder contains an example `ErrorPlotOptions` which illustrates the different plotting options.
 
-## ar.config.fiterror = -2
+## ar.config.ploterrors = -2
 This options does not plot any error bars nor error model.
 
-## ar.config.fiterror = -1
+## ar.config.ploterrors = -1
 This option plots prediction bands as calculated by the PPL functions
 
-## ar.config.fiterror = 0
+## ar.config.ploterrors = 0
 Default option: No plot control by the user. This means that the data is displayed depending on `ar.config.fiterrors` and depending on availablity of the exp. error bars (`ar.model.data.yExpStd`).
 
-### ar.config.fiterror = 0  &  ar.config.fiterrors = -1
+### ar.config.ploterrors = 0  &  ar.config.fiterrors = -1
 Here, only exp. error bars are used for fitting. Then, exp. errors are plotted as errorbars and no error band from the error model is plotted.
 
-### ar.config.fiterror = 0  &  ar.config.fiterrors = 0
+### ar.config.ploterrors = 0  &  ar.config.fiterrors = 0
 Availability of exp. errors overwrites the error model. If there is an exp. error, it is displayed with an errorbar. If there is a data point without exp. error, the error model is plotted as band around the trajectory. If no exp. errors are available, only the error model is plotted as error band.
 
-### ar.config.fiterror = 0  &  ar.config.fiterrors = 1
+### ar.config.ploterrors = 0  &  ar.config.fiterrors = 1
 Only the error model is used for fitting. Exp. errors (if available) are ignored. In this setting, only the error model is plotted as error band around the trajectory.
 
 ## ar.config.ploterrors = 1
