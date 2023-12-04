@@ -53,6 +53,6 @@ The first line creates a .txt-file that contains the model structure in the need
 
 ## Identifiability Test by Radial Penalization
 
-This method is fit-based, so a sufficient fit to the data is needed be fore the analysis. The underlying theory is explained here: https://doi.org/10.48550/arXiv.1708.03532
+This method is fit-based, so a sufficient fit to the data is needed be fore the analysis. The underlying theory is explained here: https://doi.org/10.1093/bioinformatics/bty035
 
 The analysis is implemented in the framework as one of the standard functions and can be called via ``arIdentifiabilityTest(silent, radius, nfit, doFittingFirst)``. _silent_ prevents the command-line output, _radius_ determines the target radius, _nfit_ gives the number of initial guesses and if _doFitting_ is set, a normal fit is calculated first.
