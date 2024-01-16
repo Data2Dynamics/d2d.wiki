@@ -6,7 +6,7 @@ Section 1 describes how a model can be set up and Section 2 how experimental dat
 
 Please note that the software make heavy use of identifiers for all model and data quantities, for instance for dynamic variables, inputs, parameters, observables, ... It is very important to keep these identifiers consistent throughout one project.
 
-# 1. Model Definition File #
+# 1. Model Definition File
 
 A model definition file is a plain text file with the ending `.def` located in the subfolder `/Models` of the current MATLAB working directory. The illustration used in the following stem from the example applications in the `/examples` subfolder of the main code folder: `Becker_2010` and `Bachmann_2011`. The model definition files are structured in various section:
 ```
@@ -303,7 +303,7 @@ init_PX             0             1                0                  0         
 ...
 ```
 
-### 1.13 The pre-processor
+## 1.13 The pre-processor
 In some cases, you may want to experiment with including different aspects in a single model. It is trivial to set up multiple `.def` files, which in some cases may be an appropriate approach. Sometimes however, it can be nice to maintain a single model file and selectively comment / uncomment sections of the model. For this, a pre-processor was included in the model parser. The preprocessor can be used to incorporate basic compile time logic by defining or un-defining labels using #define and #undefine. Code blocks can then be bracketed by #ifdef, #else, #endif statements in order to selectively activate/deactivate specific parts of the model. An example use:
 
 ```
@@ -337,7 +337,7 @@ In some cases, you may want to experiment with including different aspects in a 
 ```
 
 
-# 2. Data Definition File #
+# 2. Data Definition File
 Similar to the model definition file experiments have data definition files that contain experiment specific information. A data definition file is a plain text file with the ending `.def` located in the subfolder `/Data` of the current MATLAB working directory. Each data set, stored in the subfolder `/Data` as `.xls` or `.csv` file, must have its own data definition file with the same name but the suffix `.def`. The data definition files are structured in various section:
 ```
 
