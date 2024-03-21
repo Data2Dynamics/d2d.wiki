@@ -6,10 +6,10 @@
 
 * A recent version of Linux, macOS or Windows
 * MATLAB (best R2018b or newer)
-* MATLAB Symbolic Toolbox
+* MATLAB Symbolic Math Toolbox
 * MATLAB Optimization Toolbox
-* Optional: MATLAB Statistics Toolbox 
-* Optional: MATLAB Distributed Computing Toolbox
+* Optional: MATLAB Statistics and Machine Learning Toolbox 
+* Optional: MATLAB Parallel Computing Toolbox
 
 Take care to setup your MATLAB mex compiler correctly. Under Linux you might need to install g++-multilib via Synaptic. If you are tired of the warning about an unsupported gcc version you can suppress them as shown here: http://www.mathworks.com/matlabcentral/answers/92145-how-do-i-disable-the-unsupported-compiler-warning-message-generated-by-the-mex-command-in-matlab-7-1 Note that in newer MATLAB versions the warning code is located in `mbuild` and `mexsh` opposed to `mexopts.sh`.
 
