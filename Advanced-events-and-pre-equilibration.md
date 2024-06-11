@@ -40,18 +40,19 @@ If we now simulate the system, we can see the effect of our events:
 See `d2d\arFramework3\Examples\ToyModels\Input_Tests\Models\input_tests.def`:
 
 
-`INPUTS`
-`BolusInjection   C  nM  conc.  "bolus(t, bolus_amount, injection_timepoint, injection_duration)"`
-`Step             C  nM  conc.  "step1(t, pre_step, 50, post_step)"`
-`TwoStep          C  nM  conc.  "step2(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size )"`
-`SmoothStep       C  nM  conc.  "smoothstep1(t, pre_step, 50, post_step, smoothness)"`
-`SmoothTwoStep    C  nM  conc.  "smoothstep2(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size, smoothness)"`
-`Smooth1          C  nM  conc.  "smooth1(t, 40, 50)"`
-`Smooth2          C  nM  conc.  "smooth2(t, 40, 50)"`
-`ThreeStep        C  nM  conc.  "step3(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size,75,pre_step+3*step_size )"`
-`FourStep         C  nM  conc.  "step4(t, pre_step, 15, pre_step+step_size, 30, pre_step+2*step_size,45,pre_step+3*step_size,60,pre_step+4*step_size )"`
-`PeriodicStep     C  nM  conc.  "periodicstep(t,90,10,5)"`
 
+```INPUTS`
+BolusInjection   C  nM  conc.  "bolus(t, bolus_amount, injection_timepoint, injection_duration)"
+Step             C  nM  conc.  "step1(t, pre_step, 50, post_step)"
+TwoStep          C  nM  conc.  "step2(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size )"
+SmoothStep       C  nM  conc.  "smoothstep1(t, pre_step, 50, post_step, smoothness)"
+SmoothTwoStep    C  nM  conc.  "smoothstep2(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size, smoothness)"
+Smooth1          C  nM  conc.  "smooth1(t, 40, 50)"
+Smooth2          C  nM  conc.  "smooth2(t, 40, 50)"
+ThreeStep        C  nM  conc.  "step3(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size,75,pre_step+3*step_size )"
+FourStep         C  nM  conc.  "step4(t, pre_step, 15, pre_step+step_size, 30, pre_step+2*step_size,45,pre_step+3*step_size,60,pre_step+4*step_size )"
+PeriodicStep     C  nM  conc.  "periodicstep(t,90,10,5)"
+```
 
 ## Caution: Conditions versus data sets ##
 In D2D, a condition is defined as a model in combination with a specific set of parameter transformations and initial condition. One condition typically results in one simulation. Quite often, one data set gives rise to several conditions (e.g. dose response data). Conversely however, conditions may be shared among multiple data sets. This saves simulation time when many datasets make use of the same conditions. However, if one wishes to set an event for one specific dataset and not the other; but the two share conditions, then this is a problem. When this happens, it is important to invoke ``arSplitDataConditions`` with the appropriate parameters, **before** assigning events. ``arSplitDataConditions`` splits the conditions corresponding to a list of data indices; such that these datasets get their own unique conditions. These data indices can be found by issuing the command ``arFindData`` with a string that (partially) matches the dataset's filename.
