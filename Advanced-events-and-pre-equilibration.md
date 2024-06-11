@@ -41,7 +41,8 @@ See `d2d\arFramework3\Examples\ToyModels\Input_Tests\Models\input_tests.def`:
 
 
 
-```INPUTS`
+```
+INPUTS
 BolusInjection   C  nM  conc.  "bolus(t, bolus_amount, injection_timepoint, injection_duration)"
 Step             C  nM  conc.  "step1(t, pre_step, 50, post_step)"
 TwoStep          C  nM  conc.  "step2(t, pre_step, 25, pre_step+step_size, 50, pre_step+2*step_size )"
