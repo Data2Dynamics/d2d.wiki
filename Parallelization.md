@@ -4,7 +4,7 @@ Computation time is often the bottle neck for modeling applications. Especially 
 
 In the parameter estimation the model has to be evaluated many times. Often, a single model evaluation requires serveral numerical solutions of the ODE systems. Since these evaluation are all independent this is the ideal level for applying parallel computing without communication overhead between parallel ODE solver calls.
 
-The Data 2 Dynamics software package applies parallelization based on multi-threading using the `pthread` package. The number of threads that are executed in parallel can be set by the function `arSetParallelThreads(n)` where the default for `n` is the number of cores of machine time two. Multi-threaded calculations can entirely be switched off by setting the flag `ar.config.useParallel = false`.
+The Data 2 Dynamics software package applies parallelization based on multi-threading using the `pthread` package. The number of threads that are executed in parallel can be set by the function `arSetParallelThreads(n)` where the default for `n` is the number of cores of machine time two. Multi-threaded calculations can entirely be switched off by setting the flag `ar.config.useParallel = false`. Make sure to run `arLink()` (or manually call `arSetParallelThreads(1)`) to make sure the multi-threading is disabled correctly.
 
 * For Unix type operating system, for instance Linux or Mac OS X, the `pthread` package is usally installed an can be used mmediately.
  
