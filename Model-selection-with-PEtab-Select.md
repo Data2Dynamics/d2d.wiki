@@ -57,7 +57,7 @@ For now we assume that the [PEtab Select problem files][PetsFiles] are already c
 
 The function `arPetsRunSelect` also takes the name-value argument `d2dFitFunction`. This is the handle of a function for fitting the models in d2d (e.g. the function handle `@arFit`). By default a combination of local search and multistart fitting is used.
 
-### Note about Selection Results and Multi-Start Model Selection
+### Note about selection results and multi-start model selection
 The model selection algorithms of PEtab Select (except brute force) only explore the model space locally. Therefore, the selected model is a local optimum of the selection criterion. To find the global optimum in model space one should use a multistart approach (similar to multistart fitting with `arFitLHS`). Automated multi-start model selection is not yet implemented in d2d or PEtab Select. Therefore, one has to manually create multiple copies of the PEtab Select problem and use different model hashes for the `predecessor_model` in the `candidate_space_arguments` of the `problem.yaml`.
 
 ## Creating PEtab Select problems for your d2d project
