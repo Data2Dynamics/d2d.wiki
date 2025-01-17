@@ -1,4 +1,4 @@
-# Model Selection with PEtab Select
+# Model selection with PEtab Select
 
 ## Introduction
 [PEtab Select][PetsWiki] is a Python package that can be used to perform model selection in d2d. The model selection problem must be specified by [PEtab Select files][PetsFiles] which are based on the [PEtab file format][PetabWiki] for exchanging parameter estimation problems. The d2d support for PEtab files is decribed [here][D2DWikiPEtab].
@@ -11,7 +11,7 @@ To use PEtab Select with d2d, we use [Matlab's Python environment][MatlabPyenv] 
 * Matlab >= R2022b (see [list of compatible Matlab and Python versions][MatlabPyCompatibility])
 * Current d2d installation
 
-### Short Installation Guide
+### Short installation guide
 If you already have Python, Matlab and d2d installed, run the following commands to setup PEtab Select with d2d:
 1. Open a system terminal and install the `petab_select` Python module (including the `plot` package):  
 ```pip install petab_select[plot]```
@@ -27,7 +27,7 @@ After running the `pyenv` command in Matlab the path to your Python installation
 
 If you regularly work with different Python projects, it is recommended to install PEtab Select in a virtual Python environment. In the following we describe how to create a virtual environment with Anaconda Python. Similary, one can also create environments with a standalone Python version (see online resources, e.g. [venv][venvTutorial] or [pyenv][PyEnvGithub]).
 
-### Using a Virtual Environment with Anaconda Python
+### Using a virtual environment with Anaconda Python
 If you use the [Anaconda Distribution][anaconda], we advise to create a virtual environment, e.g. with name `envPEtabSelect`. For this, open up a command window (or Anaconda prompt) and execute the following commands line-by-line:
 ```
 conda create --name envPEtabSelect Python=3.10
@@ -52,7 +52,7 @@ Note, that you have to manually append `\Python.exe` to `your\custom\path\envPEt
 
 
 
-## Importing and Running PEtab Select Problems in d2d
+## Importing and running PEtab Select problems in d2d
 For now we assume that the [PEtab Select problem files][PetsFiles] are already created and the `problem.yaml` is located at the path `PetsProblemFile`. By calling the function `arPetsRunSelect(PetsProblemFile)` the full model selection process is executed automatically: The python module proposes models, which are imported and calibrated in d2d. Then, the calibration results are returned to the python module which proposes new candidate models to calibrate. This loop continues until the new candidate models stop improving the selection criterion and the "best" model ist selected.
 
 The function `arPetsRunSelect` also takes the name-value argument `d2dFitFunction`. This is the handle of a function for fitting the models in d2d (e.g. the function handle `@arFit`). By default a combination of local search and multistart fitting is used.
@@ -60,7 +60,7 @@ The function `arPetsRunSelect` also takes the name-value argument `d2dFitFunctio
 ### Note about Selection Results and Multi-Start Model Selection
 The model selection algorithms of PEtab Select (except brute force) only explore the model space locally. Therefore, the selected model is a local optimum of the selection criterion. To find the global optimum in model space one should use a multistart approach (similar to multistart fitting with `arFitLHS`). Automated multi-start model selection is not yet implemented in d2d or PEtab Select. Therefore, one has to manually create multiple copies of the PEtab Select problem and use different model hashes for the `predecessor_model` in the `candidate_space_arguments` of the `problem.yaml`.
 
-## Creating PEtab Select Problems for your d2d Project
+## Creating PEtab Select problems for your d2d project
 In practice we do not only want to solve model selection problems that were predefined in another modeling toolbox. Instead, we want to apply model selection for d2d modeling projects. In the following, we list a few (partly d2d-specific) aspects that should be considered:
 
 * To perform model selection, one has to specify the model selection problem in the `selection_problem.yaml` and the model space in the `model_space.tsv` table (see [PEtab Select documentation][PetsFiles]). These files can be created by hand in any text editor, but it might be beneficial to generate them programmatically (see the Examples in: `arFramework3/Examples/ToyModels/PEtabSelect/PEtabSelectForD2DModels`).
