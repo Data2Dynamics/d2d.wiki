@@ -218,8 +218,8 @@ Epo_int         C   "pM"   "conc."   "Epo_EpoR_i + dEpo_i"
 At this point of the model definition files one can specify the default model observables and their corresponding error model (Section 1.9). While the section in the model definition file are optional the corresponding sections in the data definition file (see Section 2.3) are mandatory and override the default specifications given here. 
 ```
 OBSERVABLES
-tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)" "total STAT5 in au"
-pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5" "phospho STAT5 in au"
+tSTAT5_au           C   "au"  "conc."   1   1   "scale_tSTAT5 * (STAT5 + pSTAT5)" "total STAT5 in a.u."
+pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * pSTAT5" "phospho STAT5 in a.u."
 ...
 ```
 * The 1st argument specifies the unique identifiers (here `tSTAT5_au` and `pSTAT5_au`). Please note that this identifier should be the same as the corresponding column header in the data sheet. Also, Observable identifiers are not allowed to be the same as dynamic variable identifiers.
@@ -227,7 +227,7 @@ pSTAT5_au           C   "au"  "conc."   1   1   "offset_pSTAT5 + scale_pSTAT5 * 
 * The 5th argument corresponds to a flag (0=no, 1=yes) that indicates if the maximal value in the data sheet of the respective observable should be rescaled to one. 
 * The 6th argument corresponds to a flag (0=no, 1=yes) that indicates if both the raw data form the spread sheet and the model observables should be compared on a log-10 scale. This is frequently used for concentration data that contains log-normal measurement noise. The transformation is applied after rescaling in case of argument 5 applies.
 * The 7th argument specify the mathematical expression of the observable function (here `"scale_tSTAT5 * (STAT5 + pSTAT5)"` and `"offset_pSTAT5 + scale_pSTAT5 * pSTAT5"`. It will be places inside the log-10 of argument in case of argument 6 applies.
-* The 8th argument is the optional observable name that is shown in plots or outputs, which and can differ from the internal variable name used in equations. 
+* The 8th argument (optional) is the observable name that is shown in plots or outputs, which and can differ from the internal variable name used in equations. 
 
 ## 1.9 Defining the magnitude of the measurement noise in the ERRORS section
 In the likelihood function, the measurement noise is modeled as normal or log-normal distribution, see 2.2 argument 6. The magnitude of the measurement noise, i.e. the standard deviation of the normal distribution (or standard deviation of the normal distribution in the log-space for log-normally distributed noise), can be implemented as parameterized function
